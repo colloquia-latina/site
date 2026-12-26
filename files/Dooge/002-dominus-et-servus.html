@@ -1,0 +1,137 @@
+---
+title: "Colloquia Latīna — Dominus et Servus"
+subtitle: "Colloquium Secundum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Daily Life
+difficulty: Easy
+sequence: '002'
+character_count: 2
+permalink: /dooge/002-dominus-et-servus/
+source_pages: p9
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Dominus, Servus
+    </div>
+
+    <div class="line-container" id="dominus.1">
+      <div class="line-character">Dominus</div>
+      Heus, serve! Ubi equus meus est?
+    </div>
+
+    <div class="line-container" id="servus.2">
+      <div class="line-character">Servus</div>
+      Equus, domine, in agrō est.
+    </div>
+
+    <div class="line-container" id="dominus.3">
+      <div class="line-character">Dominus</div>
+      Estne in agrō cōpia frūmentī?
+    </div>
+
+    <div class="line-container" id="servus.4">
+      <div class="line-character">Servus</div>
+      Sānē, et cōpia aquae est.
+    </div>
+
+    <div class="line-container" id="dominus.5">
+      <div class="line-character">Dominus</div>
+      Estne aqua quae in agrō est, bona?
+    </div>
+
+    <div class="line-container" id="servus.6">
+      <div class="line-character">Servus</div>
+      Aqua agrī bona est et frīgida.
+    </div>
+
+    <div class="line-container" id="dominus.7">
+      <div class="line-character">Dominus</div>
+      Unde aqua est?
+    </div>
+
+    <div class="line-container" id="servus.8">
+      <div class="line-character">Servus</div>
+      Aqua ex fluviō est quī per agrum fluit.
+    </div>
+
+    <div class="line-container" id="dominus.9">
+      <div class="line-character">Dominus</div>
+      Amatne equus fluvium quī per agrum fluit?
+    </div>
+
+    <div class="line-container" id="servus.10">
+      <div class="line-character">Servus</div>
+      Equus et fluvium amat et silvās quae in rīpīs sunt.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>Heus</b> halloa;
+      <b>quae</b> which;
+      <b>frīgida</b> cold;
+      <b>fluviō</b> river;
+      <b>quī</b> which;
+      <b>et</b> both;
+      <b>et</b> and.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), p. 9.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,150 @@
+---
+title: "Colloquia Latīna — Duo Senātōrēs, Flaccus et Pīsō"
+subtitle: "Colloquium Decimum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- History
+difficulty: Easy
+sequence: '010'
+character_count: 2
+permalink: /dooge/010-duo-senatores-flaccus-et-piso/
+source_pages: p24
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Flaccus, Pīsō
+    </div>
+
+    <div class="line-container" id="flaccus.1">
+      <div class="line-character">Flaccus</div>
+      Tē, Ō Pīsō, in conciliō herī nōn spectāvī.
+    </div>
+
+    <div class="line-container" id="piso.2">
+      <div class="line-character">Pīsō</div>
+      Nōn adesse poteram. Quid mentēs senātōrum occupāvit?
+    </div>
+
+    <div class="line-container" id="flaccus.3">
+      <div class="line-character">Flaccus</div>
+      Novum bellum Pūnicum in mentibus omnibus et animīs fuit.
+    </div>
+
+    <div class="line-container" id="piso.4">
+      <div class="line-character">Pīsō</div>
+      Itane? Estne iterum bellī perīculum?
+    </div>
+
+    <div class="line-container" id="flaccus.5">
+      <div class="line-character">Flaccus</div>
+      Scīpiō dīcit bellum certē appropīnquāre. Carthāgō, urbs māgna et valida, prīmō bellō nōn dēfessa, post vīgintī trēs annōs redintegrāre certāmen parat. Rōmānī quoque parātī erunt prō patriā pūgnāre.
+    </div>
+
+    <div class="line-container" id="piso.6">
+      <div class="line-character">Pīsō</div>
+      Erunt. Quis prīmus in conciliō sententiam rogābātur?
+    </div>
+
+    <div class="line-container" id="flaccus.7">
+      <div class="line-character">Flaccus</div>
+      Catō ā cōnsule prīmus suam sententiam rogābātur.
+    </div>
+
+    <div class="line-container" id="piso.8">
+      <div class="line-character">Pīsō</div>
+      Potesne sententiam ēius mihi nārrāre?
+    </div>
+
+    <div class="line-container" id="flaccus.9">
+      <div class="line-character">Flaccus</div>
+      Per deōs! nōnne Catōnis nōstī sententiam?
+    </div>
+
+    <div class="line-container" id="piso.10">
+      <div class="line-character">Pīsō</div>
+      Ipse quidem nesciō. Cūr tandem tū tam attonitus es?
+    </div>
+
+    <div class="line-container" id="flaccus.11">
+      <div class="line-character">Flaccus</div>
+      Attonitus sum quod tū senātor hanc clāram sententiam īgnōrās. Quotiēs Catō sententiam aliquam dat, totiēs, in extrēmā ōrātiōne, dīcit, “Ergō dēlenda est Carthāgō.”
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>omnibus</b> all;
+      <b>iterum</b> again;
+      <b>valida</b> mighty;
+      <b>redintegrāre</b> to renew;
+      <b>ēius</b> his;
+      <b>Per deōs</b> by the gods;
+      <b>nōstī</b> you know;
+      <b>nesciō</b> I do not know;
+      <b>attonitus</b> astonished;
+      <b>hanc</b> this;
+      <b>īgnōrās</b> you are ignorant of;
+      <b>Quotiēs</b> as often as;
+      <b>aliquam</b> any;
+      <b>totiēs</b> so often;
+      <b>dēlenda est</b> must be destroyed.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), p. 24.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

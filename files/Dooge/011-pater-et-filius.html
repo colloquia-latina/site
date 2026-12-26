@@ -1,0 +1,147 @@
+---
+title: "Colloquia Latīna — Pater et Fīlius"
+subtitle: "Colloquium Ūndecimum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Studying
+- Latin Grammar
+difficulty: Easy
+sequence: '011'
+character_count: 2
+permalink: /dooge/011-pater-et-filius/
+source_pages: p26
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Fīlius, Pater
+    </div>
+
+    <div class="line-container" id="filius.1">
+      <div class="line-character">Fīlius</div>
+      Mē miserum! Quam dēfessus sum!
+    </div>
+
+    <div class="line-container" id="pater.2">
+      <div class="line-character">Pater</div>
+      Cūr, mī fīlī, tam trīstis es?
+    </div>
+
+    <div class="line-container" id="filius.3">
+      <div class="line-character">Fīlius</div>
+      Quod, cāre pater, pēnsum meum discere nōn possum. Ō lingua Latīna, quam mē turbās!
+    </div>
+
+    <div class="line-container" id="pater.4">
+      <div class="line-character">Pater</div>
+      Ad mē librum tuum portā. Ubi pēnsum est?
+    </div>
+
+    <div class="line-container" id="filius.5">
+      <div class="line-character">Fīlius</div>
+      Magister quidem verba dēpōnentia coniugatiōnis prīmae imperāvit, sed haec sunt mihi ēnigma.
+    </div>
+
+    <div class="line-container" id="pater.6">
+      <div class="line-character">Pater</div>
+      Quid <i>ēnigma</i> dīcis? Nōnne est ūlla rēgula?
+    </div>
+
+    <div class="line-container" id="filius.7">
+      <div class="line-character">Fīlius</div>
+      Mīrābile dictū, nūlla rēgula est.
+    </div>
+
+    <div class="line-container" id="pater.8">
+      <div class="line-character">Pater</div>
+      Per deōs! stulte puer, ubi oculī tuī sunt? Eccam rēgulam ipsam: “Verbum quod formam passīvam sed significātiōnem actīvam habet, dēpōnēns verbum appellātur.”
+    </div>
+
+    <div class="line-container" id="filius.9">
+      <div class="line-character">Fīlius</div>
+      Certē, sed nōn hanc rēgulam intellegō.
+    </div>
+
+    <div class="line-container" id="pater.10">
+      <div class="line-character">Pater</div>
+      Paucīs verbīs explicābō. Exemplī grātiā <i>hortor</i> terminātiōnem passīvam <i>r</i> habet, sed Anglicē significat <i>I exhort,</i> nōn <i>I am exhorted;</i> ergō <i>hortor</i> est dēpōnēns verbum.
+    </div>
+
+    <div class="line-container" id="filius.11">
+      <div class="line-character">Fīlius</div>
+      Agō tibi, pater, grātiās. Nunc intellegō, dolōrem autem capitis habeō. Vērō iter quod ad sapientiam dūcit dūrum est.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>Quam</b> how;
+      <b>librum</b> book;
+      <b>haec</b> these;
+      <b>Quid</b> why;
+      <b>Mīrābile dictū</b> strange to say;
+      <b>stulte</b> O stupid;
+      <b>Eccam</b> here is;
+      <b>rēgulam ipsam</b> the very rule;
+      <b>quod</b> which;
+      <b>hanc</b> this;
+      <b>intellegō</b> I understand.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), p. 26.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,94 @@
+---
+title: D’Ooge
+type: Author
+permalink: /dooge/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'D’Ooge'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Benjamin Leonard D’Ooge (1860-1940) was an American Latin teacher, born in Grand Rapids, Michigan.
+        He studied at the University of Michigan (A.B. 1881, A.M. 1884) and took his doctorate at Bonn in 1901.
+        From 1886 until his retirement he was professor of Latin at the Michigan State Normal School in Ypsilanti,
+        now Eastern Michigan University, and in 1910-1911 he was president of the Classical Association of the
+        Middle West and South. He wrote the textbook <i>Latin for Beginners</i> (1911) and was one of the
+        editors of <i>Allen and Greenough’s New Latin Grammar</i> (1903). These thirty graded dialogues are an early
+        work of his, written for his own classes. We’ve presented here the
+        <a href="https://hdl.handle.net/2027/hvd.hn1t17">1888 edition</a>, with the long marks as he printed them.
+        His grammatical notes, questions, and vocabulary are not included. See also the
+        <a href="https://dbcs.rutgers.edu/all-scholars/8637-d-ooge-benjamin-leonard">Database of Classical Scholars</a>
+        and <a href="https://en.wikipedia.org/wiki/Benjamin_Leonard_D%27Ooge">Wikipedia</a>.
+      </div>
+      <div class="note">
+        COLLOQUIA LATINA.<br>
+        ADAPTED TO THE BEGINNERS’ BOOKS OF JONES, LEIGHTON, AND COLLAR AND DANIELL.<br>
+        BY BENJAMIN L. D’OOGE, M.A.,<br>
+        PROFESSOR OF LATIN AND GREEK, MICHIGAN STATE NORMAL SCHOOL.<br>
+        BOSTON: D. C. HEATH &amp; CO., PUBLISHERS. 1888.
+      </div>
+      <div class="note">
+        PREFACE.
+        <br /><br />
+      THIS little book is the outgrowth of methods pursued by the author in his own classes, and most of the dialogues have been tested by actual use. Its aim is twofold: first, to inspire enthusiasm at a time when it is most needed; second, to insure increased thoroughness. It has been the author’s experience that nothing arouses such an interest and lends such an exhilaration to work with beginners as the moderate use of colloquial Latin. The first year’s work is arid enough from its very nature, and it is very difficult for young pupils to interest themselves in the abstract principles of language without abundant concrete examples which have the spirit of reality and life in them. The oral use of simple Latin gives the desired inspiration, and the results obtained thereby more than compensate for the time expended; indeed, it has been proved that a class will go <i>farther</i> in the beginner’s book, and do <i>better</i>, with this work added than without it. The more complete mastery of grammar and vocabulary makes this increase in the amount accomplished possible.
+      <br /><br />
+      It will be granted that speaking Latin is sure to promote thoroughness. It is sure to bring exactness in pronunciation and accent, to give a large and ready vocabulary, to perfect the knowledge of forms, and to make the fundamental constructions as familiar as constant use can make them.
+      <br /><br />
+      It is hoped that the <i>colloquia</i> herein contained will accomplish these ends. Though specially fitted to but three beginners’ books, they have been so carefully graded that they can be used to advantage in connection with <i>any</i> book. The obvious limitations of the book have proved an obstacle to the excellence of the Latin, but an earnest effort has been made to admit nothing doubtful or unidiomatic. The author feels that he may not have been altogether successful in this direction, and will gladly welcome any criticism on whatever may have escaped his vigilance.
+      <br /><br />
+      The notes aim to assist the acquirement of a vocabulary by referring to English cognates and derivatives, and also contain much grammatical information epitomized or generalized to suit the wants of a student at that stage of advancement. Acknowledgment is here made to Abbott’s “Latin Prose through English Idiom,” to Allen and Greenough’s Grammar, and to Collar and Daniell’s “Beginner’s Latin Book” for a few forms of statement taken from their pages; and to the last for the “Glossarium Grammaticum,” the use of which was kindly granted.
+      <br /><br />
+      It remains to express hearty thanks to many scholars for suggestions and criticisms in the preparation of this book, especially to Prof. H. S. Frieze, LL.D. and Prof. Elisha Jones of Michigan University; Dr. R. F. Leighton of Brooklyn; M. Grant Daniell, Principal of Chauncy-Hall School, Boston; Prof. M. M. Fisher of the University of Missouri: and to L. C. Hull, Classical Master of the Lawrenceville School, Lawrenceville, N.J.; and J. H. Drake, Principal of the High School, Battle Creek, Mich., who rendered valuable assistance by reading the proofs.
+        <br /><br />
+        BENJAMIN L. D’OOGE.<br>
+        MICHIGAN STATE NORMAL SCHOOL, June, 1888.
+      </div>
+    </div>
+  
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

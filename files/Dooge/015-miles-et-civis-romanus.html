@@ -1,0 +1,155 @@
+---
+title: "Colloquia Latīna — Mīles et Cīvis Rōmānus"
+subtitle: "Colloquium Quīntum Decimum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Military
+- History
+difficulty: Easy
+sequence: '015'
+character_count: 2
+permalink: /dooge/015-miles-et-civis-romanus/
+source_pages: p34–35
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Cīvis Rōmānus, Mīles
+    </div>
+
+    <div class="line-container" id="civis.1">
+      <div class="line-character">Cīvis</div>
+      Quid, mīles, dē proeliō nūntiās?
+    </div>
+
+    <div class="line-container" id="miles.2">
+      <div class="line-character">Mīles</div>
+      Mē miserum! vix audeō vēra nārrāre. Periī!
+    </div>
+
+    <div class="line-container" id="civis.3">
+      <div class="line-character">Cīvis</div>
+      Nārrā celeriter. Quid tacēs? Quid est? Quid trepidās?
+    </div>
+
+    <div class="line-container" id="miles.4">
+      <div class="line-character">Mīles</div>
+      Ō Rōmam infortūnātam! Imperium Rōmānum dēlētum est atque vīctor est Hannibal.
+    </div>
+
+    <div class="line-container" id="civis.5">
+      <div class="line-character">Cīvis</div>
+      Certē māximam calamitātem nārrās. Nōnne pūgnāvit noster exercitus fortiter?
+    </div>
+
+    <div class="line-container" id="miles.6">
+      <div class="line-character">Mīles</div>
+      Fortissimē. Multās hōrās ācriter pūgnābātur, sed dēnique nostrī impetus hostium diūtius sustinēre nōn potuērunt et omnēs terga dedērunt.
+    </div>
+
+    <div class="line-container" id="civis.7">
+      <div class="line-character">Cīvis</div>
+      Hannibalīne, obsecrō, plūrēs cōpiae fuērunt?
+    </div>
+
+    <div class="line-container" id="miles.8">
+      <div class="line-character">Mīles</div>
+      Minimē, Rōmānīs fuērunt plūrēs, sed animī omnium mīlitum ācerrimō timōre equitātūs commōtī sunt.
+    </div>
+
+    <div class="line-container" id="civis.9">
+      <div class="line-character">Cīvis</div>
+      Quis equitātuī praefuit?
+    </div>
+
+    <div class="line-container" id="miles.10">
+      <div class="line-character">Mīles</div>
+      Maharbal, vir fortissimus, fuit dux.
+    </div>
+
+    <div class="line-container" id="civis.11">
+      <div class="line-character">Cīvis</div>
+      Ubi nunc est exercitus Rōmānus?
+    </div>
+
+    <div class="line-container" id="miles.12">
+      <div class="line-character">Mīles</div>
+      Exercitus Rōmānus? Heu! exercitus fuit. Cōnsul, senātōrēs, equitēs, multa hominum mīlia, omnēs in campō quī ad Cannās patet mortuī iacent.
+    </div>
+
+    <div class="line-container" id="civis.13">
+      <div class="line-character">Cīvis</div>
+      Ō Iūppiter, quid dē nōbīs fīet!
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>tacēs</b> are you silent;
+      <b>trepidās</b> tremble;
+      <b>terga</b> backs;
+      <b>obsecrō</b> I pray;
+      <b>Heu</b> alas;
+      <b>ad Cannās</b> near Cannae;
+      <b>patet</b> extends;
+      <b>mortuī</b> dead;
+      <b>quid dē nōbīs fīet</b> what will become of us.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 34–35.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,113 @@
+---
+title: "Colloquia Latīna — Laelius et Scīpiō dē Lacedaemoniīs"
+subtitle: "Colloquium Vīcēsimum Octāvum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Military
+- Conversation
+difficulty: Moderate
+sequence: '028'
+character_count: 2
+permalink: /dooge/028-laelius-et-scipio-de-lacedaemoniis/
+source_pages: p62–63
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Laelius, Scīpiō
+    </div>
+
+    <div class="line-container" id="laelius.1">
+      <div class="line-character">Laelius</div>
+      Satis admīrārī Lacedaemoniōs antīquōs, Ō Scīpiō, ut cīvēs et mīlitēs, nōn possum. Paene vērō antīquīs Rōmānīs antecellunt.
+    </div>
+
+    <div class="line-container" id="scipio.2">
+      <div class="line-character">Scīpiō</div>
+      Illī vērō, ut dīcis, Ō Laelī, māximā dīgnī sunt admīrātiōne. Praesertim ut mīlitēs eōs laudō. Plēnī omnēs sunt librī, plēnae rērum scriptōrum vōcēs clārae eōrum virtūtis.
+    </div>
+
+    <div class="line-container" id="laelius.3">
+      <div class="line-character">Laelius</div>
+      Bene nārrās, verba autem tua fābulam dē moenibus Lacedaemoniīs in memoriam redūcunt. Hostis forte glōriātus est facillimum urbem Lacedaemonem expūgnāre futūrum, proptereā quod nūllō modō illa mūnīrētur. Quīdam Lacedaemonius, hōc audītō, respondit urbem suam moenia habēre inexpūgnābilia, vidēlicet, decem mīlia mīlitum quōrum quisque esset later.
+    </div>
+
+    <div class="line-container" id="scipio.4">
+      <div class="line-character">Scīpiō</div>
+      Ha, ha, bene dictum! Audīvī autem in istō exercitū esse quendam mīlitem quī claudus esset alterō pede. Ille, cum aliquis dīxisset nōn bellō sē idōneum esse, respondit sē proelium commissūrum esse ut pūgnāret, minimē ut curreret.
+    </div>
+
+    <div class="line-container" id="laelius.5">
+      <div class="line-character">Laelius</div>
+      Ō respōnsum excellēns! Illī quidem fuērunt verbīs paucīs multīsque factīs et iactātiōne parvā magnāque virtūte. Āgis etiam, rēx Spartānus, ut fāma fert, glōriābātur cīvēs suōs numquam quaesīvisse quot essent hostēs sed ubi essent.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>antecellunt</b> surpass;
+      <b>rērum scriptōrum</b> historians;
+      <b>redūcunt</b> recall;
+      <b>inexpūgnābilia</b> that cannot be stormed;
+      <b>vidēlicet</b> namely;
+      <b>later</b> a brick;
+      <b>iactātiōne</b> boasting.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 62–63.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

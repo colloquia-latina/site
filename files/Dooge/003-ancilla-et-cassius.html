@@ -1,0 +1,161 @@
+---
+title: "Colloquia Latīna — Ancilla et Cassius"
+subtitle: "Colloquium Tertium"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Daily Life
+difficulty: Easy
+sequence: '003'
+character_count: 2
+permalink: /dooge/003-ancilla-et-cassius/
+source_pages: p10–11
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Cassius, Ancilla
+    </div>
+
+    <div class="line-container" id="cassius.1">
+      <div class="line-character">Cassius</div>
+      <i>(Ante iānuam.)</i> Salvē! Salvē!
+    </div>
+
+    <div class="line-container" id="ancilla.2">
+      <div class="line-character">Ancilla</div>
+      Quis ante iānuam est?
+    </div>
+
+    <div class="line-container" id="cassius.3">
+      <div class="line-character">Cassius</div>
+      Cassius sum, amīcus probus dominī bonī. Estne dominus domī?
+    </div>
+
+    <div class="line-container" id="ancilla.4">
+      <div class="line-character">Ancilla</div>
+      Dominus domī nōn est, sed in hortō ambulat.
+    </div>
+
+    <div class="line-container" id="cassius.5">
+      <div class="line-character">Cassius</div>
+      Mē miserum! Estne hortus procul?
+    </div>
+
+    <div class="line-container" id="ancilla.6">
+      <div class="line-character">Ancilla</div>
+      Ita est, et via longa est et ardua.
+    </div>
+
+    <div class="line-container" id="cassius.7">
+      <div class="line-character">Cassius</div>
+      Ambulatne sōlus in hortō an cum aliīs?
+    </div>
+
+    <div class="line-container" id="ancilla.8">
+      <div class="line-character">Ancilla</div>
+      Nōn sōlus sed cum puerō Carolō ambulat.
+    </div>
+
+    <div class="line-container" id="cassius.9">
+      <div class="line-character">Cassius</div>
+      Sine dubiō hortus pulcher est.
+    </div>
+
+    <div class="line-container" id="ancilla.10">
+      <div class="line-character">Ancilla</div>
+      Sānē, et rosārum plēnus est. Nōnne rosās amās?
+    </div>
+
+    <div class="line-container" id="cassius.11">
+      <div class="line-character">Cassius</div>
+      Valdē rosās rubrās amō.
+    </div>
+
+    <div class="line-container" id="ancilla.12">
+      <div class="line-character">Ancilla</div>
+      Eccam rosam rubram quae est ex dominī hortō! <i>(Rosam Cassiō dat.)</i>
+    </div>
+
+    <div class="line-container" id="cassius.13">
+      <div class="line-character">Cassius</div>
+      Agō tibi grātiās. Valē!
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>Ancilla</b> maid-servant;
+      <b>iānuam</b> door;
+      <b>Salvē</b> hail;
+      <b>Quis</b> who;
+      <b>probus</b> true;
+      <b>hortō</b> garden;
+      <b>ambulat</b> is walking;
+      <b>Mē miserum</b> how unfortunate;
+      <b>Carolō</b> Charles;
+      <b>Valdē</b> exceedingly;
+      <b>rubrās</b> red;
+      <b>Eccam</b> here is;
+      <b>rosam</b> a rose;
+      <b>rubram</b> red;
+      <b>Agō tibi grātiās</b> I thank you;
+      <b>Valē</b> good by.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 10–11.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

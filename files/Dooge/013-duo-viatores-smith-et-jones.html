@@ -1,0 +1,162 @@
+---
+title: "Colloquia Latīna — Duo Viātōrēs, Smith et Jones"
+subtitle: "Colloquium Tertium Decimum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Travel
+difficulty: Easy
+sequence: '013'
+character_count: 2
+permalink: /dooge/013-duo-viatores-smith-et-jones/
+source_pages: p30–31
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Smith, Jones
+    </div>
+
+    <div class="line-container" id="smith.1">
+      <div class="line-character">Smith</div>
+      Ō salvē, viātor.
+    </div>
+
+    <div class="line-container" id="jones.2">
+      <div class="line-character">Jones</div>
+      Et tū salvē, aliēne. Quod nōmen est tibi?
+    </div>
+
+    <div class="line-container" id="smith.3">
+      <div class="line-character">Smith</div>
+      Mihi nōmen est Smith. Et tibi?
+    </div>
+
+    <div class="line-container" id="jones.4">
+      <div class="line-character">Jones</div>
+      Mihi nōmen est Jones, nōmen clārum et commūne multīs hominibus. Esne Americānus?
+    </div>
+
+    <div class="line-container" id="smith.5">
+      <div class="line-character">Smith</div>
+      Minimē. Ego quidem deōrum benevolentiā, Anglicus sum.
+    </div>
+
+    <div class="line-container" id="jones.6">
+      <div class="line-character">Jones</div>
+      Esne ex urbe an ex agrīs?
+    </div>
+
+    <div class="line-container" id="smith.7">
+      <div class="line-character">Smith</div>
+      Ego ex Londiniō maximā orbis terrae urbe sum.
+    </div>
+
+    <div class="line-container" id="jones.8">
+      <div class="line-character">Jones</div>
+      Dī bonī! māiōrēs in Americā urbēs quam Londinium habēmus.
+    </div>
+
+    <div class="line-container" id="smith.9">
+      <div class="line-character">Smith</div>
+      Mihi, male, falsa verba nārrās.
+    </div>
+
+    <div class="line-container" id="jones.10">
+      <div class="line-character">Jones</div>
+      Minimē vērō. America habet montēs altiōrēs, flūmina longiōra, agrōs meliōrēs, populum fortiōrem quam Anglia.
+    </div>
+
+    <div class="line-container" id="smith.11">
+      <div class="line-character">Smith</div>
+      Tū es audāx atque nōn sine contumēliā. Nam herclē America est tantum idōnea ferīs nōn hominibus. Itaque laetor quod Anglicus sum.
+    </div>
+
+    <div class="line-container" id="jones.12">
+      <div class="line-character">Jones</div>
+      Sine dubiō, stultus semper suā stultitiā laetātur.
+    </div>
+
+    <div class="line-container" id="smith.13">
+      <div class="line-character">Smith</div>
+      Et vēra dīcere Americānus nēquāquam potest. Nōlī rogāre Americānum sententiam suam dē Angliā.
+    </div>
+
+    <div class="line-container" id="jones.14">
+      <div class="line-character">Jones</div>
+      Nēve Anglum dē Americā.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>commūne</b> common;
+      <b>Anglicus</b> English;
+      <b>orbis terrae</b> in the world;
+      <b>herclē</b> indeed;
+      <b>stultus</b> a fool;
+      <b>stultitiā</b> folly;
+      <b>vēra</b> the truth;
+      <b>nēquāquam</b> not at all;
+      <b>Nōlī</b> don't;
+      <b>Angliā</b> England;
+      <b>Nēve</b> Nor;
+      <b>Anglum</b> an Englishman.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 30–31.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

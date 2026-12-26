@@ -1,0 +1,156 @@
+---
+title: "Colloquia Latīna — Frāter et Sorōrcula"
+subtitle: "Colloquium Sextum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- School
+- Family & Home
+difficulty: Easy
+sequence: '006'
+character_count: 2
+permalink: /dooge/006-frater-et-sororcula/
+source_pages: p16–17
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Sorōrcula, Frāter
+    </div>
+
+    <div class="line-container" id="sororcula.1">
+      <div class="line-character">Sorōrcula</div>
+      Fuīstīne in lūdō, mī frāter, hodiē?
+    </div>
+
+    <div class="line-container" id="frater.2">
+      <div class="line-character">Frāter</div>
+      Sānē fuī, mea sorōrcula.
+    </div>
+
+    <div class="line-container" id="sororcula.3">
+      <div class="line-character">Sorōrcula</div>
+      Magister, crēdō, mōrōsus erat.
+    </div>
+
+    <div class="line-container" id="frater.4">
+      <div class="line-character">Frāter</div>
+      Minimē. Numquam mōrōsus est, benīgnus semper, atque hodiē fābulam grātam discipulīs nārrāvit.
+    </div>
+
+    <div class="line-container" id="sororcula.5">
+      <div class="line-character">Sorōrcula</div>
+      Itane? Mihi, cāre frāter, fābulam nārrā. Fuitne dē leōne?
+    </div>
+
+    <div class="line-container" id="frater.6">
+      <div class="line-character">Frāter</div>
+      Minimē vērō; sed dē Iūliō Caesare, populī Rōmānī clārō imperātōre.
+    </div>
+
+    <div class="line-container" id="sororcula.7">
+      <div class="line-character">Sorōrcula</div>
+      Nōnne Caesar bella proeliaque amāvit?
+    </div>
+
+    <div class="line-container" id="frater.8">
+      <div class="line-character">Frāter</div>
+      Amāvit; neque Helvētiōs neque Germānōs timēbat.
+    </div>
+
+    <div class="line-container" id="sororcula.9">
+      <div class="line-character">Sorōrcula</div>
+      Sine dubiō fuit malus vir.
+    </div>
+
+    <div class="line-container" id="frater.10">
+      <div class="line-character">Frāter</div>
+      Errāvīstī, mea sorōrcula; hostibus quidem malus erat, sed bonus amīcīs. Multīs et māgnīs proeliīs Galliam tōtam superāvit, et deinde . . .
+    </div>
+
+    <div class="line-container" id="sororcula.11">
+      <div class="line-character">Sorōrcula</div>
+      Haec fābula mē nōn dēlectat. Potius nārrā, amābō tē, dē leōne.
+    </div>
+
+    <div class="line-container" id="frater.12">
+      <div class="line-character">Frāter</div>
+      Sērō est. Posteā dē leōne nārrābō. Optimē valē.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>lūdō</b> school;
+      <b>hodiē</b> to-day;
+      <b>crēdō</b> I suppose;
+      <b>grātam</b> nice;
+      <b>Itane</b> indeed;
+      <b>timēbat</b> feared;
+      <b>hostibus</b> to his foes;
+      <b>quidem</b> to be sure;
+      <b>deinde</b> then;
+      <b>Haec</b> this;
+      <b>dēlectat</b> interest;
+      <b>Potius</b> rather;
+      <b>amābō tē</b> please;
+      <b>Sērō</b> too late;
+      <b>Optimē valē</b> good-night.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 16–17.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,139 @@
+---
+title: "Colloquia Latīna — Clymenē et Phaethon"
+subtitle: "Colloquium Sextum Decimum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Mythology
+difficulty: Moderate
+sequence: '016'
+character_count: 2
+permalink: /dooge/016-clymene-et-phaethon/
+source_pages: p36–37
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Phaethon, Clymenē
+    </div>
+
+    <div class="line-container" id="phaethon.1">
+      <div class="line-character">Phaethon</div>
+      Māximae cūrae, mea māter, pectus meum tenent.
+    </div>
+
+    <div class="line-container" id="clymene.2">
+      <div class="line-character">Clymenē</div>
+      Quid est tibi, mī fīlī? Dīc mātrī dolōrem tuum et auxilium dare fortasse tibi poterit.
+    </div>
+
+    <div class="line-container" id="phaethon.3">
+      <div class="line-character">Phaethon</div>
+      Dīcam, quod diūtius tacēre nōn possum. Nōstīne Epaphum, fīlium Iovis?
+    </div>
+
+    <div class="line-container" id="clymene.4">
+      <div class="line-character">Clymenē</div>
+      Vērō nōvī. Cūr quaeris?
+    </div>
+
+    <div class="line-container" id="phaethon.5">
+      <div class="line-character">Phaethon</div>
+      Manē et tū audiēs. Ille est valdē superbus Iove parente neque nēminī cēdit. Etenim herī, māgna dīcēns, ego dē patre meō, Phoebō, Sōle clārissimō, glōriābar, sed Epaphus, plēnus invidiāe, nōn tulit. “Nōn tuus pater” inquit, “est Phoebus, et Clymenē, māter tua, tē stultum fābulā inānī fefellit.” Ego pudōre, dolōre, tacēbam.
+    </div>
+
+    <div class="line-container" id="clymene.6">
+      <div class="line-character">Clymenē</div>
+      Meherclē! cūr nōn negāvīstī? Iūrō per omnēs deōs et deās Phoebum patrem tuum esse.
+    </div>
+
+    <div class="line-container" id="phaethon.7">
+      <div class="line-character">Phaethon</div>
+      Nōn negāre poteram. Nūlla pīgnora habeō. Ergō tū, cāra māter, dā pīgnora mihi.
+    </div>
+
+    <div class="line-container" id="clymene.8">
+      <div class="line-character">Clymenē</div>
+      Cōnsilium melius mihi in animō est. Nōn longus labor tibi, Ō Phaethon, est ad caelum iter facere. Sī igitur animum habēs, gradere, atque Deus diēī, tuus pater, fidem tibi dē hīs rēbus dabit.
+    </div>
+
+    <div class="line-container" id="phaethon.9">
+      <div class="line-character">Phaethon</div>
+      Faciam et mihi deī adsint.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>pectus</b> breast;
+      <b>tacēre</b> to be silent;
+      <b>Nōstīne</b> do you know;
+      <b>Iovis</b> of Jupiter;
+      <b>audiēs</b> you will hear;
+      <b>valdē</b> very;
+      <b>cēdit</b> yields to;
+      <b>fefellit</b> has deceived;
+      <b>pudōre</b> shame;
+      <b>Iūrō</b> I swear;
+      <b>pīgnora</b> proofs;
+      <b>tibi</b> for you;
+      <b>gradere</b> climb up;
+      <b>hīs</b> these.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 36–37.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
