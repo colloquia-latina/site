@@ -1,0 +1,122 @@
+---
+title: Schola Lūdus, Pars III - Āctus Tertius, Scēna Septima
+subtitle: Cleanthēs, Frēnārius, Ephippiārius, Marsūpiārius, Sāpōnārius, Cērārius, Pectinārius, Scōpulārius
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars III
+topic:
+- Craftsmanship
+difficulty: Challenging
+sequence: '315'
+character_count: 8
+permalink: /comenius/schola-ludus-3-3-7/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Cleanthēs, Frēnārius, Ephippiārius, Marsūpiārius, Sāpōnārius, Cērārius, Pectinārius, Scōpulārius
+    </div>
+
+    <div class="line-container" id="Cleanthes.01">
+      <div class="line-character">Cleanthēs</div>
+      <i>Tandem veniant, quī ex animālium quārumcumque exuviīs ūtēnsilia quaecumque parant.</i>
+    </div>
+
+    <div class="line-container" id="Actio.02">
+      <i>(Ingredienturque septem suīs cum operibus, quae ostentantēs ita dīlaudābunt.)</i>
+    </div>
+
+    <div class="line-container" id="Frenarius.03">
+      <div class="line-character">Frēnārius</div>
+      1. Ego Frēnārius ē coriō Frēnōs, variaque lōrāmenta, parō Aurīgīs.
+    </div>
+
+    <div class="line-container" id="Ephippiarius.04">
+      <div class="line-character">Ephippiārius</div>
+      2. Ego ex iīsdem Equitibus parō Ephippia, Sclopētāriās thēcās, &amp; similia.
+    </div>
+
+    <div class="line-container" id="Marsupiarius.05">
+      <div class="line-character">Marsūpiārius</div>
+      3. Ego ecce Marsūpia, Crumēnās, Vīdulōs, Bulgās parō. Praemūniō item capitellīs ligulās.
+    </div>
+
+    <div class="line-container" id="Saponarius.06">
+      <div class="line-character">Sāpōnārius</div>
+      4. Mea ars est ē sēbō coquere Sāpōnem, sēbāreque candēlās.
+    </div>
+
+    <div class="line-container" id="Cerarius.07">
+      <div class="line-character">Cērārius</div>
+      5. Mea vērō fundere fāculās cēreās, aut trahere fūniculōrum īnstar, &amp; circumvolvere Lychnūchō.
+    </div>
+
+    <div class="line-container" id="Pectinarius.08">
+      <div class="line-character">Pectinārius</div>
+      6. Mea cōnficere Pectinēs, corneōs, eburneōs, ligneōs, rārīs &amp; dēnsīs dentibus distīnctōs, prō pectendīs capillīs: prō cōmendīs autem comīs pectinēs sētāceōs.
+    </div>
+
+    <div class="line-container" id="Scopularius.09">
+      <div class="line-character">Scōpulārius</div>
+      7. Ego scōpulārius concinnō prō vestibus pūrgandīs, aut parietibus albandīs, &amp; aliōs in ūsūs, Sētācea: sētās aptē agglūtinans scāpō ligneō.
+    </div>
+
+    <div class="line-container" id="Actio.10">
+      <i>(Mūsica.)</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars III.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

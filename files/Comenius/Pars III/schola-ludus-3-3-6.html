@@ -1,0 +1,113 @@
+---
+title: Schola Lūdus, Pars III - Āctus Tertius, Scēna Sexta
+subtitle: Cleanthēs, Restiō, Vīminārius, Crībrārius, Dōliārius, Arculārius, Tornātor
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars III
+topic:
+- Craftsmanship
+difficulty: Challenging
+sequence: '314'
+character_count: 7
+permalink: /comenius/schola-ludus-3-3-6/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Cleanthēs, Restiō, Vīminārius, Crībrārius, Dōliārius, Arculārius, Tornātor
+    </div>
+
+    <div class="line-container" id="Cleanthes.01">
+      <div class="line-character">Cleanthēs</div>
+      Ingrediantur iam Opificēs, quī ex vegetābilibus, Līnō, Cannabi, Virgultīs, Lignīs, necessāriam parant supellectilem.
+    </div>
+
+    <div class="line-container" id="Actio.02">
+      <i>(Ingrediantur ergō sex persōnae, &amp; loquentur ōrdine sīc.)</i>
+    </div>
+
+    <div class="line-container" id="Restio.03">
+      <div class="line-character">Restiō</div>
+      1. <i>(stūpā cīnctus &amp; fūnēs gestāns manibus)</i> Ego Fūnēs &amp; Fūniculōs ē cannabi &amp; stūpā, Restēs autem ex Arborum librīs, torqueō.
+    </div>
+
+    <div class="line-container" id="Viminarius.04">
+      <div class="line-character">Vīminārius</div>
+      2. <i>(Virgulta &amp; corbem ferēns)</i> Meum est sirpāre Corbēs ē vīminibus: quandoque dēcorticātīs &amp; exalburnātīs. <i>Ecce!</i>
+    </div>
+
+    <div class="line-container" id="Cribrarius.05">
+      <div class="line-character">Crībrārius</div>
+      3. <i>(Crībrum, capsāsque ferēns, rotundam &amp; oblongam)</i> Ego faciō Crībra ex assulīs flexilibus, attenuātīs, rotundātisque. Item capsās, rotundās vel ovālēs. <i>En!</i>
+    </div>
+
+    <div class="line-container" id="Doliarius.06">
+      <div class="line-character">Dōliārius</div>
+      4. <i>(suīs cum armīs; parātōque labrō &amp; dōliolō)</i> Mē Viētōrem vocant, &amp; Dōliārium, quī dōliāria cōnficiō vāsa. <i>Vidēte hīc Dōlium!</i> Partēs, ex quibus compositum est, sunt 1. sēcāmenta in longum: deinde in lātum funda duo, antīcum &amp; postīcum. Circulī dēnique istī viminei, sēcāmenta cōnstringentēs. Observāte &amp; Forāmina duo: superius in sēcāmentō, prō īnfūsiōne liquōris; &amp; īnferius in fundō, prō ēmissiōne. Illud occlūditur operculō, seu obtūrāmentō, hōc Siphōne <i>(tālī)</i> aut epistomiō <i>(tālī)</i>.
+    </div>
+
+    <div class="line-container" id="Arcularius.07">
+      <div class="line-character">Arculārius</div>
+      5. <i>(cum īnstrūmentīs suīs)</i> Ego tabulāta cōnstruēns opera, asserem dīvidō Serrā, &amp; ēdolō Runcinā, &amp; dēplānō Plānulā; plūrēs tabulās adūnō impāge <i>(aut subscūde)</i> ecce! &amp; conglūtinō glūtine: atque ut niteant quae nitēre dēbent, colōrō, colōremque superlinō vernice.
+    </div>
+
+    <div class="line-container" id="Tornator.08">
+      <div class="line-character">Tornātor</div>
+      6. Ego subtīlitāte omnēs vōs vincō: hōc tornō meō ad omne beneplacitum meum corrotundāns ligna, cornua, ebora, &amp; quidquid placet <i>(Ecce)</i> Mihīne palma negetur?
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars III.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
