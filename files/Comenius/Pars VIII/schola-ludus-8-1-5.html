@@ -1,0 +1,85 @@
+---
+title: Schola Lūdus, Pars VIII - Āctus Prīmus, Scēna Quīnta
+subtitle: Ptolomaeus
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VIII
+topic:
+- Politics
+- Royal Court
+difficulty: Challenging
+sequence: '806'
+character_count: 1
+permalink: /comenius/schola-ludus-8-1-5/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Ptolomaeus
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      <i>Rēx sōlus, obambulāns meditābundus: tandem cōnsistet.</i>
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.02">
+      <div class="line-character">Ptolomaeus</div>
+      Istaene sunt Rēgum dēliciae? Ex tantā tranquillitāte tantās procellās! quam īnspērātō, quam subitō, ortās! Populus meus tōtus, ut videō, trepidat: Ego vērō illōrum causā angor. Sed <i>bonae causae fīdūcia</i> mihi <i>animum addit</i>, nōn dēfore tantae perfidiae ultōrem. Ō iūstitiae Praeses, respice! Sed &amp; mihi faciendum est, unde Populus meus agnōscat prō lēge &amp; grege morī mē parātum. Absit dēspondēre animum! Gubernātor in tempestāte agnōscitur. Nunc disposita sunt omnia, ut in recentī potuēre tumultū. Sī ferōx hostis pācificātiōnem renuat, proficīscar ipse in castra mea, intererōque expedītiōnī; ut meī mē semper videntēs praesentem, animōsius agant.
+      <br />Utinam vērō redeant aliquī ēmissōrum, ut quid fīat cognōscam!
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VIII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,127 @@
+---
+title: Schola Lūdus, Pars VIII - Āctus Prīmus, Scēna Octāva
+subtitle: Rūsticus, Ptolomaeus, Opifex, Platō, Mīles, Sōcratēs, Apollōnius
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VIII
+topic:
+- Military
+difficulty: Challenging
+sequence: '809'
+character_count: 7
+permalink: /comenius/schola-ludus-8-1-8/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Rūsticus, Ptolomaeus, Opifex, Platō, Mīles, Sōcratēs, Apollōnius
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      <i>Rūsticus quasi fugiēns currat in Theātrum lāmentāns.</i>
+    </div>
+
+    <div class="line-container" id="Rusticus.02">
+      <div class="line-character">Rūsticus</div>
+      Heu miserō mihi, quō mē vertam? quō fugiam? Hostis perrūpit claustra, īnfūdit sē ut dīluvium in Terram nostram, ferrō &amp; igne vāstat omnia: Heu heu! Meī quoque omnēs trucīdātī sunt, sōlus effūgī: Hem!
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.03">
+      <div class="line-character">Ptolomaeus</div>
+      Audītisne? Ecce sēcūritās nostra!
+    </div>
+
+    <div class="line-container" id="Actio.04">
+      <i>(Complōsīs manibus.)</i>
+    </div>
+
+    <div class="line-container" id="Opifex.05">
+      <div class="line-character">Opifex</div>
+      <i>(cruōre faedatus quasi vulnerātus itidem anhēlus)</i> Īnfēlīx patria, iam perībis! Ō īnfēlīcēs patriae dēfēnsōrēs, ubi nunc estis? cūr Patriam nōn dēfenditis? Hostis impūne grassātur, incendiīs ac caedibus implet omnia.
+    </div>
+
+    <div class="line-container" id="Plato.06">
+      <div class="line-character">Platō</div>
+      Hem barbariem!
+    </div>
+
+    <div class="line-container" id="Miles.07">
+      <div class="line-character">Mīles</div>
+      <i>(ē castrīs ad Rēgem currēns)</i> Dux meus mē ad Tē mittit, ō Rēx, nē pavēscās, sī quī advolābunt rūmōrēs. Perrūpit hostis, saevīre incipit: sed cui compescendō nostrī exercitus iam sē accingunt, brevī accipiēs laetiōra.
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.08">
+      <div class="line-character">Ptolomaeus</div>
+      Utinam laetiōra! anceps est ālea bellī.
+    </div>
+
+    <div class="line-container" id="Socrates.09">
+      <div class="line-character">Sōcratēs</div>
+      Cōnfīde Rēx! penes nōs bona causa: Triumphābimus.
+    </div>
+
+    <div class="line-container" id="Apollonius.10">
+      <div class="line-character">Apollōnius</div>
+      
+      <div class="line-poetry">
+        <i>Frangit &amp; attollit vīrēs in Mīlite causa:</i> <br />
+        <i>Quae nisi iūsta subest, excutit arma pudor.</i>
+      </div>
+      Aut sī nōn pudor, Deus, cuius est vindicta.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VIII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

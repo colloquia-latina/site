@@ -1,0 +1,74 @@
+---
+title: Schola Lūdus, Pars VIII - Epilogus
+subtitle: Ad Spectātōrēs
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VIII
+topic:
+- Theater
+difficulty: Challenging
+sequence: '819'
+character_count: 1
+permalink: /comenius/schola-ludus-8-epilogus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      Eminentissimī Virī, quīcumque honōrātā praesentiā Vestrā praesentem āctum ōrnāre dignātī estis, mē pusillum etiam audīte. Agendae enim sunt vōbīs ā mē, omnium nōmine, grātiae: exquirenda dē speciminibus dīligentiae nostrae iūdicia: fundendaque ūnanimiter, prō ulteriōre successū bonō, ad Deum vōta. Prīmum illud mōre fit, ideōque brevibus expedīrī poterit: alterum plūs habet mōmentī: tertium vērō plūrimum. Habēte igitur grātiās Amplissimī Patrōnī &amp; Fautōrēs, quod Scholasticōs nostrōs spectandō lūdōs, dīligentiae nostrae addere nōn intermittātis calcar. Vidētisne autem, quaesumus Vōs, Exercitiī huius iam tandem scopum &amp; ūsum? Spērō: Sīc enim in cōnspectū Vestrō omnia maiōra Mundī, Vītaeque hūmānae negōtia, recitābāmus, &amp; āctiōnibus vīvīs repraesentābāmus, ut sēriīs quibusdam negōtiīs Nōs &amp; Vōs interfuisse vidērī, cumque frūctū ōlim interfutūrōs (dabit Deus) spērārī possit. Quippe octo id genus amoenīs Āctibus, annuō spatiō, succīnctam Rērum omnium synopsin, tōtīusque Latīnae linguae medullam, exhausimus, &amp; ingeniō subēgimus, cum Deō. Redīreque hoc idem, &amp; in orbem circumīrī, poterit quotannīs. DEUS modo sit nōbīs auxiliō! Custōs Isrāēlis custōdiat sibi <i>Ecclēsiam</i> suam! <i>Deus</i> pācis det nōbīs pācis halcyōnia! sublātīs perniciōsīs ex hūmānō genere bellīs, exstirpātisque errōribus, haeresibus, īdōlīs, omnibusque Deum vērum modīs falsīs &amp; vānīs colendī rītibus. <i>Iehōva sōspitātor noster servet nōbīs &amp; Scholae ac Ecclēsiae huic summōs Maecēnātēs, simul Fautōrēs ac Benefactōrēs nostrōs, quam diūtissimē incolumēs! Corōnetque hāc in Scholā docentium &amp; discentium labōrēs! ut sēmentis dīligentiae nostrae exeat in pulcherrimam pūblicī bonī, quōquōmodo per nostram quoque tenuitātem prōmovendī messem. Exaudiat vōta, faciātque rata, quī sōlus potest, Deus! Vōs autem longum valēte, perpetuumque salvēte!</i>
+      <br /><i>Iehōvae Zebaoth, ā quō, per quem, &amp; in quem sunt omnia, aeternum individuae adorandae</i> TRIŪNITĀTĪ, <i>sit honor in saecula saeculōrum, Āmēn. Halleluiah!</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VIII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
