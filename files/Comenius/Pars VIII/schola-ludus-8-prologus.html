@@ -1,0 +1,75 @@
+---
+title: Schola Lūdus, Pars VIII - Prologus
+subtitle: Rēs in Rēgnō, & Religiōne, Dīvīnāque Prōvidentiā concurrentēs, repraesentāns
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VIII
+topic:
+- Theater
+difficulty: Challenging
+sequence: '801'
+character_count: 1
+permalink: /comenius/schola-ludus-8-prologus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      <i>Spectātissimum Theātrum,</i>
+      <br /><i>Aristippus</i> Philosophus percōntantī cuidam; <i>Quaenam Adolēscentibus potissimum essent discenda?</i> Respondit: <i>Quae Virīs futūra sunt ūsuī.</i> Rēctē utique: quia <i>nōn Scholae discere dēbēmus, sed Vītae.</i> Quippe nōn semper futūrī Puerī, Scholasticī: sed Virī Oeconomicī, Politicī, Ecclēsiasticī. Quālia igitur nōbīs quoque ōlim Virīs ex ūsū futūra sunt, tālibus nōs iam adolēscentēs puerōs hāc Vestrā in Scholā imbuī, testēs eritis hodiē. Lūdicrē sīquidem &amp; puerīliter, sed nōn lūdicra &amp; puerīlia, agitābimus in cōnspectū Vestrō. Rēs erunt quae nōn rīsum, sed lacrimās, movēre merēbuntur: Bella, caedēs, sanguinis dīluvia, quibus sē vāstat hūmānum genus: Īdōlolatrīa item, blasphēmiae, superstitiōnēs, quibus ā creātūrā suā, homine, irrītātur DEUS. Nōn tamen sine solātiō, quod nihil fīat nisi cōnsciā supernā prōvidentiā, omnia mala in fīnem bonum, glōriae suae &amp; salūtī piōrum īnservientem, dispōnente. Sed praeibit pācātus Rēgnī status: quālem sub Rēgibus ac Prīncipibus, Magistrātibusque bonīs, piīs, sapientibus concēdere solet DEUS. Sīcut &amp; Religiōnis vērae, quālem īnstituit Deus, &amp; in mediīs extrāneārum Religiōnum tenebrīs cōnservāre nōn intermittit, generālis quaedam <i>Idea.</i>
+      <br />Sī ergō umquam fuistis attentī, honōrandī Dominī, nunc excitātīs adeste sēnsibus! Hāc etiam occāsiōne pācem &amp; bona Ecclēsiae &amp; Patriae apprecantēs: Bella vērō &amp; mala cūncta ut āvertat Deus, tacitīs suspīriīs ōrantēs.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VIII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

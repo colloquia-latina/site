@@ -1,0 +1,101 @@
+---
+title: Schola Lūdus, Pars VIII - Āctus Secundus, Scēna Prīma
+subtitle: Ptolomaeus, Sōcratēs
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VIII
+topic:
+- Religion
+difficulty: Challenging
+sequence: '812'
+character_count: 2
+permalink: /comenius/schola-ludus-8-2-1/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Ptolomaeus, Sōcratēs
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      (Religiōnis continēns lustrātiōnem.)
+    </div>
+
+    <div class="line-container" id="Actio.02">
+      <i>Rēx cum Sōcrate.</i>
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.03">
+      <div class="line-character">Ptolomaeus</div>
+      Amīcī, Est Deus in Caelīs rēgnāns, cuius voluntāte etiam in Terrīs fīunt omnia: quī Rēgibus dat victōriās, omnibusque Terrae habitātōribus vītam &amp; omnia, sī illī serviant pūrō corde: sīcut ex librīs <i>Deī deōrum</i>, quī est <i>Deus Isrāēlis</i>, didicī. Dē huius itaque cultū iam sermōnēs cōnferre placet.
+    </div>
+
+    <div class="line-container" id="Socrates.04">
+      <div class="line-character">Sōcratēs</div>
+      Piae, prōrsusque Rēge dignae cōgitātiōnēs sunt, <i>Rēgis Rēgum</i> tuērī honōrem. Sed &amp; ōrdō ipse lustrandārum <i>Rērum</i> eō nōs dūcit, ut quemadmodum hūcusque spectāvimus, quōmodo <i>Hominēs</i> tractent <i>Rēs</i>, &amp; <i>Sēipsōs</i>; videāmus quoque <i>āctiōnēs</i> eōrundem <i>reflexās in Deum</i>. Putō autem dē rēbus ad <i>Religiōnem</i> spectantibus, nōn sine praesentiā virōrum <i>Religiōsōrum</i>, quōs vocāmus <i>Theologōs</i>, agendum esse. Placeat itaque Maiestātī Rēgiae eōs accersī.
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.05">
+      <div class="line-character">Ptolomaeus</div>
+      Iam cūrāvimus, spērō adesse. Vocentur.
+    </div>
+
+    <div class="line-container" id="Actio.06">
+      <i>(Apollōnius exībit vocātum.)</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VIII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
