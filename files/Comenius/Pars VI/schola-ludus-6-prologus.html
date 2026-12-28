@@ -1,0 +1,76 @@
+---
+title: Schola Lūdus, Pars VI - Prologus
+subtitle: Vītam Hominum Mōrālem ad vīvum repraesentāns
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VI
+topic:
+- Theater
+difficulty: Challenging
+sequence: '601'
+character_count: 1
+permalink: /comenius/schola-ludus-6-prologus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      <i>Generōsī &amp; Reverendī Dominī Scholarchae, tōtaque Illūstris Spectātōrum Corōna.</i>
+      <br />Cōnspectus Vester grātissimus est nōbīs, Litterāriae Vestrae turbae, quī sub Deī &amp; Celsissimae Prīncipis umbrā, in hōc Parnassō Vestrō, cum Mūsīs &amp; Grātiīs dēliciāmur; Quid autem vēnistis dēnuō spectātum? Nostrōsne in studiīs hōc iterum mēnse prōgressus? Hanc esse Vestram mentem agnōscimus, meritōque Voluntātī Vestrae pārēmus, &amp; cōram Vōbīs compārēmus: seu exāminandī sigillātim, seu spectandī conglobātim, lūdentēs iterum ērudītum aliquem Lūdum in cōnspectū Vestrō. Ecquid autem hoc erit? Summam hodiernī Āctūs expōnere Vōbīs hōc praeloquiō mihi est iniūnctum: ut, quid futūrum sit praesciī, oculātiōrēs adsītis.
+      <br /><i>Rēx Ptolomaeus</i> hodiē nōn prōdībit: Nūllam hodiē vidēbitis pompam, sed vidēbitis rem seriam, sī umquam. Prōdībit Adolēscēns, eā cōnstitūtus aetāte, quae aliquō rērum in mundō gustū acceptō, ad bonī vel malī optiōnem aspīrāre solet; sed ambiguō, quemadmodum imperītīs accidit, cōnsiliō. Huic obviābit turba profānī sodālitiī, Voluptātēs illī, &amp; Vītae licentiam, commendantis. Sed interveniēns Philosophus mōrālis, Vir gravis &amp; honestus, incrēpābit istōs, hunc autem melius īnfōrmāre incipiet: dēdūcēns eum inde per omnia Virtūtum &amp; Vitiōrum Theātra: eō effectū, ut Adolēscēns conceptō Vitiōrum odiō, Virtūtum viam sibi calcandam ēlectūrus sit.
+      <br />Habētis Lūdī summam. Praemoneō autem: Nē quisquam spectāculō huic tamquam aliēnō negōtiō interesse velit. Mūtātō nōmine dē Tē Fābula nārrātur, &amp; nārrābitur. Suum ante sē quisque Vestrum hodiē habēbit speculum: in quō, quālis esse dēbeat, aut nōn dēbeat; &amp; num tālis sit, aut nōn sit, vidēre poterit. Ubi sī sē vitiōsum, ignāvum, temerārium, lascīvum, avārum, ambitiōsum, iniūstum, aut aliquid hīs simile, vidēbit: ēmendandī suī, foeditātemque Vitiī suī in oppositae Virtūtis speciōsum decus commūtandī, habēbit occāsiōnem. Adeste animīs, quī adestis corporibus!
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VI.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
