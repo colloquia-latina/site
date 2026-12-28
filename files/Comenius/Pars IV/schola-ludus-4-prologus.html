@@ -1,0 +1,78 @@
+---
+title: Schola Lūdus, Pars IV - Prologus
+subtitle: In quā Schola triviālis, quōmodo in Lūdum trānsfōrmārī possit, ad vīvum repraesentātur
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars IV
+topic:
+- Theater
+difficulty: Challenging
+sequence: '401'
+character_count: 1
+permalink: /comenius/schola-ludus-4-prologus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      <i>Magnificī &amp; Generōsī, Venerābilēs &amp; praeclārī Virī, tōtaque eximia Spectātōrum corōna!</i>
+      <br />IN Schola, dē Schola, &amp; prō Schola, verba fierī convenientissimum. Nōs igitur, quia in Schola tam sōlemniter congregātī sumus, dē Schola loquāmur, &amp; prō Schola agāmus, quidquid possumus. Quid autem illud est quod possumus? Prīmum, Vōta fundere, ut Scholīs bene sit, huic nostrae &amp; aliīs. Deinde annītī, ut bene sit: quod obtinētur, sī Docentēs &amp; discentēs officium faciant, dīligenter docendō, dīligenterque discendō. Sed &amp; Dominī Scholarchae dīligenter, Scholās vīsitandō, utque omnia rēctē fiant dispōnendō, monendō, urgendō. Quōrum omnium fūnctiōnēs &amp; mūnia, dum Vōbīs particulātim hodiē ē mediō Discipulōrum Scholae Vestrae quīdam (modo illō quem Vōbīs, tamquam amoenum, probārī satis iam certī sumus) ob oculōs pōnent. Vōs Patrōnī &amp; amīcī animō benevolō, sēnsibusque excitātīs, adeste!
+    </div>
+
+    <div class="line-container" id="Actio.02">
+      <i>(Honōre exhibitō Scēnā recēdet.)</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars IV.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
