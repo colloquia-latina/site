@@ -1,0 +1,85 @@
+---
+title: Schola Lūdus, Pars I - Āctus Tertius, Scēna Secunda
+subtitle: Chymius
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars I
+topic:
+- Nature
+difficulty: Challenging
+sequence: '111'
+character_count: 1
+permalink: /comenius/schola-ludus-1-3-2/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Chymius
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      <i>Chymius (id est Humorista, ab χυμὸς, Humor, succus.)</i>
+    </div>
+
+    <div class="line-container" id="Chymius.02">
+      <div class="line-character">[Chymius]</div>
+      Corpora ex Elementīs concrēta, sed fluxa, spectāculō hūcusque fuērunt exposita; <i>Nūbēs, Imbrēs, Bullae, Stīriae, Glaciēs, Halōnēs, Iridēs, Fulgura,</i> variīque sub terrā <i>Fluōrēs.</i> Ego fīxiōra narrāre incipiam, <i>Succōs Minerālēs:</i> quī sunt subterrāneus fluor, leviculā tantum alterātiōne coalēscēns, sapōreque aliquō, &amp; aliā quāpiam singulārī proprietāte characterizātus. Differentiam accipiunt ā dissolvendī suī modō. Quīdam enim sunt <i>liquābilēs</i> Aquā; aliī <i>īnflammābilēs</i> igne; aliī <i>friābilēs</i> in pulverem. <i>Liquābilis</i> est omnis <i>Salsūgo,</i> in aquā diffluēns, in igne dissiliēns &amp; crepitāns <i>(ostendet hoc utrumque)</i> Ita ecce facit <i>Sal commūne,</i> ubique nōtum: sīve sit fossītium (quod lapidēscit) sīve dēcoctum. Itemque <i>Alūmen,</i> dulciter stīpticum: &amp; <i>Vitriolum,</i> ācriter stīpticum: &amp; <i>Nitrum,</i> subācidum: quod aliās <i>Sal nitrī,</i> &amp; quandō in lapidem concrēvit, <i>Salpetrae,</i> vocitātur. <i>(Omnia haec dēbent ostendī.)</i> <i>Īnflammābilis</i> igne est quaelibet Terrae pinguēdo, sīve fuerit concrēta sīve liquida. Ut est <i>Sulphur,</i> ignem concipiēns celerrimē: &amp; <i>Naphtha,</i> etiam dēprocul flammāscēns (quam <i>oleum vīvum</i> vocant: sed quō nōs in Eurōpā dēstituimur): &amp; <i>Succinum</i> trānslūcidum, <i>Ambraque</i> frāgrantissima: &amp; alia <i>Bitūmina,</i> nōn ūnīus generis.
+      <br /><i>Succī concrētī friābilēs in pulverem,</i> &amp; convertibilēs in pigmenta, sunt haec: <i>Arsenicum</i> albēns (sed venēnātum,) <i>Auripigmentum</i> lūteum, <i>Sandaracha, &amp; Cinnabaris</i> rubicundae, <i>Stibiumque</i> (seu <i>Antimonium</i>) plumbeō colōre nitidum. Subtīliōrēs differentiās Succōrum minerālium nōrunt subtīliōrēs Chīmicī.
+    </div>
+
+    <div class="note">
+      A name in square brackets is not printed there in the book.<br />
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars I.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

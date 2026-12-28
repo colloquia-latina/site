@@ -1,0 +1,73 @@
+---
+title: Schola Lūdus, Pars I - Epilogus
+subtitle: Ad Scholarchās
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars I
+topic:
+- Theater
+difficulty: Challenging
+sequence: '123'
+character_count: 1
+permalink: /comenius/schola-ludus-1-epilogus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      Scēna perācta est, <i>Generōsī &amp; Reverendī Dominī Scholarchae.</i> Vidētisne quid in addiscendīs Linguīs &amp; Artibus bonīs <i>Comica</i> possit āctiō? Nōn Psittacōs vel Merulās audīvistis, ea quae nōn intellegunt dēblaterantēs: rem agī potius, quam dīcī, vīdistis. Intellegere enim nōs ea quae discimus, rērum, quās recitāmus, ad vīvum facta repraesentātiō apertē ostendit: nostrō &amp; vestrō sēnsuum oblectāmentō. Nam quod per nūdam expositiōnem vix trīmestrālis molestus obtinuisset labor, id per schēmatismōs, variamque rērum &amp; persōnārum interpolātiōnem iūcundus diērum aliquot obtinuit lūsus. Nōn suffēnī nōbīs sumus, Audītōrēs, nec inānēs vānae industriae vēnditātōrēs: Vōbīs īnspectantibus rēs vīvō patuit experīmentō, patēbitque in diēs melius, modo nōbīs favōrem nē subtrahite Vestrum. Nunc sī quid aberrātum est, memoriā vel āctiōne, condōnāte ōrāmus. Prīmum experientibus venia dēbētur. Valēte, &amp; Scholam, Studiaque nostra, Vōbīs habēte quam commendātissima.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars I.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,74 @@
+---
+title: Comenius
+type: Author
+permalink: /comenius/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Comenius'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        John Amos Comenius (Jan Amos Komenský) was a Czech teacher, theologian and reformer of education, born in Moravia in
+        1592. He became famous across Europe with his <i>Janua linguarum reserata</i> (1631), which taught Latin and the
+        names of things together. From 1650 to 1654 he directed the school at Sárospatak in Hungary, where he also wrote the
+        <i>Orbis sensualium pictus</i>. He lived in Amsterdam from 1656 and died there in 1670.
+        <br><br>
+        <i>Schola Ludus</i>, “School as Play”, turns the <i>Janua</i> into eight plays for schoolboys to act. King Ptolemy
+        and his four advisers, Plato, Eratosthenes, Apollonius and Pliny, summon experts of every kind, who show their
+        things on stage and name them in Latin.
+        <br><br>
+        The first of the eight plays, on the world of nature, is given here from the Amsterdam edition of 1657.
+        <br><br>
+        Sources: the book itself;
+        <a href="https://www.cabinet.ox.ac.uk/node/5315">University of Oxford, Cabinet</a>;
+        <a href="https://www.encyclopedia.com/science/dictionaries-thesauruses-pictures-and-press-releases/comenius-john-amos">Encyclopedia.com</a>.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
