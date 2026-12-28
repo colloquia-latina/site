@@ -1,0 +1,87 @@
+---
+title: Zappert
+type: Author
+permalink: /zappert/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Zappert'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        In 1858 Georg Zappert (1806–1859), a private scholar in Vienna, published a colloquia book which, according to
+        him, was written for the lessons of the future emperor Maximilian I when he was eight.
+        <br><br>
+        It is, however, almost certainly a forgery. Zappert is now widely believed to have spread multiple forgeries, most
+        famously an Old High German lullaby that even fooled Jacob Grimm. In 1970, Heinrich Fichtenau drew together
+        evidence that this work was another of his forgeries.
+        <br><br>
+        The text here follows Zappert’s edition, with his notes.
+        <br><br>
+        Sources: Zappert’s edition;
+        <a href="https://www.jewishencyclopedia.com/articles/15169-zappert-george">Jewish Encyclopedia</a>;
+        H. Fichtenau, “Die Fälschungen Georg Zapperts”, <i>Mitteilungen des Instituts für Österreichische
+        Geschichtsforschung</i> 78 (1970), pp. 444–467, as reported by W. Stelzer, “Mensch und Schrift”, in
+        <i>Urkunden – Schriften – Lebensordnungen</i> (2015), p. 22; on the lullaby,
+        <a href="https://en.wikipedia.org/wiki/Old_High_German_lullaby">Wikipedia</a>.
+      </div>
+      <div class="note">
+        <img src="/images/zappert.png" alt="The young Maximilian and other boys with crossbows and a small cannon outside a castle" width="400" style="max-width: 100%">
+        <br>
+        The young Maximilian practicing with crossbow and cannon: plate I of Zappert’s article (1858), which he took from the
+        manuscript of Joseph Grünpeck’s history of Frederick III and Maximilian I. Image from Google Books, from the copy in the Bavarian State Library.
+      </div>
+      <div class="note">
+        <img src="/images/zappert-2.png" alt="A large initial letter with the young Maximilian at his book beside his teacher" width="400" style="max-width: 100%">
+        <br>
+        Maximilian at his book: plate II of Zappert’s article, which he took from the manuscript of a Latin grammar
+        written for the prince’s lessons, then in the Ambras Collection in Vienna. Image from Google Books, from the copy in the Bavarian State Library.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
