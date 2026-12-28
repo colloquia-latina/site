@@ -1,0 +1,85 @@
+---
+title: Schola Lūdus, Pars V - Āctus Secundus, Scēna Nōna
+subtitle: Ēthicus
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars V
+topic:
+- Virtues
+- Education
+difficulty: Challenging
+sequence: '514'
+character_count: 1
+permalink: /comenius/schola-ludus-5-2-9/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Ēthicus
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      Philosophiae mōrālis Professor sōlus prōdībit, Cathedramque cōnscendēns.
+    </div>
+
+    <div class="line-container" id="Ethicus.02">
+      <div class="line-character">[Ēthicus]</div>
+      Praecellentissima Philosophiae pars <i>Ēthica</i> est, īnfōrmāns Hominem dē moderāmine suīipsīus: quōmodo scīlicet vīvere &amp; morī queat, imperturbātus Animō, sānus Corpore, laetus Cōnscientiā, nec sibi gravis nec aliīs, &amp; sine omnī damnōsā indigentiā, sub favōre Nūminis. Ō Glōriōsam Philosophiae colophōnem! ō praeclārum litterāriī labōris praemium! Collēgisse Ērudītiōnis supellectilem tālem, quae nōn vānae ostentātiōnī serviat, sed trānseat in Vītam. Ō Artem Artium, Regere sēipsum! Rēctē dīxit quī dīxit: <i>Sī vīs esse Rēx, dabō tibi Rēgnum,</i> REGE TĒ IPSUM. Hanc rēgnandī artem vultisne callēre dīlectissimī? Spērō velle. At eam docēre Verbīs tantum, nōn satis efficāx fuerit: vīvīs colōribus dēpingenda sunt, &amp; vīvīs āctiōnibus dēmōnstranda omnia. Quae rēs cum tempus requīrat, differāmus nōnnihil. Sequentī mēnse omnēs Vōs, Audītōrēs &amp; Spectātōrēs eximiī, ad Philosophiae mōrālis dēliciās invītābimus. Ūtiminī patientiā: interimque aliōs, quī modo restant, Āctus spectāte.
+    </div>
+
+    <div class="note">
+      A name in square brackets is not printed there in the book.<br />
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars V.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
