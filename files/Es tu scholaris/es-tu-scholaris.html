@@ -1,0 +1,77 @@
+---
+title: Es tu scholaris
+type: Author
+permalink: /es-tu-scholaris/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Es tu scholaris'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        <i>Es tu scholaris</i> is an anonymous Latin schoolbook from southern Germany, named after its opening question,
+        “Are you a pupil?” The oldest known printing came from Michael Greyff’s press at Reutlingen between about 1493 and 1496.
+        The German catalogue of early printed books lists 32 editions from the years 1493 to 1505, and the catalogue of
+        sixteenth-century German printing adds eight more. No reprint is known after 1513.
+        <br><br>
+        It was a manual for the teacher more than a grammar. Pupils learned Latin by answering set questions about
+        themselves, their faith, the alphabet and the parts of speech, and then practiced ready-made sentences for greeting,
+        inviting, thanking, complaining and making excuses. At Ulm it was required reading around 1500. Humanists soon
+        attacked it, among them Jakob Heinrichmann in 1512.
+        <br><br>
+        The text here follows a printing made at Augsburg by Johann Froschauer in about 1498, in the copy at the Bavarian
+        State Library in Munich (4° Inc. s. a. 745 n). It closes with a set of sentences in German and Latin. An Augsburg
+        printing of 1511 by Johann Schönsperger was used to check doubtful places.
+        <br><br>
+        For the history of the book, see Aino Kärnä’s introduction to the
+        <a href="https://diglib.hab.de/content.php?dir=ebooks%2Fed000171&amp;distype=optional&amp;metsID=es-tu-scholaris&amp;xml=texts%2Fes-tu-scholaris.xml&amp;xsl=scripts%2Ftei-introduction.xsl">edition
+        of the Reutlingen printing</a> (Herzog August Bibliothek, Wolfenbüttel, in German).
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
