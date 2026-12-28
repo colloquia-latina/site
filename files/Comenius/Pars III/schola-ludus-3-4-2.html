@@ -1,0 +1,102 @@
+---
+title: Schola Lūdus, Pars III - Āctus Quārtus, Scēna Secunda
+subtitle: Eratosthenēs, Ptolomaeus, Eques
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars III
+topic:
+- Travel
+difficulty: Challenging
+sequence: '317'
+character_count: 3
+permalink: /comenius/schola-ludus-3-4-2/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Eratosthenēs, Ptolomaeus, Eques
+    </div>
+
+    <div class="line-container" id="Eratosthenes.01">
+      <div class="line-character">Eratosthenēs</div>
+      Habuimus pedestrem Viātōrem: quoniam autem ad parcendum pedibus, &amp; vīribus, ūtī didicimus iūmentīs &amp; vehiculīs, accersāmus Equitem, deinde Aurīgam.
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.02">
+      <div class="line-character">Ptolomaeus</div>
+      Accersantur.
+    </div>
+
+    <div class="line-container" id="Actio.03">
+      <i>(Veniet Eques ocreātus, calcāribus armātus.)</i>
+    </div>
+
+    <div class="line-container" id="Eratosthenes.04">
+      <div class="line-character">Eratosthenēs</div>
+      Tē equitandī perītum iubet <i>Rēx</i>, quid ad artem equitandī pertineat, explicāre.
+    </div>
+
+    <div class="line-container" id="Eques.05">
+      <div class="line-character">Eques</div>
+      Equitātūrus ante omnia cūret soleās affīgī equō: tum illī īnsternat Ephippium, &amp; succingat cingulā. Dehinc Ephippiō anterius praeliget Bulgam, vel retrō alliget Vīdulum, vel appendat Bīsaccium, circumdetque capitī frēnum. <i>(Sī addantur Antilēna, Postilēna, Dorsuāle, cēteraeque phalerae, ōrnāmentō erunt.)</i> Quandō iam cōnscendendus erit Equus, īnfulciet pedem sinistrum stapedī, tōtō autem corpore sēsē ēvibrāns, īnsiliet equum; īnsidēnsque iam exstimulābit calcāribus ad prōcursum. Habēnīs vērō reget prō libitū, aut retinēbit &amp; reprimet prō necessitāte. Sed Gradārius Equitem fert molliter; Tolūtārius tolūtim &amp; subsultim: Succussātor quassat molestē: Caespitātor prōterret cāsū; regendus itaque prūdenter. Cētera ūsus dabit.
+    </div>
+
+    <div class="line-container" id="Actio.06">
+      <i>(Ita honōre exhibitō, Theātrō abībit.)</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars III.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
