@@ -1,0 +1,80 @@
+---
+title: Schola Lūdus, Pars I - Prologus
+subtitle: In quā Rēs Mundī maiōris, quae Nātūrāliter fīunt, ōrdine in Scēnam prōdūcuntur
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars I
+topic:
+- Theater
+difficulty: Challenging
+sequence: '101'
+character_count: 1
+permalink: /comenius/schola-ludus-1-prologus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      <i>(Prōdībit post praemissam Mūsicam, cum reverentiae gestibus, restitāns, tacitēque circumspectāns. Tandem sīc incipiēns.)</i>
+      <br />Quid spectātis? quid tacētis? Mēne ad Vōs venientem alloquitur nēmō? nēmōne aliquō benevolentiae excipit signō? Intellegō quid fīat. Nōn ad loquendum, aut agendum convēnisse Vōs: sed ad spectandum &amp; audiendum nōs Scholasticum popellum; ut dē nōbīs, nostrīsque in studiīs prōfectibus, formāre queātis iūdicium. Nōbīs ergō excipiendī Vōs, Hospitēs nostrōs, Spectātōrēs nostrōs, Cēnsōrēsque nostrōs, incumbit necessitās? Utique, Ipsae hūmānitātis Lēgēs eō nōs adigunt.
+      <br />Ego igitur nōmine tōtīus Scholae prōdīre sum iussus, ut <i>Vōs Generōsī &amp; Magnificī, Reverendīque &amp; Clārissimī, Dominī Scholarchae,</i> tōtaque inclita spectātōrum Corōna, omnēs dēbitōs praefātus honōrēs, cōnsalūtem, nostrumque dē incolumitāte Vestrā, &amp; ad nōs adventū, gaudium contester. Ōrem īnsuper, ut dum līberālēs nostrōs, &amp; perquam honestōs, peragimus Lūdōs, attentī adesse, nostramque alacritātem favōre Vestrō excitāre velītis. Ut autem nōn ignōrētis quid spectāculī futūrum sit, indicābō summam paucīs.
+      <br />Prōdībit Rēx Ptolomaeus, ōlim apud Aegyptiōs suōs reī Litterāriae &amp; Lībrāriae prōmōtor strēnuissimus. (Nam ut dīvīnīs quoque Librīs suam augēret Bibliothēcam, Biblia S. ex Hebraeō in Graecum trānsferrī cūrāvit.) Is inquam redivīvus Ptolomaeus, convocātō Sapientum Collēgiō, cōnsultābit hodiē, quā ratiōne Sapientiae studia in compendium redigī, facilitāteque dōnārī, possint: ut nē tam frequēns inter hominēs sit, quemadmodum hūcusque fuit, <i>Nihil scīre, Omnia ignōrāre, aut certē Nihil scīre ā fundāmentō, Omnia superficiētenus, &amp; sibi tamen īnscītiā suā placēre.</i> Cui optimō Rēgī, optimē subditīs suīs, aliīsque omnibus, volentī, quid Cōnsiliī datūrī sint sapientēs suī, &amp; quōmodo rēs tanta sit prōcessūra, iam ipsīmet audiētis. Ego pūsiō tanta Cōnsilia explicāre nōn valeō: nec Vestram dēbeō remorārī attentiōnem, quam tantummodo excitātam voluī. Sī potuī etiam, mūnere meō mē fūnctum crēdam. Sed praeambulī satis. Valēte, &amp; linguīs animīsque favēte!
+    </div>
+
+    <div class="line-container" id="Actio.02">
+      <i>(Mūsica.)</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars I.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

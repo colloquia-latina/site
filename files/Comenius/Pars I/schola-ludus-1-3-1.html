@@ -1,0 +1,85 @@
+---
+title: Schola Lūdus, Pars I - Āctus Tertius, Scēna Prīma
+subtitle: Gāius
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars I
+topic:
+- Nature
+difficulty: Challenging
+sequence: '110'
+character_count: 1
+permalink: /comenius/schola-ludus-1-3-1/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Gāius
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      <i>Gāius (hoc est Terrēnius.)</i>
+    </div>
+
+    <div class="line-container" id="Gaius.02">
+      <div class="line-character">[Gāius]</div>
+      Ego Terrae admīrātor sum, Elementī dēnsissimī, gravissimī, semperque cōnsistentis, numquam fluidī: quod nōs cum aliīs Animantibus gestat, nōbīsque ad vītae sustentātiōnem īnfīnīta subministrat. Haec nōn ita cōnstat partibus indistīnctīs, undique similāribus, sīcutī Āēr &amp; Aqua; sed mīrā varietāte sē cōnspiciendam dat, aeque in superficiē atque vīsceribus suīs.
+      <br />Prōspicite quaesō <i>(prōspectābit &amp; ipse tamquam in longinquum)</i> quam habeat hīc quidem vāstās Plānitiēs, ibi Tumulōs, ēminentēsque Collēs! <i>(Oculīs haec &amp; manū ad dīversa loca prōtēnsīs, prōnūntiābit)</i> alibi fragōsa loca, immō &amp; altōs Montēs, profundāsque Vallēs! arduās &amp; abruptās Rūpēs, praecipitēsque Hiātūs! hīc herbidōs caespitēs, ibi ārida glabrēta, alibi ūdās Ūlīginēs, hūmōrem semper eliquantēs: &amp; quam sit hīc argillōsa, alibi arēnōsa, alibi saxōsa. Nec minus variant interiōra eius, plēna tenebricōsōrum meātuum &amp; specuum: quōs Vapōrātiōnēs perflant, &amp; fluōrēs perfluunt, ē quibus dīversimode coalēscentibus generantur <i>Fossilia,</i> seu <i>Minerae,</i> trīnī generis. Prīmō, <i>Succī concrētī:</i> deinde <i>Metalla:</i> tandem <i>Lapidēs.</i> Dē quibus quia narrābunt aliī, ego tacēbō: dē differentiīs Terrae tantum dīcam aliquid. Pars Terrae sicca, ēruta ecce, <i>Glēba</i> est! quam sī pede teram, aut friābō digitīs <i>(faciat utrumque) Pulvis</i> erit: sī dīluam aquā, <i>Lutum (faciat idem)</i>: sed aqua turbida dēpōnit <i>Līmum:</i> per plateās lutōsās calcāmus <i>caenum. Argilla</i> est terra tenāx, vāsīs figlīnīs apta: <i>Marga</i> pinguis, stercorandīs agrīs idōnea. <i>Crēta</i> est terra alba pigmentīs valēns: ex <i>Ochrā</i> exūsta fit <i>Rūbrīca,</i> color sanguineus. Sed omnia haec Minerālium inceptiō sunt; dē quibus loquentur aliī.
+    </div>
+
+    <div class="note">
+      A name in square brackets is not printed there in the book.<br />
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars I.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

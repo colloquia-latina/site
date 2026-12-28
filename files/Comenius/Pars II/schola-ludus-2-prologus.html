@@ -1,0 +1,80 @@
+---
+title: Schola Lūdus, Pars II - Prologus
+subtitle: Glōriōsum Operum DEĪ colophōnem, HOMINEM, cum suā mīrābilī strūctūrā, spectandum exhibēns
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars II
+topic:
+- Theater
+difficulty: Challenging
+sequence: '201'
+character_count: 1
+permalink: /comenius/schola-ludus-2-prologus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      <i>(Obambulāns tacitē, capite tamen retēctō, circumspectābit modestē: tandem cōnsistēns īnfiet.)</i>
+      <br /><i>Loquere adolēscēns, ut tē videam!</i> dīxit ad puerum, sibi adductum discipulum, Antisthenēs Philosophus. Vidēns quidem illum ante sē stantem, quantum ad externam statūram &amp; figūram, interiōra tamen eius intuērī nōn valēns, nisi quantum sē forās prōferret sermōne. Sermō nīmīrum, &amp; Gestus exterior, index est Animī: unde nōn tantum quid Homō velit, sed &amp; quid sciat &amp; possit, ēgregiē patēscit.
+      <br /><i>(Tum spectātōribus obversus.)</i>
+      <br />Vōs nōbīs Antisthenēs eritis hodiē, Virī prūdentissimī: Nōs vestrī tīrōnēs. Iubēte nōs loquī, ut nōs videātis! Nōn loquēmur tamen sōlum (id enim etiam quī sonōs dant sine mente possunt) sed agēmus simul: ut Nōs Rēs quās recitābimus intellegere quoque intellegātis. Erit autem dignum attentiōne argūmentum: <i>Nōsse sēmetipsōs, quantum ad tōtam Nātūrae nostrae cōnstitūtiōnem. Nempe &amp; Corporis compāgem tōtam, intus &amp; extrā; &amp; Animae nostrae strūctūram tōtam, simul cum Morbīs Corporis &amp; Animī, quī nōbīs contingunt.</i> Tālia enim nōs praeteritīs diēbus didicisse, hāc hōrā vōs docēbimus. Quī sibiipsī vīlis nōn est veniat, &amp; sēipsum sibiipsī spectandum Theātrō sistī, gaudeat.
+    </div>
+
+    <div class="line-container" id="Actio.02">
+      <i>(Hīs dictīs, exhibitōque honōre, recēdat.)</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars II.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
