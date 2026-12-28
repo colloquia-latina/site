@@ -1,0 +1,80 @@
+---
+title: Colloquiōrum Liber Quartus - Colloquium Quārtum
+subtitle: Avārus
+type: Colloquium
+author: Morisot
+collection: Colloquiorum Liber Quartus
+topic:
+- Money
+difficulty: Challenging
+sequence: '060'
+character_count: 1
+permalink: /morisot/colloquia-4-4/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/morisot/" class="navbar-item btn">Morisot</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Dimarchus
+    </div>
+
+    <div class="line-container" id="Dimarchus.01">
+      <div class="line-character">[Dimarchus]</div>
+      Aliī sibi dēligunt, quibuscum possint cōnfābulārī: sed eōs saepe sua fallunt cōnsilia. Cūr nōn mēcum ipse colloquar, cum perīculum nōn sit, nē cuiquam arcāna mea revēlem? Sed nec aliud est in praesentiā, quod agam, ac sedeō exspectāns nēminem. Praetereā mihi perit rēs familiāris: quam ego hīs umerīs, hīs manibus sūdābundus cōnstituī. Ubi nunc famulī? Ubi ancillae? Abiērunt aliquō saltātum, opplētō iam ventre. Ō mē aerumnōsum. Nōn audeō ex aedibus meīs prōdīre, nē quid inde surripiātur. At istī rīdent intereā, saliunt, pōtant. Hūc accēdit temporis iactūra nōn mediocris, omniaque fīunt praeposterē. Sī quid iubeam, alius sē factūrum clāmitat, &amp; abit nesciō quō nūgātum: alius excūsat negōtia: alius ringitur: alius sē minitātur abitūrum: cōgorque nōn rārō partēs eōrum agere. Sub prandium &amp; cēnam conveniunt, suntque ad vorandum parātissimī. Dīcās iēiūnāsse trīs hebdomadās. Ubi iūre, carnibus, &amp; vīnō intestīna sibi replērunt: dormītant, &amp; caecī, surdīque fīunt. Dispeream, nisi suēs alere praestāret. Vix ego istam edācitātem sustentō trecēnīs corōnātīs. Quid moror? Cūr nōn ratiōnem ineō, quā tantīs sūmptibus aliquid dētraham? Trīticeum pānem ēsitant, ex farīnā crībrō percōlātā: rōdent furfurāceum. Sē vīnō ingurgitant: rigābunt palātum frīgidā. Būbula &amp; vervēcīna saturantur: iūglandēs dentibus cōnfringent: &amp; vetustissimum cāseum, ac vermiculantem sī impetrārint, sē beātōs existimābunt. Turba est: ōtiōsōs, &amp; respōnsātōrēs exigam. Dē mē autem ut etiam aliquid statuam, cibōs dēlicātiōrēs mihi subdūcam, vappam bibam, nec amplius cēnābō. Quod sī mē invīserit amīcōrum aliquis, dēiectō vultū, &amp; taciturnitāte morbum simulābō. Sīc abīre cōgētur famēlicus. Quod ad vestīmenta pertinet, prōvidēbō, ut studiōsē serventur ā blattīs, et pulvere, ea quae nunc habeō. Neque enim sum ēmptūrus alia. Postrēmō aedēs, praeter cubiculum aliquod inūtile, locābō. Ita fīet, ut ea dēmum resarciam, quae miserē perdidī.
+    </div>
+
+    <div class="note">
+      The book leaves the first speech without a name; the name in square brackets is supplied.<br />
+      Source: Ioannes Morisotus, <i>Colloquiorum libri quatuor</i> (Basel: Johannes Oporinus, [1549]), pp. 240–241.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
