@@ -1,0 +1,143 @@
+---
+title: Dialogī Aliquot - Dialogus Tertius Decimus
+subtitle: Dē missiōne flāgitandā
+type: Colloquium
+author: Winmannus
+collection: Dialogi Aliquot
+topic:
+- School
+- Travel
+difficulty: Challenging
+sequence: '013'
+character_count: 2
+permalink: /winmannus/dialogus-13/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/winmannus/" class="navbar-item btn">Winmannus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Modestus, Alexius
+    </div>
+
+    <div class="line-container" id="Modestus.01">
+      <div class="line-character">Modestus</div>
+      Eia satis iam suō datum est hīs diēbus in Lūdō Alexī.
+    </div>
+
+    <div class="line-container" id="Alexius.02">
+      <div class="line-character">Alexius</div>
+      Vidē ut sit, sed quid tum posteā?
+    </div>
+
+    <div class="line-container" id="Modestus.03">
+      <div class="line-character">Modestus</div>
+      <div class="line-poetry">
+        Est modus in rēbus, sunt certī dēnique fīnēs.
+      </div>
+      Ac scīs tū quidem poētae illud vērum esse:
+      <div class="line-poetry">
+        Quod caret alternā requiē dūrābile nōn est.
+      </div>
+      Utinam igitur Magistrō occinere liceat, Senecae haec verba:
+      <div class="line-poetry">
+        Dētur aliquandō ōtium, <br />
+        &emsp;quiēsque fessīs.
+      </div>
+      Ac simul &amp; parentēs in rūs vocant, ut ūnum atque alterum diem rūsticandō vīriculās reparem meās, sīcque deinde alacris &amp; integer ad intermissa rūrsus redeam studia.
+    </div>
+
+    <div class="line-container" id="Alexius.04">
+      <div class="line-character">Alexius</div>
+      Age igitur, Modeste, sī cēnsēs ita officiō tē tuō rīte fūnctum esse, ut dignus requiē videāre, ostendam fōrmulam, quā modestē simul atque ēleganter veniam rogēs.
+    </div>
+
+    <div class="line-container" id="Modestus.05">
+      <div class="line-character">Modestus</div>
+      Istud fac obsecrō.
+    </div>
+
+    <div class="line-container" id="Alexius.06">
+      <div class="line-character">Alexius</div>
+      Sed, heus, eā lēge tē ēdocēbō, ut &amp; mihi flāgitētur missiō, liceatque mē tēcum Rūsculī tuī dēliciīs atque voluptātibus fruī.
+    </div>
+
+    <div class="line-container" id="Modestus.07">
+      <div class="line-character">Modestus</div>
+      Etiam.
+    </div>
+
+    <div class="line-container" id="Alexius.08">
+      <div class="line-character">Alexius</div>
+      Ita igitur adgredere Magistrum:
+      <div class="line-poetry">
+        Dā veniam fessō, studiīs quoque frēna remissīs. <br />
+        &emsp;Dūcitur ut digitīs littera rāra meīs. <br />
+        Impetus ille sacer, quī vātum pectora nūtrit, <br />
+        &emsp;Quī prius in nōbīs esse solēbat, abest.
+      </div>
+    </div>
+
+    <div class="line-container" id="Modestus.09">
+      <div class="line-character">Modestus</div>
+      Etsī videntur grandiōra ista, quam prō persōnā meā, recitābō tamen. Cēterum estne quod velīs praetereā?
+    </div>
+
+    <div class="line-container" id="Alexius.10">
+      <div class="line-character">Alexius</div>
+      Nē meī oblīvīscāre in compellandō praeceptōre. Nam ita velle parentēs nostrōs, citrā quidem capitāle crīmen facile fingēs. Ī igitur ōrātor exōrātor utī nōbīs redeās.
+    </div>
+
+    <div class="note">
+      Source: Nicolaus Winmannus, <i>Dialogi aliquot ad usum atque utilitatem Scholae Nissensis</i> (Wrocław, 1544).
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
