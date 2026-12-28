@@ -1,0 +1,76 @@
+---
+title: Morisot
+type: Author
+permalink: /morisot/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Morisot'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Jean Morisot (Ioannes Morisotus) was a physician and humanist, born around 1510 at Dôle, then the capital of the
+        Free County of Burgundy and a university town. He taught medicine there, and later Greek and Latin. In 1547 the
+        Basel printer Johannes Oporinus published two of his works: a Latin translation of the <i>Aphorisms</i> of
+        Hippocrates, and Cicero’s <i>Paradoxa</i> with Morisot’s own Greek version.
+        <br><br>
+        He wrote these colloquies for his only son, Constantinus, and dated the dedication from Dôle on the last day of
+        October 1549. In it he complains that Erasmus, in his own <i>Colloquies</i>, imitates Lucian so closely that he
+        sounds more like a pagan than a Christian. The colloquies fill four books, one for each stage of life:
+        adolescents, young men, grown men and old men. The same volume ends with an essay defending Cicero against his
+        critics.
+        <br><br>
+        Book I (<i>Adulēscentēs</i>) is given here from the Basel edition.
+        <br><br>
+        Sources: the dedication of the book itself;
+        <a href="https://ub.unibas.ch/cmsdata/spezialkataloge/gg/higg0322.html">Basel University Library</a> (in German);
+        <a href="https://www.cosmovisions.com/Morisot.htm">Cosmovisions</a> (in French).
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
