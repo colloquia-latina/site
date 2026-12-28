@@ -1,0 +1,137 @@
+---
+title: "Colloquia Latīna — Māter et Fīlia"
+subtitle: "Colloquium Duodēvīcēsimum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Family & Home
+- Philosophy
+difficulty: Moderate
+sequence: '018'
+character_count: 2
+permalink: /dooge/018-mater-et-filia/
+source_pages: p40–41
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Fīlia, Māter
+    </div>
+
+    <div class="line-container" id="filia.1">
+      <div class="line-character">Fīlia</div>
+      Quis, māter cāra, Sōcratēs fuit? Nōmen quidem ēius in librīs meīs saepissimē vīdī, sed tamen nihil dē virō ipsō nōvī.
+    </div>
+
+    <div class="line-container" id="mater.2">
+      <div class="line-character">Māter</div>
+      Sōcratēs, fīlia mea, philosophus sapientissimus fuit.
+    </div>
+
+    <div class="line-container" id="filia.3">
+      <div class="line-character">Fīlia</div>
+      Habuitne Rōmae domicilium?
+    </div>
+
+    <div class="line-container" id="mater.4">
+      <div class="line-character">Māter</div>
+      Rōmam numquam vēnit, sed Athēnīs, urbe praeclārā quae in Graeciā est, multōs annōs incolēbat atque ibi docuit cīvēs praecepta philosophiae.
+    </div>
+
+    <div class="line-container" id="filia.5">
+      <div class="line-character">Fīlia</div>
+      Sī fuit philosophus, discipulōs sine dubiō habēbat.
+    </div>
+
+    <div class="line-container" id="mater.6">
+      <div class="line-character">Māter</div>
+      Ita vērō, multī clārīque, ex quibus Xenophōn atque Platō fuērunt, discipulī eī erant. At tūne aliquandō audīvīstī quōmodō Sōcratis discipulus fieret Xenophōn?
+    </div>
+
+    <div class="line-container" id="filia.7">
+      <div class="line-character">Fīlia</div>
+      Numquam, sed ita cupiō.
+    </div>
+
+    <div class="line-container" id="mater.8">
+      <div class="line-character">Māter</div>
+      Percipe, quaerō, dīligenter. Forte, ut fāma est, Xenophōn, puer nōbilissimus et modestissimus, philosophō sēsē obvium tulit. Sōcratēs, māgnā admīrātiōne mōtus, baculum extendēns “Cōnsiste, mī puer,” inquit “et clārē mihi dīc unde emere cibum necessāriaque omnia hominibus liceat?” Sōcratēs puerum statim respondentem iterum rogāvit “Unde hominēs virtūtem acquirere possunt?” Nūllō respōnsō datō, “Sequere mē,” inquit philosophus, “atque tū discēs.”
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>ipsō</b> himself;
+      <b>praeclārā</b> renowned;
+      <b>ex</b> of;
+      <b>quibus</b> whom;
+      <b>eī</b> to him;
+      <b>aliquandō</b> ever;
+      <b>Sōcratis</b> of Socrates;
+      <b>fieret</b> became;
+      <b>Percipe</b> listen;
+      <b>ut fāma est</b> as the story goes;
+      <b>baculum</b> staff;
+      <b>Cōnsiste</b> stop;
+      <b>clārē</b> plainly;
+      <b>statim</b> instantly;
+      <b>Nūllō respōnsō datō</b> no answer having been given;
+      <b>tū discēs</b> you will learn.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 40–41.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

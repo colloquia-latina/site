@@ -1,0 +1,128 @@
+---
+title: "Colloquia Latīna — Pater Fīliusque et Amīcī"
+subtitle: "Colloquium Vīcēsimum Quīntum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Family & Home
+- Discipline
+difficulty: Moderate
+sequence: '025'
+character_count: 3
+permalink: /dooge/025-pater-filiusque-et-amici/
+source_pages: p56–57
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Pater, Fīlius, Amīcī
+    </div>
+
+    <div class="line-container" id="pater.1">
+      <div class="line-character">Pater</div>
+      Heu! Heu! Siste! Siste! Quid faciēs! Quid est tibi! Heu mē miserum! Heu caput meum! Obsecrō, amīcī, repellite hunc scelestum.
+    </div>
+
+    <div class="line-container" id="filius.2">
+      <div class="line-character">Fīlius</div>
+      Quārē ita clāmās, pater cārissime? Tantum trēs plāgās tibi dedī. Tacē, inquam, tacē! Sī nōn tacēbis, multō plūs accipiēs.
+    </div>
+
+    <div class="line-container" id="amici.3">
+      <div class="line-character">Amīcī</div>
+      Heus tū, puer! Dāsne plāgās, pessime, tuō patrī? Nōnne deōs verēris?
+    </div>
+
+    <div class="line-container" id="filius.4">
+      <div class="line-character">Fīlius</div>
+      Certē vereor; huncce tamen meritō verberābam, nam hic quidem mē puerum parvum saepissimē verberābat. Numquam, mī pater, istārum verberātiōnum veterum oblīviscī poterō.
+    </div>
+
+    <div class="line-container" id="pater.5">
+      <div class="line-character">Pater</div>
+      At patris est, mī fīlī, līberōs suōs verberāre, et tē, ut melior fierēs, minimē autem quia id mihi erat dulce, verberāvī. Nisi tē amāvissem, id nōn fēcissem.
+    </div>
+
+    <div class="line-container" id="filius.6">
+      <div class="line-character">Fīlius</div>
+      Ego, crēde mihi, tuī beneficī minimē immemor sum; nunc vērō ego tē amō pariter, et pariter volō tē fierī meliōrem; itaque “Similia,” ut āiunt “similibus cūrantur.” Tū profectō verberandus es. Quid aliud vīs?
+    </div>
+
+    <div class="line-container" id="pater.7">
+      <div class="line-character">Pater</div>
+      Neque verba tua, male, neque plāgae mihi placent. Per deōs, amīcī, quid mihi faciendum est?
+    </div>
+
+    <div class="line-container" id="amici.8">
+      <div class="line-character">Amīcī</div>
+      Utinam tē monēre possēmus! Quid herclē dē nōbīs fīet, sī licet ut puerī ita loquantur!
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>Siste</b> stop;
+      <b>scelestum</b> rascal;
+      <b>meritō</b> deservedly;
+      <b>verberābam</b> I was beating;
+      <b>verberātiōnum</b> beatings;
+      <b>immemor</b> unmindful;
+      <b>pariter</b> equally.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 56–57.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

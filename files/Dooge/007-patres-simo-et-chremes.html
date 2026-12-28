@@ -1,0 +1,126 @@
+---
+title: "Colloquia Latīna — Patrēs Simō et Chremēs"
+subtitle: "Colloquium Septimum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Family & Home
+difficulty: Easy
+sequence: '007'
+character_count: 2
+permalink: /dooge/007-patres-simo-et-chremes/
+source_pages: p18
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Simō, Chremēs
+    </div>
+
+    <div class="line-container" id="simo.1">
+      <div class="line-character">Simō</div>
+      Cūr tam mōrōsus es?
+    </div>
+
+    <div class="line-container" id="chremes.2">
+      <div class="line-character">Chremēs</div>
+      Quod, Ō Simō, fīlius meus māgnam cūram mihi dat.
+    </div>
+
+    <div class="line-container" id="simo.3">
+      <div class="line-character">Simō</div>
+      Doleō. Estne puer tam malus?
+    </div>
+
+    <div class="line-container" id="chremes.4">
+      <div class="line-character">Chremēs</div>
+      Et malus et molestus est. In eum auctōritātem nūllam habeō.
+    </div>
+
+    <div class="line-container" id="simo.5">
+      <div class="line-character">Simō</div>
+      Meus quoque fīlius, cum pudōre nārrō, similis erat; sed mīrō modō sānātus est.
+    </div>
+
+    <div class="line-container" id="chremes.6">
+      <div class="line-character">Chremēs</div>
+      Meherclē, mihi nārrā modum; sī tē amīcum rēctē appellō.
+    </div>
+
+    <div class="line-container" id="simo.7">
+      <div class="line-character">Simō</div>
+      Libenter. Forte fīlius meus, quī ambulābat cum puerīs aliīs, mulierem et māgnum asellōrum numerum spectāvit. Fīlius plēnus audāciae exclāmāvit, “Heus, māter asellōrum!” “Heus, mī fīlī!” mulier respondit. Sānātus est hīs dūrīs verbīs puer meus.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>Cūr</b> why;
+      <b>Quod</b> because;
+      <b>molestus</b> troublesome;
+      <b>In eum</b> over him;
+      <b>sānātus est</b> he was cured;
+      <b>Meherclē</b> in heaven's name;
+      <b>rēctē</b> rightly;
+      <b>Libenter</b> gladly;
+      <b>Forte</b> once;
+      <b>asellōrum</b> of asses;
+      <b>hīs dūrīs</b> by these hard.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), p. 18.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

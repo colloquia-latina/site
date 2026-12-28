@@ -1,0 +1,157 @@
+---
+title: "Colloquia Latīna — Duo Sodālēs, Nāsīca Enniusque"
+subtitle: "Colloquium Vīcēsimum Secundum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Friendship
+difficulty: Moderate
+sequence: '022'
+character_count: 3
+permalink: /dooge/022-duo-sodales-nasica-enniusque/
+source_pages: p49–50
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Nāsīca, Ancilla, Ennius
+    </div>
+
+    <div class="line-container">
+      <i>(Nāsīca forte domum poētae Ennī profectus iānuam pulsat.)</i>
+    </div>
+
+    <div class="line-container" id="nasica.1">
+      <div class="line-character">Nāsīca</div>
+      Aperī! Aperī!
+    </div>
+
+    <div class="line-container" id="ancilla.2">
+      <div class="line-character">Ancilla</div>
+      <i>(intus).</i> Quis pulsat? Quid vīs?
+    </div>
+
+    <div class="line-container" id="nasica.3">
+      <div class="line-character">Nāsīca</div>
+      Ennium vidēre, tuum dominum, volō. Estne iste domī?
+    </div>
+
+    <div class="line-container" id="ancilla.4">
+      <div class="line-character">Ancilla</div>
+      Domī nōn est. Venī aliō diē.
+    </div>
+
+    <div class="line-container">
+      <i>(Nāsīca, quī sēnsit illam dominī iūssū id dīxisse, tamen cum silentiō concēdit. Proximō diē Ennius domum Nāsīcae sē contulit.)</i>
+    </div>
+
+    <div class="line-container" id="ennius.5">
+      <div class="line-character">Ennius</div>
+      Aperī, bone! Nōnne mē audīs? Quid cessās?
+    </div>
+
+    <div class="line-container" id="nasica.6">
+      <div class="line-character">Nāsīca</div>
+      <i>(caput ex fenestrā superiōre exserit.)</i> Ō salvē, Ennī! Quid istīc faciēs? Nōlī, obsecrō, iānuam frangere.
+    </div>
+
+    <div class="line-container" id="ennius.7">
+      <div class="line-character">Ennius</div>
+      <i>(cum īrā).</i> Quid nōn aperīs? Iam claudus, herclē, alterā manū sum duās iānuam inimīcam per hōrās pulsandō. At minimē hōc feram. Tū vērō, inquam, aperī quam celerrimē.
+    </div>
+
+    <div class="line-container" id="nasica.8">
+      <div class="line-character">Nāsīca</div>
+      Nōlī īrāscī, optime! Quid tandem intus vīs?
+    </div>
+
+    <div class="line-container" id="ennius.9">
+      <div class="line-character">Ennius</div>
+      Tēcum colloquī volō.
+    </div>
+
+    <div class="line-container" id="nasica.10">
+      <div class="line-character">Nāsīca</div>
+      Mēcum? Nōnne vidēs, inepte, mē nōn domī esse?
+    </div>
+
+    <div class="line-container" id="ennius.11">
+      <div class="line-character">Ennius</div>
+      <i>(attonitus).</i> Per deōs! Tū nōn domī? Certē nōn es apud tē. Āmīsīstīne mentem?
+    </div>
+
+    <div class="line-container" id="nasica.12">
+      <div class="line-character">Nāsīca</div>
+      Minimē vērō, sed tū, Ō Ennī, homo impudēns es, nam ancillae tuae dīcentī tē domī nōn esse crēdidī; tū autem mihi nōn crēdis ipsī. Abī! Venī aliō diē.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>sēnsit</b> perceived;
+      <b>exserit</b> thrusts out;
+      <b>istīc</b> there;
+      <b>frangere</b> to break in;
+      <b>īrā</b> anger;
+      <b>claudus</b> lame;
+      <b>pulsandō</b> by pounding;
+      <b>īrāscī</b> to get angry;
+      <b>nōn es apud tē</b> you are beside yourself.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 49–50.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

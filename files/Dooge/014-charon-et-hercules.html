@@ -1,0 +1,127 @@
+---
+title: "Colloquia Latīna — Charōn et Hērculēs"
+subtitle: "Colloquium Quartum Decimum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Mythology
+difficulty: Easy
+sequence: '014'
+character_count: 2
+permalink: /dooge/014-charon-et-hercules/
+source_pages: p32–33
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Charōn, Hērculēs
+    </div>
+
+    <div class="line-container" id="charon.1">
+      <div class="line-character">Charōn</div>
+      Nunc plūrimōs annōs īnfernī flūminis portitor fuī, et multās illustrēsque umbrās virōrum rate portāvī; sed numquam ante hōc tempus tālem vīdī virum quālem oculī meī hodiē vident. Heus, heus! Quis tū es et quid tū vīvus in Stygis rīpīs ambulās?
+    </div>
+
+    <div class="line-container" id="hercules.2">
+      <div class="line-character">Hērculēs</div>
+      Ego sum Hērculēs, fīlius Alcmēnae; Iūppiter pater meus est. Māximum opus mē trāns aquās īnfernās nunc vocat et volō tē portāre mē.
+    </div>
+
+    <div class="line-container" id="charon.3">
+      <div class="line-character">Charōn</div>
+      Ego quidem tē nōn portābō, Ō Hērculēs, nam fāma nūntiat tē esse virum māximē terribilem; tē igitur horreō et timeō. Praetereā Plūtō rēx iūssit mē numquam vīvōs trāns Stygem portāre.
+    </div>
+
+    <div class="line-container" id="hercules.4">
+      <div class="line-character">Hērculēs</div>
+      At ego amīcīs nōn terribilis sum et, sī ad rīpam ratem movēbis, tē prō amīcō habēbō; sī autem mē nōn iuvābis, māgnīs lapidibus ratem tuam dēlēbō et plāgae meae, crēdō, tibi meliōrem mentem dabunt.
+    </div>
+
+    <div class="line-container" id="charon.5">
+      <div class="line-character">Charōn</div>
+      Per deōs! certē ego miserrimus sum, nam sī tē nōn portābō, mihi plāgās dabis, sed sī tē portābō, Plūtōnem timeō, mē miserum!
+    </div>
+
+    <div class="line-container" id="hercules.6">
+      <div class="line-character">Hērculēs</div>
+      Moneō tē vītāre perīculum praesēns et mē portāre.
+    </div>
+
+    <div class="line-container" id="charon.7">
+      <div class="line-character">Charōn</div>
+      Portābō.
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>portitor</b> ferryman;
+      <b>umbrās</b> shades;
+      <b>rate</b> by my boat;
+      <b>tālem</b> such;
+      <b>quālem</b> as;
+      <b>vīvus</b> living;
+      <b>Stygis</b> of Styx;
+      <b>volō</b> I wish;
+      <b>fāma</b> rumor;
+      <b>Praetereā</b> besides;
+      <b>prō amīcō</b> as a friend;
+      <b>autem</b> however.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 32–33.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

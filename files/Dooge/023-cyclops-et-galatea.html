@@ -1,0 +1,134 @@
+---
+title: "Colloquia Latīna — Cyclōps et Galatēa"
+subtitle: "Colloquium Vīcēsimum Tertium"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Mythology
+- Romance
+difficulty: Moderate
+sequence: '023'
+character_count: 2
+permalink: /dooge/023-cyclops-et-galatea/
+source_pages: p51–52
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Cyclōps, Galatēa
+    </div>
+
+    <div class="line-container" id="cyclops.1">
+      <div class="line-character">Cyclōps</div>
+      Heu! Heu! Ubinam gentium es, Ō Galatēa, meae dēliciae, mea vīta? Tē vidēre quid nōn mihi licet? Quid semper, mē vīsō, fugis māximā celeritāte? Nōnne intellegis, puella pulcherrima, mē ardentī amōre captum esse? Iam, Galatēa, amābō tē, venī, et iam tandem altō ex marī tuum pulcherrimum caput tolle.
+    </div>
+
+    <div class="line-container" id="galatea.2">
+      <div class="line-character">Galatēa</div>
+      <i>(quae sēsē nunc ostendit).</i> Cūr, Ō Cyclōps, mē aeternum petere nōn cessās? Numquam, numquam tē quidem amātūra sum, neque mihi persuadēre potes neque tua faciēs, herclē, mihi ferenda est.
+    </div>
+
+    <div class="line-container" id="cyclops.3">
+      <div class="line-character">Cyclōps</div>
+      Ō certē ego mē nōvī; nūper enim, ubi mē in aquā pūrā vīdī, mea forma mihi māximē placuit. Spectā quantus sim! Iūppiter ipse, quī in caelō rēgnat, nōn māior quam hōc corpus est.
+    </div>
+
+    <div class="line-container" id="galatea.4">
+      <div class="line-character">Galatēa</div>
+      At tamen tibi oculus tantum alter est, quamobrem alter oculus tibi, antequam mē obtineās, obtinendus est.
+    </div>
+
+    <div class="line-container" id="cyclops.5">
+      <div class="line-character">Cyclōps</div>
+      Nōlī illūdere, Galatēa, nam mihi nunc cūra māxima faciēī est. Quotīdiē capillōs rigidōs rastrō pectō, et herī barbam longam tibi recīdī falce, atque mūnera quoque domī tibi habeō.
+    </div>
+
+    <div class="line-container" id="galatea.6">
+      <div class="line-character">Galatēa</div>
+      Mūnera dīcis? Parva et facilia sine dubiō sunt illa, fortasse capra vel pār columbārum.
+    </div>
+
+    <div class="line-container" id="cyclops.7">
+      <div class="line-character">Cyclōps</div>
+      Errāvīstī. Ego tibi habeō. . . . Mē miserum, mea puella iterum fūgit! Ita mē quotīdiē fallit. Ei mihi!
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>dēliciae</b> sweetheart;
+      <b>faciēs</b> looks;
+      <b>nūper</b> lately;
+      <b>caelō</b> heaven;
+      <b>illūdere</b> mock;
+      <b>faciēī</b> of my looks;
+      <b>capillōs</b> hair;
+      <b>rigidōs</b> stiff;
+      <b>rastrō</b> with a rake;
+      <b>pectō</b> I comb;
+      <b>barbam</b> beard;
+      <b>tibi</b> for you;
+      <b>recīdī</b> I cut off;
+      <b>falce</b> with a scythe;
+      <b>capra</b> goat;
+      <b>pār</b> pair;
+      <b>columbārum</b> of pigeons;
+      <b>fallit</b> fools.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 51–52.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

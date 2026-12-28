@@ -1,0 +1,140 @@
+---
+title: "Colloquia Latīna — Prīnceps et Amīcus"
+subtitle: "Colloquium Nōnum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Daily Life
+difficulty: Easy
+sequence: '009'
+character_count: 2
+permalink: /dooge/009-princeps-et-amicus/
+source_pages: p21–22
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Prīnceps, Amīcus
+    </div>
+
+    <div class="line-container" id="princeps.1">
+      <div class="line-character">Prīnceps</div>
+      Nōnne est Cassius, mī amīce, dominus hūius urbis?
+    </div>
+
+    <div class="line-container" id="amicus.2">
+      <div class="line-character">Amīcus</div>
+      Certē; Cassium dominum hūius urbis cīvēs appellant.
+    </div>
+
+    <div class="line-container" id="princeps.3">
+      <div class="line-character">Prīnceps</div>
+      Cīvēs igitur longē errant, praeest enim urbī Orbilius.
+    </div>
+
+    <div class="line-container" id="amicus.4">
+      <div class="line-character">Amīcus</div>
+      Itane? Quis tandem Orbilius est? Ego eum nōn nōvī.
+    </div>
+
+    <div class="line-container" id="princeps.5">
+      <div class="line-character">Prīnceps</div>
+      Ego virō tantum fortuitō occurrī. Fābulamne tibi nārrābō?
+    </div>
+
+    <div class="line-container" id="amicus.6">
+      <div class="line-character">Amīcus</div>
+      Sānē quidem amābō tē.
+    </div>
+
+    <div class="line-container" id="princeps.7">
+      <div class="line-character">Prīnceps</div>
+      Herī extrā moenia ambulābam per viam novam.
+    </div>
+
+    <div class="line-container" id="amicus.8">
+      <div class="line-character">Amīcus</div>
+      Per viam novam Cassī?
+    </div>
+
+    <div class="line-container" id="princeps.9">
+      <div class="line-character">Prīnceps</div>
+      Ita fuit. Dēfessus iam calōre sōlis, sēdem quae in umbrā fuit, occupābam. In lapide autem prope mē vir aliēnus fuit. Ego aliēnō dīxī viam Cassī dominī lātam pulchramque esse. At aliēnus respondit, “Via quidem bona est, sed cūr <i>Cassium</i> dominum appellās? Ego enim, nōn iste, sum dominus, quod ego sōlus in urbe tōtā rēgnāre possum.” “Quōmodō?” rogāvī. “Ego sum Orbilius magister lūdī,” inquit, “Ego in puerīs rēgnō, puerī in mātribus et mātrēs in patribus rēgnant; ergō ego dominus urbis sum potius quam Cassius.”
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>hūius</b> of this;
+      <b>igitur</b> then;
+      <b>tandem</b> I pray;
+      <b>eum nōn nōvī</b> him I do not know;
+      <b>tantum</b> only;
+      <b>occurrī</b> I met;
+      <b>quidem</b> indeed;
+      <b>Herī</b> yesterday;
+      <b>moenia</b> city-walls;
+      <b>dīxī</b> I said;
+      <b>Ego</b> I;
+      <b>iste</b> he;
+      <b>Quōmodō</b> how;
+      <b>inquit</b> said he;
+      <b>potius quam</b> rather than.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 21–22.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

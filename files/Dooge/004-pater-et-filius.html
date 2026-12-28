@@ -1,0 +1,127 @@
+---
+title: "Colloquia Latīna — Pater et Fīlius"
+subtitle: "Colloquium Quartum"
+type: Colloquium
+author: "D’Ooge"
+collection: "Colloquia Latīna"
+topic:
+- Family & Home
+difficulty: Easy
+sequence: '004'
+character_count: 2
+permalink: /dooge/004-pater-et-filius/
+source_pages: p12–13
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/dooge/" class="navbar-item btn">D’Ooge</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae:<br />
+      Fīlius, Pater
+    </div>
+
+    <div class="line-container" id="filius.1">
+      <div class="line-character">Fīlius</div>
+      Nōnne, mī pater, mihi fābulam nārrābis?
+    </div>
+
+    <div class="line-container" id="pater.2">
+      <div class="line-character">Pater</div>
+      Sānē quidem, mī fīlī, tibi fābulam nārrābō. Amāsne fābulās dē bellō proeliīsque?
+    </div>
+
+    <div class="line-container" id="filius.3">
+      <div class="line-character">Fīlius</div>
+      Māximē vērō, fābulās dē bellō proeliīsque amō.
+    </div>
+
+    <div class="line-container" id="pater.4">
+      <div class="line-character">Pater</div>
+      Ergō tibi fābulam parvam nārrābō dē virō quī in bellō Graecō contrā Persiam erat.
+    </div>
+
+    <div class="line-container" id="filius.5">
+      <div class="line-character">Fīlius</div>
+      Quis erat vir?
+    </div>
+
+    <div class="line-container" id="pater.6">
+      <div class="line-character">Pater</div>
+      Vir Dienecēs et in Graecōrum numerō erat. Ille cum adversārius in colloquiō dīxisset, “Numerus tēlōrum nostrōrum sōlem obscūrābit,” respondit, “In umbrā ergō pūgnābimus.”
+    </div>
+
+    <div class="line-container" id="filius.7">
+      <div class="line-character">Fīlius</div>
+      Ō respōnsum bonum clārumque!
+    </div>
+
+    <div class="note">
+      Glosses printed over the words in the book:<br />
+      <b>mī</b> my;
+      <b>mihi</b> to me;
+      <b>tibi</b> to you;
+      <b>Māximē vērō</b> most of all indeed;
+      <b>Ergō</b> therefore;
+      <b>quī</b> who;
+      <b>Graecō</b> Grecian;
+      <b>Ille</b> he;
+      <b>cum</b> when;
+      <b>dīxisset</b> had said;
+      <b>nostrōrum</b> of our;
+      <b>umbrā</b> shade.
+    </div>
+
+    <div class="note">
+      Source: Benjamin L. D’Ooge, <i>Colloquia Latina</i> (Boston: D. C. Heath &amp; Co., 1888), pp. 12–13.
+      <a href="https://hdl.handle.net/2027/hvd.hn1t17">HathiTrust</a>
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
