@@ -1,0 +1,99 @@
+---
+title: Schola Lūdus, Pars VII - Āctus Secundus, Scēna Quīnta
+subtitle: Solōn, Cōnsul, Cūriō fabrōrum
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VII
+topic:
+- Politics
+- Craftsmanship
+difficulty: Challenging
+sequence: '712'
+character_count: 3
+permalink: /comenius/schola-ludus-7-2-5/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Solōn, Cōnsul, Cūriō fabrōrum
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      <i>Dispositiō Populī in ōrdinem: &amp; prīmō Opificum.</i>
+    </div>
+
+    <div class="line-container" id="Solon.02">
+      <div class="line-character">Solōn</div>
+      Iam populus quoque in ōrdinem redigendus est: <i>Opificēs</i> nīmīrum, <i>Mercātōrēs</i>, &amp; <i>Valētūdinis hūmānae cūrātōrēs.</i> Quam rem tibi iam prūdentissime Cōnsul, &amp; Senātuī, committō; ōrdināte Vōs quam usque potestis optimē.
+    </div>
+
+    <div class="line-container" id="Consul.03">
+      <div class="line-character">Cōnsul</div>
+      Faciēmus: sed ita, ut nōs nē dēserās, sīcubi opus. Vōs <i>Opificēs</i>, habētisne iam aliquem inter Vōs ōrdinem?
+    </div>
+
+    <div class="line-container" id="Curio.04">
+      <div class="line-character">Cūriō fabrōrum</div>
+      Habēmus, dīvīsī in sodālitātēs, seu tribus. Quīcumque enim eiusdem artificiī sumus, ēligimus nōbīs Praesidem seu Praefectum: aliquandō duōs, aut trēs; Cūriōnēs vocāmus, &amp; Magistrōs Cūriae, Domus scīlicet ubi certō tempore convenīmus rēs nostrās tractātūrī. Et ubi novītiī, artificium professī, artis specimen exhibēre tenentur, antequam in ōrdinem recipiantur. Multantur item, quī in lēgēs nostrās peccārunt: aut etiam ē sodālitiō eiiciuntur, quī ēnorme quid patrārunt.
+    </div>
+
+    <div class="line-container" id="Consul.05">
+      <div class="line-character">Cōnsul</div>
+      Rēctē satis.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

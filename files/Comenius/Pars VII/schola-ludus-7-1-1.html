@@ -1,0 +1,88 @@
+---
+title: Schola Lūdus, Pars VII - Āctus Prīmus, Scēna Prīma
+subtitle: Neoclēs
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VII
+topic:
+- Family & Home
+- Education
+difficulty: Challenging
+sequence: '702'
+character_count: 1
+permalink: /comenius/schola-ludus-7-1-1/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Neoclēs
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      Rēs Oeconomicās adumbrāns.
+    </div>
+
+    <div class="line-container" id="Actio.02">
+      <i>Neoclēs Iuvenis prōdit, dē Vītae statū sēcum ipse dēlīberāns.</i>
+    </div>
+
+    <div class="line-container" id="Neocles.03">
+      <div class="line-character">Neoclēs</div>
+      Puer fuī, Scholam frequentāvī, Litterās ad frūgālem ūsum didicī; inde mē peregrīnātiōnī dedī, variōs hominum Mōrēs lustrātūrus &amp; Urbēs: Secūtus etiam nōnnihil mīlitiam, vītamque dēgustāvī Aulicam. Ubīque aliquid invēnī bonī &amp; malī! quaelibet rēs aliquid habet suāvitātis, aliquid amāritūdinis. Atque ita forte per tōtam erit vītam, quōcumque nōs fors aut sors dēferet, ubīque erit quod oblectet &amp; quod molestet. Vērumenimvērō ego, rē undique bene pēnsitātā, videō mihi nōn semper vagam esse agendam vītam; certum aliquem vītae statum ēligam necesse est, in quō Deō &amp; hūmānae societātī serviam. Didicī namque in Scholīs, &amp; observāvī iam ipsā praxī, <i>Hominem esse animal sociābile,</i> ā Creātōre ita factum, ut sōlitāria vīta trīstitiam habeat &amp; taedia. Unde est, ut iam inde ā Rērum exōrdiō hominēs sēsē prō adiutōriīs mūtuīs, in <i>Familiās, Rēspūblicās, Rēgna,</i> cōnsociāre gāvīsī sint: ad commūnia commoda ūnanimiter prōcūrandum. Ego autem quid occipiam? Cuinam istārum societātum mē aggregābō? In Rēgnī aut Reīpūblicae membrum coalēscere quōmodo tentābō? Nesciō. Gradātim tamen fortassis eundum erit: ut ā Familiā gubernandā incipiam, domesticumque mihi Rēgnum super Uxōrem, Līberōs, Famulōs, Inquilīnōs, prīmum cōnstituam. Nempe didicī Cōnsociātiōnem domesticam esse trīnam, <i>Coniugālem, Parentālem, Herīlem,</i> rīte coalitam in familiam ūnam: quam regit Paterfamiliās cum Matrefamiliās; quibus subsunt Filiifamiliās cum Filiābusfamiliās, ūniversōque Famulitiō. At enim, quī Equōs alere vult, Stabulum prius paret necesse, ita mihi antequam parāverō Familiam, domiciliō fore opus videō. Quae rēs &amp; impēnsās requīret, &amp; cōnsilium bonum, ut impēnsae nē fīant frūstrā. Et quia mihi nōn dēsunt nummīs bene īnstrūctī loculī, circumspiciendus est aliquis, quī mē cōnsiliō iuvet. Ecce autem peropportūnē mihi obvium Eubūlum, Oeconomicā prūdentiā celebrem! Hunc alloquar, ab hōc cōnsilium exquīram.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

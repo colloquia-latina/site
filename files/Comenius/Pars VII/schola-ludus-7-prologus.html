@@ -1,0 +1,75 @@
+---
+title: Schola Lūdus, Pars VII - Prologus
+subtitle: Rēs in Regimine Familiae & Urbis occurrentēs repraesentāns
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VII
+topic:
+- Theater
+difficulty: Challenging
+sequence: '701'
+character_count: 1
+permalink: /comenius/schola-ludus-7-prologus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      <i>Magnī Patrōnī &amp; Fautōrēs.</i>
+      <br />Revocāre nōbīs in memoriam solent Praeceptōrēs nostrī festīvum Philippī Melanchtonis, Litterārum per Germāniam Reparātōris, apophthegma: quī Scholās triviālēs ingredī solitus, pubem litterāriam apertō capite ita salūtābat; <i>(Hīc sē ā Spectātōribus āvertet ad coetum Scholāsticum.)</i> <i>Salvēte Dominī Baccalaureī, Magistrī, Doctōrēs, Syndicī, Cōnsulēs, Senātōrēs, Sēcrētāriī, Cancellāriī, Reverendīque Pāstōrēs Superattendentēs, Episcopī!</i> <i>(Hīc sē rūrsum obvertet Theātrō.)</i> Quumque adstantium aliquī rīsū hoc exciperent, respondit: <i>Nōn iocor, sērius mihi sermō est. Tālibus enim Virīs, post decessum nostrum, opus habēbit Rēspūblica, Ecclēsia, Scholae: quōs unde nisi ex hāc Litterāriā turbā exspectābimus?</i> Quod sapientissimī Virī iūdicium nōbīs quoque, quī Vestrō hōc in Lycēō Litterīs &amp; bonae Mentī nāvāmus operam, stimulō est, ut qualescumque videāmur nunc, olim tamen <i>Rēgum aut Prīncipum Cōnsiliāriī, Sēcrētāriī, Cancellāriī, Lēgātī, Bellī ducēs, Comitēs aut vice-Comitēs, Iūdicēs: Ecclēsiārum item Praesidēs &amp; Patrōnī, Scholārumve Rēctōrēs, Magistrī, Doctōrēs,</i> audīre queāmus. Ad quam spem quōmodo sapienter in hāc Scholā [īnstrūctīs] Exercitiīs dispōnāmur, &amp; intellēxistis iam nōnnūlla, &amp; intellegētis porrō plūra: Hodiē Vōbīs ostendēmus, <i>quōmodo ad ea, quae in Vītā Oeconomicā &amp; Politicā geruntur, intellegendum rēctē, &amp; agendum pulchrē, praeparēmur.</i> Quod dum ē mediō nostrī quidam Vestrō in cōnspectū ad vīvum repraesentābunt, Vōs Spectātōrēs togam &amp; animōs placidē compōnite.
+    </div>
+
+    <div class="note">
+      A word in square brackets corrects a misprint in the book.<br />
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
