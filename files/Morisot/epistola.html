@@ -1,0 +1,75 @@
+---
+title: Epistola ad Cōnstantīnum fīlium
+subtitle: Iōannēs Morisotus medicus Cōnstantīnō fīliō salūtem
+type: Colloquium
+author: Morisot
+collection: Colloquiorum Libri Quatuor
+topic:
+- Letters & Writing
+- Family & Home
+difficulty: Challenging
+sequence: '000'
+character_count: 1
+permalink: /morisot/epistola/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/morisot/" class="navbar-item btn">Morisot</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Epistola.01">
+      <div class="line-character">Iōannēs Morisotus medicus Cōnstantīnō fīliō salūtem</div>
+      Cum sīs ūnicus, nec malae speī, suāvissime Cōnstantīne, nōn iniūriā videor voluisse in tuam grātiam repuerāscere, ut Latīnae linguae pūritātī ā tenerīs (quod aiunt) unguiculīs assuēscerēs, ac velut cum lacte mōrum sānctimōniam ēbiberēs. Erasmus idem temptārat in suō Erasmiō, nec īnfēlīciter, meā quidem sententiā, sī docendī potius quam ulcīscendī studiō Colloquia cōnscrīpsisset. Vērum sīc Lūciānum plērumque expressit, ut gentīlium aliquem, nōn Chrīstiānum audīre videāris. Nam (ut cētera taceam) quāle est illud: “Quis Deus, aut cāsus Deō fēlīcior, nōs coniūnxit?” Certē opus est nōn vulgārī iūdiciō, in fōrmandīs puerōrum ingeniīs, quae quō sunt sequāciōra, hoc plūs est metuendum, nē quid imprūdentius excidat. Nec omnia omnibus conveniunt; sed prō aetāte, alacritāte, profectū, paulō maiōra trādenda sunt. Nōs hunc ōrdinem secūtī, opus in librōs quattuor dīvīsimus; ac sumus auspicātī ab adulēscentibus, quod iī iam aliquid incipiant audēre. Tū vērō, cum sīs per singulās aetātēs inventūrus, quid &amp; dīcās, &amp; faciās, faxis (amābō) nē, quam sustinēs exspectātiōnem, fallās. Valē. Dolae, prīdiē Kalendās Novembrīs, annō 1549.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Morisotus, <i>Colloquiorum libri quatuor</i> (Basel: Johannes Oporinus, [1549]), dedication (unnumbered pages).
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
