@@ -1,0 +1,75 @@
+---
+title: Schola Lūdus, Pars VII - Epilogus
+subtitle: Ad Spectātōrēs
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VII
+topic:
+- Theater
+difficulty: Challenging
+sequence: '720'
+character_count: 1
+permalink: /comenius/schola-ludus-7-epilogus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      Sī quandō Agrī, Hortī, Vīneae, bene flōrent, spēs est bonae Messis &amp; Vindēmiae. Annōn igitur etiam, sī Scholae, pulcherrima illa Ecclēsiae &amp; Reīpūblicae sēmināria, in flōre stant, bonam Ecclēsiae &amp; Reip. prōmittunt messem? Indubitanter ergō etiam, sī nōs praesentēs in hāc Illūstrī Scholā Vestrā cōnstitūtī palmitēs &amp; arbusculae amoenō in Litterārum, Linguārum, Sapientiae, Mōrumque, &amp; Pietātis studiīs, prōfectū, efflōrēscimus, nec tantum bona &amp; ūtilia scīre, sed &amp; agere, discimus: annōn prō dīlēctā Patriā pulchrae messis spēs erit? Utique, sī iusserit Deus: sine quō &amp; quī plantat, &amp; quī rigat, nihil est. Nec tamen ille benedictiōnis rōrem affundere, nisi illīs quī plantant &amp; rigant, ōrant &amp; labōrant, solet.
+      <br />Ergō honōrātissimī <i>Scholae Patrōnī, Cūrātōrēs, Vīsitātōrēs</i>, nē dēsīstite plantāre &amp; rigāre! <i>Vōs autem reliquī</i> favēre &amp; ōrāre! <i>Nōs</i> dēnique quī in ipsā Sapientiae officīnā versāmur, labōrāre! Deus nōbīs omnibus benedictiōne suā clēmenter aderit: atque ō adsit, adsit!
+      <br />Ego hūmānitātis fōrmulam repetō: atque ut nōbīs, Ecclēsiae &amp; Reīpūblicae causā faveātis, ōrō. <i>Valēte!</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
