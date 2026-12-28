@@ -1,0 +1,80 @@
+---
+title: Schola Lūdus, Pars VI - Āctus Secundus, Scēna Nōna
+subtitle: Pietātis Professor
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VI
+topic:
+- Virtues
+- Piety
+difficulty: Challenging
+sequence: '613'
+character_count: 1
+permalink: /comenius/schola-ludus-6-2-9/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Pietātis Professor
+    </div>
+
+    <div class="line-container" id="Pietatis.01">
+      <div class="line-character">Pietātis Professor</div>
+      Exhibitum vōbīs hūcusque fuit, Quid Homō quisque <i>Sibiipsī</i> dēbeat, &amp; <i>Proximō:</i> restat cognōscere quid Omnēs dēbeāmus <i>Illī quī super Omnēs est,</i> &amp; ā cuius sōlīus grātiā nōbīs, rēbusque nostrīs benedictiō; ab indignātiōne vērō maledictiō &amp; interitus, venīre possunt. Hunc ō revereāmur omnēs ūnicē! &amp; deamēmus summē! &amp; invocēmus perpetuō! &amp; numquam ac nūsquam in cōnspectū eius peccēmus! &amp; nostra omnia Illī fīdenter crēdāmus! Nae Ille nōs beābit pulchrē, &amp; per lūcis sēmitās dēdūcet in aeterna sua Rēgna. Ō īnfēlīcēs quī Deum potius dēserunt, quam suās cōnsuētūdinēs prāvās! Vērum dē commerciō Mentis nostrae cum Deō alibī erit dīcendī locus: neque tamen silērī hīc potuit, ubi Virtūtēs ex obiectīs suīs distinguendae erant.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VI.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

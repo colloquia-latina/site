@@ -1,0 +1,77 @@
+---
+title: Schola Lūdus, Pars VI - Epilogus
+subtitle: Ad Spectātōrēs
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VI
+topic:
+- Theater
+difficulty: Challenging
+sequence: '616'
+character_count: 1
+permalink: /comenius/schola-ludus-6-epilogus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      Quotquot adestis, cuiuscumque ōrdinis &amp; dignitātis, Virī honōrātissimī! Tōtus Scholae nostrae grex per mē Vōbīs grātiās agit, quod hodiernīs nostrīs Exercitiīs interesse volueritis. Sed &amp; ōrat per mē tria haec īnsuper. <i>Prīmum</i>, ut attendere nōbīs in posterum velītis (&amp; quidem sēriō atque cōnstanter) Num nōs deinceps ita nōs gestūrī sīmus, quōmodo Pietātis ac honestātis requīrunt lēgēs: nōsque hodiē &amp; īnfōrmātī sumus, &amp; comprōmīsimus. <i>Alterum</i> est quod petimus, ut eadem Virtūtum documenta, &amp; lēgēs, nōn minus Vōs atque Nōs cōnstringere certī, ducēs Vōs nōbīs dare, &amp; tamquam maiōrēs minōribus exemplō praeīre, nē dēdignēminī. Facilius sīquidem Iuvenēs Virtūtis iter inveniunt &amp; tenent, sī praeīre sibi prūdentiā, sēdulitāte, continentiā, hūmānitāte, iūstitiā, omnīque mōrum decentiā, videant Virōs senēs. <i>Tandem</i> ōrant, ut nōbīs utrimque revocēmus in memoriam illam Mōsis ad populum vōcem: <i>Posuī hodiē in cōnspectū Tuō bonum &amp; malum, Vītam &amp; mortem! Ēlige vītam, ut vīvās.</i> DEUS nōs iuvet, ut haec tālia nōn parietibus, aut tēctīs, vel āerī, dicta velīmus, sed Cordī nostrō! <i>Mementōte, &amp; Valēte!</i>
+    </div>
+
+    <div class="line-container" id="Actio.02">
+      <i>(Monendī sunt Cēnsōrēs, in hōc Mōrālium Theātrō nōn parī amoenitāte peragī omnia, &amp; cūr ita sit factum. Quaedam nīmīrum exemplīs vīvīs satis repraesentāta sunt (ut</i> Mundānum sodālitium, <i>Āctū</i> I. <i>Scēnā</i> II. &amp; III. Ignāvus, <i>Āctū</i> II. <i>Scēnā</i> III. Intemperantēs, <i>Scēnā</i> IV.<i>) alia nūdā tantum recitātiōne prōpōnī, ab Āctū</i> II. <i>Scēnā</i> V. <i>ad fīnem ferē. Quod nōn studiō ita esse factum, sed festīnātiōne (cum abitūrientī ex Hungariā mihi emblēmatibus excōgitandīs tempus nōn sufficeret) fatendum est. Sī quem ergō Praeceptōrum magis oblectāre discipulōs dēlectābit, persōnās aliquās (ad Vitiōrum reliquōrum absurditātēs, Virtūtumque pulchritūdinem, penetrantius ob oculōs pōnenda) fingere licēbit. Nōs hīc etiam (ad īnfirmam, &amp; lūdicrīs adhūc dētentam aetātem condēscendendī) exemplō praeeuntēs, nūllum cuiusquam industriae sufflāmen pōnere voluimus: potius ad imitandum sī quid hīc inest bonī excitāsse optāmus. Quod idem dē praecedentibus &amp; sequentibus intellēctum volō Āctibus, supplendī, dēmendī, mūtandī (tantummodo in melius) plēnam cuique relinquendō lībertātem.)</i>
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VI.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

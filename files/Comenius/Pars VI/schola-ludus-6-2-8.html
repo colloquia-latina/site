@@ -1,0 +1,83 @@
+---
+title: Schola Lūdus, Pars VI - Āctus Secundus, Scēna Octāva
+subtitle: Benignitātis Professor
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars VI
+topic:
+- Virtues
+- Friendship
+difficulty: Challenging
+sequence: '612'
+character_count: 1
+permalink: /comenius/schola-ludus-6-2-8/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Benignitātis Professor
+    </div>
+
+    <div class="line-container" id="Benignitatis.01">
+      <div class="line-character">Benignitātis Professor</div>
+      Et meum est dē Virtūtibus Vōs docēre aliquid, cārissimī, quō plēnior sit, &amp; ad similitūdinem Deī propius accēdēns, Integritās Vestra. Audīte igitur mē quoque, &amp; quae dictūrus sum probē expendite.
+      <br />Vir frūgī nōn satis <i>Obesse</i> nēminī, <i>Prōdesse</i> quaerit cuicui potest: grātuītōrum nempe officiōrum praestātiōne; idque imitātiōne Deī, quī grātīs dat omnia omnibus. Quārē tū, quī abundāre Virtūtibus vīs nōn dēficere, sī quis cōnsiliō indiget, <i>cōnsule</i>: sī sōlātiō, <i>sōlāre</i>; sī subsidiō, <i>subvenī</i>; sī ope, <i>opitulāre</i>; sī patrōciniō, <i>patrōcināre</i>; nescientī aliquid, <i>suggere</i>, sī tibi succurrit: eum quī tē opperītur, nē morātor: &amp; cuicumque grātificārī potes ūllā rē, nē gravātor: sīc dēmerēberis grātiam. Inofficiōsī est velle rogārī aut exspectāre.
+      <br />Dīves es? Estō igitur ergā amīcōs mūnificus, strēnīs &amp; dōnāriīs: ergā peregrīnōs item hospitālis; impertī tamen etiam dē modicō; sī nōn largiter, at līberāliter. Ergā miserōs dēnique sīs misericors: nōn irrīdendō īnfortūnium cuiusquam, sed commiserandō: &amp; sīc nōn afflīctiōnem afflīctīs addendō, sed adimendō. Sī [praetereā] fueris ergā superiōrēs obsequiōsus, ergā parēs officiōsus, ergā īnferiōrēs lēnis &amp; placidus, parābis tibi amīcitiās vērās: nec eris aliīs contemptuī, ut solent fāstuōsī, tumidī, parasitī: quīn &amp; ōsōrēs ipsōs tibi conciliābis. Deumque ipsum habēbis tantō magis propitium, quantō magis Ille tē Bonitātis suae vidēbit esse īnstrūmentum.
+    </div>
+
+    <div class="note">
+      A word in square brackets corrects a misprint in the book.<br />
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars VI.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
