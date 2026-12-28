@@ -1,0 +1,73 @@
+---
+title: Winmannus
+type: Author
+permalink: /winmannus/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Winmannus'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Nicolaus Winmannus (Nikolaus Wynmann) was a Swiss humanist, born at Saanen, near Bern, in 1510. He taught ancient
+        languages, especially Hebrew, at the University of Ingolstadt, and died around 1550. He is best known for his
+        <i>Colymbetes</i> (1538), a Latin dialogue on the art of swimming and the first printed book on the subject.
+        <br><br>
+        By 1544 he was master of the school at Neisse in Silesia (now Nysa, in Poland), and he wrote these dialogues for
+        its pupils. In the dedication he tells the town council how fire destroyed the school and plague followed. He
+        withdrew for a time to the upper Vistula and wrote the dialogues there. The book was printed at Wrocław in 1544.
+        <br><br>
+        The dedication and the first eight of the thirty-two dialogues are given here.
+        <br><br>
+        Sources: the title page and dedication of the book itself;
+        <a href="https://d-nb.info/gnd/119871807">German National Library</a> (in German);
+        <a href="https://www.hist.unibe.ch/ueber_uns/aktuell/nacht_der_forschung_2022/index_ger.html">University of Bern</a> (in German).
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

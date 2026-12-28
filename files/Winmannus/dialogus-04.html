@@ -1,0 +1,116 @@
+---
+title: Dialogī Aliquot - Dialogus Quārtus
+subtitle: Quī mōrēs deceant Scholasticum
+type: Colloquium
+author: Winmannus
+collection: Dialogi Aliquot
+topic:
+- School
+- Manners & Morals
+difficulty: Challenging
+sequence: '004'
+character_count: 2
+permalink: /winmannus/dialogus-4/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/winmannus/" class="navbar-item btn">Winmannus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Clēmēns Praeceptor, Brixius discipulus
+    </div>
+
+    <div class="line-container" id="Praeceptor.01">
+      <div class="line-character">Praeceptor</div>
+      Annum iam disserentem mē audīs, Brixī, dē vītā beātā, dē vērā hominis fēlīcitāte, atque officiō discipulōrum, ex doctissimōrum pariter atque optimōrum virōrum praeceptīs &amp; monumentīs.
+    </div>
+
+    <div class="line-container" id="Discipulus.02">
+      <div class="line-character">Discipulus</div>
+      Ita sānē &amp; libenter, Praeceptor observande, &amp; sēdulō ut arbitror, neque sine magnā ūtilitāte.
+    </div>
+
+    <div class="line-container" id="Praeceptor.03">
+      <div class="line-character">Praeceptor</div>
+      Superest igitur ut salūberrima praecepta &amp; honestam nostram disciplīnam in vītā atque mōribus tuīs repraesentēs. Nam enim in hōc potissimum &amp; discimus &amp; studēmus, ut meliōrēs etiam reddāmur, ipsaque vītae nostrae ratiō studia nostra arguat, adeō, ut inter aliōs profānōs &amp; idiōtās adulēscentēs versāns, tamen facile dīnōscāris, quod Mūsīs sīs initiātus, &amp; hūmāniōribus cōnsecrātus litterīs.
+    </div>
+
+    <div class="line-container" id="Discipulus.04">
+      <div class="line-character">Discipulus</div>
+      Perge cōntiōnārī.
+    </div>
+
+    <div class="line-container" id="Praeceptor.05">
+      <div class="line-character">Praeceptor</div>
+      Quārum quidem litterārum virtūs ex sermōnis moderātiōne, vultūs modestiā, frontis temperātā hilaritāte, compositō corporis habitū &amp; gestū, ac dēnique ex mōrum laudātā integritāte facile [ēlūcēscere] solet.
+    </div>
+
+    <div class="line-container" id="Discipulus.06">
+      <div class="line-character">Discipulus</div>
+      Nihil vērius certiusque.
+    </div>
+
+    <div class="line-container" id="Praeceptor.07">
+      <div class="line-character">Praeceptor</div>
+      Haec igitur ut tē &amp; deī oculīs &amp; hominum commendent adprobentque, in tē situm erit. Ita dēmum sēmina nostra bona bonō fēcundōque commīsisse agrō vidēbimur.
+    </div>
+
+    <div class="line-container" id="Discipulus.08">
+      <div class="line-character">Discipulus</div>
+      Equidem valdē ēnītar.
+    </div>
+
+    <div class="note">
+      A word in square brackets corrects a misprint in the book.<br />
+      Source: Nicolaus Winmannus, <i>Dialogi aliquot ad usum atque utilitatem Scholae Nissensis</i> (Wrocław, 1544).
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
