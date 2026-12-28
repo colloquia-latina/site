@@ -1,0 +1,77 @@
+---
+title: Schola Lūdus, Pars V - Prologus
+subtitle: In quā Acadēmia, cum quattuor suprēmīs Facultātibus suīs, repraesentātur
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars V
+topic:
+- Theater
+difficulty: Challenging
+sequence: '501'
+character_count: 1
+permalink: /comenius/schola-ludus-5-prologus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      <div class="line-poetry">
+        <i>Excitat Audītor studium, laudātaque Virtūs</i> <br />
+        <i>Crēscit, &amp; immēnsum glōria calcar habet!</i>
+      </div>
+      Ita Vōs Poētae verbīs prīmum alloquor ego, quī ē Scēnā istā in proscēnium hoc prīmus hodiē prōdeō, Spectātōrēs omnium Ōrdinum honōrātissimī. Sed intellegitisne verba alloquiī meī? Intellegite quaesō! Ōrācula hīc fundit Vātēs: quōmodo rērum bonārum in bonīs Mentibus excitārī possit Amor, Virtūtīsque dum in cursū est incrēmenta addī. Quod Nōs &amp; Vōs intellegere, Nostra &amp; Vestra interest. Nōs enim sumus studiōrum cultōrēs in hoc Athēnaeō Vestrō: Vōs nostrī iam Audītōrēs, Spectātōrēs, Cēnsōrēs. Sī vōs excitārī aderitis, excitābitis excitātiōne Vestrā fervōrem studiī nostrī, in praesēns &amp; in futūrum. Sī laudāveritis īnsuper Dīligentiam nostram, crēscet Virtūs nostra. Sī applausū dēnique Vestrō glōriolae aliquid tribueritis ingeniōlō nostrō, immēnsum ea rēs calcar habēbit ad plūs audendum. Vultis prōmissī fidem? Dabimus hodiē maiōra Vōbīs quam quālia adhūc vīdistis, exhibitūrī. Quia nempe nūper, cum Scholam lūderēmus, Vernāculam &amp; Latīnam Classicam, āctiōnēs nostrās approbāstis, &amp; pūblicē collaudāstis, excitātum est studium nostrum, crēvitque virtūs, &amp; immēnsum nōbīs additum calcar, ut hodiē (quō nōs prōgredī, nōn regredī, videātis) Acadēmicā sīmus tractātūrī studia, Vōbīsque omnia quae Philosophī, Medicī, Iūre Cōnsultī, &amp; Theologī, in Acadēmiīs agunt, vīvīs āctiōnibus repraesentātūrī. Adeste igitur attentī! Vōs praesertim, quibus Acadēmiās adeundī, &amp; videndī, longinquitās itinerum, aut pēnūriā sūmptuum, adēmit potestātem. Adeste inquam, &amp; Acadēmiam domī spectāte.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars V.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

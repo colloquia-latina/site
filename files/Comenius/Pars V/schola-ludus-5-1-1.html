@@ -1,0 +1,120 @@
+---
+title: Schola Lūdus, Pars V - Āctus Prīmus, Scēna Prīma
+subtitle: Ptolomaeus, Sōcratēs, Platō, Eratosthenēs, Apollōnius
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars V
+topic:
+- School
+- Education
+difficulty: Challenging
+sequence: '502'
+character_count: 5
+permalink: /comenius/schola-ludus-5-1-1/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Ptolomaeus, Sōcratēs, Platō, Eratosthenēs, Apollōnius
+    </div>
+
+    <div class="line-container" id="Actio.01">
+      <i>Rēx cum Cōnsiliāriīs.</i>
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.02">
+      <div class="line-character">Ptolomaeus</div>
+      Diēs adest, quam lustrandae Acadēmiae dēstināvimus; volumusne ingredī, &amp; quid ibi fiat spectāre cōram?
+    </div>
+
+    <div class="line-container" id="Socrates.03">
+      <div class="line-character">Sōcratēs</div>
+      Rēgem &amp; Monarcham in Acadēmiā cōnspicī, ērudītīsque Doctōrum colloquiīs, &amp; ācerrimīs disputātōrum collīsiōnibus, panēgyricīs, aliīsve āctiōnibus, sapientēs aurēs, oculōs, mentēs, vel tōtum diem pāscere, nōn novum esset spectāculum. Sollemne id fuit Alphonsō Arragōniae Rēgī, &amp; Carolō IV. Rōmānō Imperātōrī, nec-nōn aliīs quī indignē sē Corōnās &amp; Scēptra, nisi Sapientiae fulgōre decorāta, gestātūrōs crēdidērunt.
+    </div>
+
+    <div class="line-container" id="Plato.04">
+      <div class="line-character">Platō</div>
+      Ita sānē est: nōn imminueret Rēx maiestātem suam Sapientiae lustrandō empōria, hōrum vērō augēret splendōrem &amp; decus. Sed annōn aeque illī ut aliī, ad exhibendum omnia sua Rēgī, &amp; nōbīs, &amp; Aulae, tōtīque nōs circumstantium turbae, ēvocārī possunt?
+    </div>
+
+    <div class="line-container" id="Eratosthenes.05">
+      <div class="line-character">Eratosthenēs</div>
+      Ita inter nōs iam inde ā lustrāminis huius exōrsū convenit, ut omnēs undique versus hūc ēvocentur: nōn exīstimō mūtandum esse prōcessum.
+    </div>
+
+    <div class="line-container" id="Apollonius.06">
+      <div class="line-character">Apollōnius</div>
+      Eadem est sententia mea. Et iam dēnūntiātum est Acadēmicīs, ad hanc ipsam diem adessent: adeōque adesse illōs sciō. Actūtum rēs inchoārī potest.
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.07">
+      <div class="line-character">Ptolomaeus</div>
+      Fiat ergō temporis compendium! Acadēmiārum Rēctōrēs, Professōrēs, Magistrī &amp; alumnī, cōram nōbīs hīc compareant. Nōs vērō inter lustrandum aliquandō Prōvinciās, ad illōs rursum dēflectere, &amp; suīs in Collēgiīs eōs vīsere, poterimus.
+      <br /><i>(Apollōniō ad eōs accersendum assurgente addet Rēx:)</i> Heus <i>Apollōnī</i>! Nōn turba veniat, Rēctor ingrediātur sōlus prīmum, ut ex illō reī summam cognōscāmus. Vidēturne?
+    </div>
+
+    <div class="line-container" id="Eratosthenes.08">
+      <div class="line-character">Eratosthenēs</div>
+      Habent Acadēmiae suōs Cūrātōrēs, ubi sub Rēpūblicā vīvitur: in Rēgnīs autem suōs Cancellāriōs. Placetne hōrum potius aliquem vocāre, quam Rēctōrem? cum Rēctor ex Professōrum numerō sit, officiumque illius ambulātōrium quotannīs mūtētur.
+    </div>
+
+    <div class="line-container" id="Ptolomaeus.09">
+      <div class="line-character">Ptolomaeus</div>
+      Rēctē est. Vocētur ergō Acadēmiae nostrae Cancellārius.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars V.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

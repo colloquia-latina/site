@@ -1,0 +1,75 @@
+---
+title: Schola Lūdus, Pars V - Epilogus
+subtitle: Ad Spectātōrēs
+type: Colloquium
+author: Comenius
+collection: Schola Ludus Pars V
+topic:
+- Theater
+difficulty: Challenging
+sequence: '521'
+character_count: 1
+permalink: /comenius/schola-ludus-5-epilogus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/comenius/" class="navbar-item btn">Comenius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Actio.01">
+      Eximiī spectātōrēs; Iamne satiātī sunt Lūdīs nostrīs oculī Vestrī? Iamne aurēs? Metuō nē etiam lassātae sint. Ignōscite! Rērum prōlixitās fēcit nōs prōlixiōrēs: Spērāmus tamen nōn vānōs etiam aut fūtilēs. Cēterum, cum Iūdicia Vestra scīre nostrā intersit, (<i>Excitat enim Audītor studium, laudātaque Virtūs crēscit</i>) exquīrere ausimus, Āctiō haec nostra quid placeat? Quid Sermōnēs? Nōs prōficere nōs in melius sentīmus, DEI grātiā, eōque nōbīs nōn displicēmus: cūr displiceāmus Vōbīs? Paulō ante fuimus mūtī: &amp; ecce iam loquimur! Fuimus timidī: &amp; ecce Theātra iam sustinēmus. <i>At Lūditīs,</i> inquiet aliquis. Lūdimus sānē: sed Lūdōs tālēs, per quōs rēbus seriīs, &amp; magnīs, applicāre nōs cōnsuēscimus. <i>Favēte</i> igitur! Atque sī merēmur <i>Laudāte. Ingrātus Labor est, quem praemia nūlla sequuntur,</i> aiunt. At nōs laudis etiam praemiolō erimus contentī. Sī nē hanc quidem merēmur, etiam vituperium tempestīvum calcaris habet vim.
+      <br /><i>Valēte</i>, Studiōrum Patrōnī! Atque ita <i>Valēte</i>, ut Nōbīs, &amp; Scholae, diū praesītis, &amp; prōsītis!
+      <br />VALĒTE.
+    </div>
+
+    <div class="note">
+      Source: Ioannes Amos Comenius, <i>Schola Ludus seu Encyclopaedia Viva</i> (Amsterdam, 1657), Pars V.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
