@@ -1,0 +1,79 @@
+---
+title: Zappert
+type: Author
+permalink: /zappert/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Zappert'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        In 1858 Georg Zappert (1806–1859), a private scholar in Vienna, published a short Latin conversation book. He said
+        that it came from a fifteenth-century paper manuscript, and that it was written for the lessons of the future
+        emperor Maximilian I when he was eight years old. A teacher and eight boys wake up, greet each other, practice
+        Latin and German words, trade proverbs, go out to the garden and fight a mock battle.
+        <br><br>
+        <b>It may be a forgery.</b> Zappert is suspected of forging several medieval texts, among them an Old High German
+        lullaby and an early map of Vienna. The historian Heinrich Fichtenau first used the conversation book as genuine.
+        In 1970, after a close study of Zappert’s forgeries, he wrote that it had become suspect, though the question was
+        not finally settled. He thought forgery the more likely answer, and in that case a remarkably good one. Asked about
+        it directly by a colleague, he said there was no doubt that it was forged.
+        <br><br>
+        The text here follows Zappert’s edition, with his notes.
+        <br><br>
+        Sources: Zappert’s edition;
+        <a href="https://www.jewishencyclopedia.com/articles/15169-zappert-george">Jewish Encyclopedia</a>;
+        H. Fichtenau, “Die Fälschungen Georg Zapperts”, <i>Mitteilungen des Instituts für Österreichische
+        Geschichtsforschung</i> 78 (1970), pp. 444–467, as reported by W. Stelzer, “Mensch und Schrift”, in
+        <i>Urkunden – Schriften – Lebensordnungen</i> (2015), p. 22; on the lullaby,
+        <a href="https://en.wikipedia.org/wiki/Old_High_German_lullaby">Wikipedia</a>.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
