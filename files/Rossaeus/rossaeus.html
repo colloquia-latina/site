@@ -1,0 +1,90 @@
+---
+title: Rossaeus
+type: Author
+permalink: /rossaeus/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Rossaeus'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Alexander Ross (Alexander Rossaeus) was a Scottish clergyman and schoolmaster, born at Aberdeen about 1591. After
+        studying there he became master of the free school at Southampton, about 1616. He was also a chaplain to Charles I
+        and, from 1634, vicar of Carisbrooke on the Isle of Wight. He died in 1654 at Bramshill in Hampshire.
+        <br><br>
+        He wrote a great deal, in Latin and in English. <i>Virgilius evangelisans</i> (1634) tells the life of Christ in
+        words and verses taken from Virgil, <i>Mystagogus poeticus</i> (1647) explains the ancient myths, and
+        <i>Pansebeia</i> describes the religions of the world. He was a defender of Aristotle, and he wrote against
+        Copernicus, Thomas Browne and Hobbes.
+        <br><br>
+        The <i>Colloquia Plautina viginti</i> (London, 1646) are twenty dialogues, each made out of words and phrases from
+        one comedy of Plautus. The people in them talk about Ross’s own world, including the civil war then being fought
+        in England. He meant the book for schools, as a help towards reading Plautus, Lucretius, Persius and Apuleius, and
+        he explained the hard words in the margin. He dedicated it to Sir William Balfour, who had fought for Parliament at
+        Edgehill.
+        <br><br>
+        Ross’s notes, dedication and summaries are included here; the list of words and phrases at the end of the book is
+        not. The language is Plautus’s, and so are many of the subjects: some of the dialogues speak plainly about
+        drinking, prostitutes and beatings.
+        <br><br>
+        Sources: the book itself;
+        <a href="https://en.wikipedia.org/wiki/Alexander_Ross_(writer)">Wikipedia</a>;
+        <a href="https://www.abdn.ac.uk/collections/our-collections/provenance/owner/1598/publication_date/desc">University
+        of Aberdeen</a>;
+        <a href="https://www.westminster-abbey.org/abbey-commemorations/commemorations/sir-william-balfour">Westminster
+        Abbey</a> (for Balfour).
+      </div>
+      <div class="note">
+        <img src="/images/rossaeus.png" alt="Title page of Ross’s Colloquia Plautina viginti, London 1646" width="271">
+        <br>
+        The title page of 1646. Image: Google Books.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
