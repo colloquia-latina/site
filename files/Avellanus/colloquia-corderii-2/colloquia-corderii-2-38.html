@@ -1,0 +1,148 @@
+---
+title: Colloquia Corderiī - Liber Secundus - Colloquium Trīcēsimum Octāvum
+subtitle: "Heinrichus, Gerhartus"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Secundus
+topic:
+- School
+difficulty: Moderate
+sequence: '113'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-secundus-colloquium-duodequadragesimum/
+difficulty: Moderate
+sequence: '238'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-2-38/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Hīc mōrum dissimilitātis exemplum praestituitur.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Heinrichus, Gerhartus
+    </div>
+
+    <div class="line-container" id="Heinrichus.01">
+      <div class="line-character">Heinrichus</div>
+      Hodiē in contiōne *nōn tē vīdī; quid hoc* sibi vult?
+    </div>
+
+    <div class="line-container" id="Gerhartus.02">
+      <div class="line-character">Gerhartus</div>
+      *Utrum hoc quidquam* sibi velit, nesciō; ego tamen interfuī.
+    </div>
+
+    <div class="line-container" id="Heinrichus.03">
+      <div class="line-character">Heinrichus</div>
+      Nārrā *ergō*, mihi quae memoriae *mandāveris*.
+    </div>
+
+    <div class="line-container" id="Gerhartus.04">
+      <div class="line-character">Gerhartus</div>
+      Nōn est tuum<a href="#footnote.01"><sup>(1)</sup></a> *ratiōnem* ā mē exigere.
+    </div>
+
+    <div class="line-container" id="Heinrichus.05">
+      <div class="line-character">Heinrichus</div>
+      Ego quidem nōn exigō, vērum id rogō, ut memoriae causā ūnā *cōnferāmus*.
+    </div>
+
+    <div class="line-container" id="Gerhartus.06">
+      <div class="line-character">Gerhartus</div>
+      Sōlus *māllem mentem colligere*. Audiēs mē, sī volēs, quum praeceptor ante prandium nōs interrogābit.
+    </div>
+
+    <div class="line-container" id="Heinrichus.07">
+      <div class="line-character">Heinrichus</div>
+      Quid malī esset sī nunc inter nōs eā dē rē cōnferrēmus?
+    </div>
+
+    <div class="line-container" id="Gerhartus.08">
+      <div class="line-character">Gerhartus</div>
+      Nihil malī *subesse* fateor, sed nunc mihi nōn *lubet*.
+    </div>
+
+    <div class="line-container" id="Heinrichus.09">
+      <div class="line-character">Heinrichus</div>
+      *Tum* igitur libīdō *tē* regit.
+    </div>
+
+    <div class="line-container" id="Gerhartus.10">
+      <div class="line-character">Gerhartus</div>
+      *Sine mē, nōlī mē incommodāre*.
+    </div>
+
+    <div class="line-container" id="Heinrichus.11">
+      <div class="line-character">Heinrichus</div>
+      *Estō, nōn tē incommodābō*, sed audī *sīs* ūnum verbum: Puerum *tuae aetātis* tam mōrōsum *esse nōn decet*.
+    </div>
+
+    <div class="line-container" id="Gerhartus.12">
+      <div class="line-character">Gerhartus</div>
+      Nec puerum *tuae aetātis* decet esse tam molestum.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Gerhartus.04">(1)</a> <b>Tuum,</b> meum, suum, hominis, est, <i>putā</i> officium, mūnus, negōtium, vidēre <b>ut,</b> <i>vel</i> <b>nē</b> . . . Nōn est tuum <b>negōtium.</b> . .</div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-secundus-colloquium-duodequadragesimum/">Corderius, Book II, Colloquy 38</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), pp. 147–148.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
