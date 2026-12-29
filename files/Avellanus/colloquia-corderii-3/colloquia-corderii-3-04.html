@@ -1,0 +1,127 @@
+---
+title: Colloquia Corderiī - Liber Tertius - Colloquium Quārtum
+subtitle: "Bordonus, Praeceptor, Discipulī"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Tertius
+topic:
+- School
+difficulty: Moderate
+sequence: '151'
+character_count: 3
+permalink: /corderius/colloquia-scholastica-liber-tertius-colloquium-quartum/
+difficulty: Moderate
+sequence: '304'
+character_count: 3
+permalink: /avellanus/colloquia-corderii-3-4/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Praeceptor docendō intentus, ē classe suā forās vocātur.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Bordonus, Praeceptor, Discipulī
+    </div>
+
+    <div class="line-container" id="Bordonus.01">
+      <div class="line-character">Bordonus</div>
+      *Praeceptor*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.02">
+      <div class="line-character">Praeceptor</div>
+      Hem, quid *reī* est?
+    </div>
+
+    <div class="line-container" id="Bordonus.03">
+      <div class="line-character">Bordonus</div>
+      *Aliquī sunt hīc* quī tē *convenīre* volunt.
+    </div>
+
+    <div class="line-container" id="Praeceptor.04">
+      <div class="line-character">Praeceptor</div>
+      Ubi sunt?
+    </div>
+
+    <div class="line-container" id="Bordonus.05">
+      <div class="line-character">Bordonus</div>
+      In vīcō *tē exspectant*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.06">
+      <div class="line-character">Praeceptor</div>
+      *Ībō statim*.
+    </div>
+
+    <div class="line-container" id="Bordonus.07">
+      <div class="line-character">Bordonus</div>
+      Atquī urgent.
+    </div>
+
+    <div class="line-container" id="Praeceptor.08">
+      <div class="line-character">Praeceptor</div>
+      *Age*, praecurre tū, *et intrōdūc* eōs in āream; ego tē *prōtinus* sequar; vōs *autem* interim cum silentiō *exspectāte, mox vōbīs* aderō, *vōsque prō coenā* dīmittam.
+    </div>
+
+    <div class="line-container" id="Discipuli.09">
+      <div class="line-character">Discipulī</div>
+      Ō verbum, *quam bene auspicātum*!
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-tertius-colloquium-quartum/">Corderius, Book III, Colloquy 4</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 224.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

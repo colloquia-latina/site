@@ -1,0 +1,147 @@
+---
+title: Colloquia Corderiī - Liber Quārtus - Colloquium Quārtum
+subtitle: "Observātor, Baptista"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Quartus
+topic:
+- School
+difficulty: Moderate
+sequence: '193'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-quartus-colloquium-quartum/
+difficulty: Moderate
+sequence: '404'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-4-4/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Observātor apud frātrem discipulī conqueritur.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Observātor, Baptista
+    </div>
+
+    <div class="line-container" id="Observator.01">
+      <div class="line-character">Observātor</div>
+      *Certiōrem tē esse volō, <i>Baptista,</i> frātrem tuum* in cōntiōne *continuō aut garrīre, aut aliō modō ineptīre, aut dēnique aliōs turbāre &amp; incitāre*, ex quō fit ut *creberrimē* notandus sit, deinde vāpulet.
+    </div>
+
+    <div class="line-container" id="Baptista.02">
+      <div class="line-character">Baptista</div>
+      Quid vīs faciam?
+    </div>
+
+    <div class="line-container" id="Observator.03">
+      <div class="line-character">Observātor</div>
+      Cūr nōn *eum sōlertius obiūrgās*?
+    </div>
+
+    <div class="line-container" id="Baptista.04">
+      <div class="line-character">Baptista</div>
+      Nunquam *dēsinō eum reprehendere*.
+    </div>
+
+    <div class="line-container" id="Observator.05">
+      <div class="line-character">Observātor</div>
+      Perge, precor.
+    </div>
+
+    <div class="line-container" id="Baptista.06">
+      <div class="line-character">Baptista</div>
+      *Posthāc quoque eum increpābō*, dōnec aliquā ex parte sē corrēxerit.
+    </div>
+
+    <div class="line-container" id="Observator.07">
+      <div class="line-character">Observātor</div>
+      Sīc *rīte* ūsurpābis Catōnis praeceptum, <i>“*Sī moneās* aliquem . . .”</i> caetera *nōstī*.
+    </div>
+
+    <div class="line-container" id="Baptista.08">
+      <div class="line-character">Baptista</div>
+      Sed ōrō tē, mī <i>Nīcolāe,</i> ut quotiēs eum notāverīs, id mihi *prōtinus nūntiēs*.
+    </div>
+
+    <div class="line-container" id="Observator.09">
+      <div class="line-character">Observātor</div>
+      Nunquam fīnis esset, adeō frequēns est nōmen eius in meīs *notulis*.
+    </div>
+
+    <div class="line-container" id="Baptista.10">
+      <div class="line-character">Baptista</div>
+      Saltem *semel* fac mē certiōrem quum prīmum commīserit quō sit accūsandus; tum ego *eum ad patrem dēferam*, cuius verba *ipse plūs verētur quam ipsa* verbera.
+    </div>
+
+    <div class="line-container" id="Observator.11">
+      <div class="line-character">Observātor</div>
+      *Argūmentum nōn mediocre est hoc* bonae indolis.
+    </div>
+
+    <div class="line-container" id="Baptista.12">
+      <div class="line-character">Baptista</div>
+      *Nōn secus et mihi vidētur*. Faciēs igitur quod *tē rogāvī*.
+    </div>
+
+    <div class="line-container" id="Observator.13">
+      <div class="line-character">Observātor</div>
+      *Faciam proximē, et hoc libenter*.
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-quartus-colloquium-quartum/">Corderius, Book IV, Colloquy 4</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), pp. 274–275.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

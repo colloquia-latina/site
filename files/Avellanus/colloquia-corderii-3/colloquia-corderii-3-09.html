@@ -1,0 +1,132 @@
+---
+title: Colloquia Corderiī - Liber Tertius - Colloquium Nōnum
+subtitle: "Buvetus, Praeceptor"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Tertius
+topic:
+- School
+difficulty: Moderate
+sequence: '156'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-tertius-colloquium-nonum/
+difficulty: Moderate
+sequence: '309'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-3-9/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Duo frātrēs domum profectī, ad testimōnia afferenda, v. ad testēs addūcendōs iubentur ā Praeceptōre.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Buvetus, Praeceptor
+    </div>
+
+    <div class="line-container" id="Buvetus.01">
+      <div class="line-character">Buvetus</div>
+      Licetne mihi cum frātre *ūnā exīre*?
+    </div>
+
+    <div class="line-container" id="Praeceptor.02">
+      <div class="line-character">Praeceptor</div>
+      Quid causae *subest*?
+    </div>
+
+    <div class="line-container" id="Buvetus.03">
+      <div class="line-character">Buvetus</div>
+      Ut *mātrem ad emendum* nōbīs calceōs *rogēmus*, deinde, ut *in tōnstrīnam eāmus*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.04">
+      <div class="line-character">Praeceptor</div>
+      *Quō prōpositō*?
+    </div>
+
+    <div class="line-container" id="Buvetus.05">
+      <div class="line-character">Buvetus</div>
+      Capillōs *resectum*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.06">
+      <div class="line-character">Praeceptor</div>
+      *Num urget*?
+    </div>
+
+    <div class="line-container" id="Buvetus.07">
+      <div class="line-character">Buvetus</div>
+      *Nōn magnopere, sed prōpositum* est, ut, sī *Deus sinat*, patruum *invīsāmus*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.08">
+      <div class="line-character">Praeceptor</div>
+      Īte; *sed* ad studium *mātūrē revertātis; at*, puerī, mihi ā mātre testimōnium *adferētis, aut certē testem mihi* in crāstinum diem *addūcētis*.
+    </div>
+
+    <div class="line-container" id="Buvetus.09">
+      <div class="line-character">Buvetus</div>
+      *Id*, Deō iuvante, dīligenter *cūrābō*. Numquid aliud vīs, Praeceptor?
+    </div>
+
+    <div class="line-container" id="Praeceptor.10">
+      <div class="line-character">Praeceptor</div>
+      Ut mātrem *meō nōmine* officiōsē salūtētis.
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-tertius-colloquium-nonum/">Corderius, Book III, Colloquy 9</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), pp. 229–230.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,157 @@
+---
+title: Colloquia Corderiī - Liber Tertius - Colloquium Trīcēsimum Nōnum
+subtitle: "Praeceptor, Michaēl"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Tertius
+topic:
+- School
+difficulty: Moderate
+sequence: '186'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-tertius-colloquium-undequadragesimum/
+difficulty: Moderate
+sequence: '339'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-3-39/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> Michaēl <i>sērō in scholam veniēns sē excūsat asserendō, sē ā frātre in forō, ubi ātrāmentum emēbat, dētentum fuisse. Frātribus rēs cūnctās commūnēs esse oportēre.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Praeceptor, Michaēl
+    </div>
+
+    <div class="line-container" id="Praeceptor.01">
+      <div class="line-character">Praeceptor</div>
+      Cūr *citius* nōn vēnistī?
+    </div>
+
+    <div class="line-container" id="Michael.02">
+      <div class="line-character">Michaēl</div>
+      Frātrem *praestōlābar*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.03">
+      <div class="line-character">Praeceptor</div>
+      Ubi est *ipse*?
+    </div>
+
+    <div class="line-container" id="Michael.04">
+      <div class="line-character">Michaēl</div>
+      Restitit in forō.
+    </div>
+
+    <div class="line-container" id="Praeceptor.05">
+      <div class="line-character">Praeceptor</div>
+      Cūr eum *tēcum* nōn addūxistī?
+    </div>
+
+    <div class="line-container" id="Michael.06">
+      <div class="line-character">Michaēl</div>
+      *Ipse ātrāmentum* volēbat emere.
+    </div>
+
+    <div class="line-container" id="Praeceptor.07">
+      <div class="line-character">Praeceptor</div>
+      Īmō *vērō* pira, māla, aut aliquid *aliud* ē caeterīs frūctibus.
+    </div>
+
+    <div class="line-container" id="Michael.08">
+      <div class="line-character">Michaēl</div>
+      Nesciō *quid*, tamen *mihi id dīxit*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.09">
+      <div class="line-character">Praeceptor</div>
+      Quum sītis frātrēs, cūr nōn habētis domī ātrāmentum *commūne* in ampullā?
+    </div>
+
+    <div class="line-container" id="Michael.10">
+      <div class="line-character">Michaēl</div>
+      Frāter nihil vult habēre mēcum *commūne*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.11">
+      <div class="line-character">Praeceptor</div>
+      Vult igitur omnia sibi propria.
+    </div>
+
+    <div class="line-container" id="Michael.12">
+      <div class="line-character">Michaēl</div>
+      *Hoc est, profectō*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.13">
+      <div class="line-character">Praeceptor</div>
+      *Indicā mihi* quum vēnerit, ego *eum*, quid frāternitās *sit, docēbō*.
+    </div>
+
+    <div class="line-container" id="Michael.14">
+      <div class="line-character">Michaēl</div>
+      Faciam, Praeceptor.
+    </div>
+
+    <div class="line-container" id="Praeceptor.15">
+      <div class="line-character">Praeceptor</div>
+      Abī in locum tuum.
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-tertius-colloquium-undequadragesimum/">Corderius, Book III, Colloquy 39</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 262.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,165 @@
+---
+title: Colloquia Corderiī - Liber Tertius - Colloquium Ūndecimum
+subtitle: "Bargius, Praeceptor"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Tertius
+topic:
+- Family
+- School
+difficulty: Moderate
+sequence: '158'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-tertius-colloquium-undecimum/
+difficulty: Moderate
+sequence: '311'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-3-11/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Puer quīdam ad patrem in dīversōriō conventum īre vult.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Bargius, Praeceptor
+    </div>
+
+    <div class="line-container" id="Bargius.01">
+      <div class="line-character">Bargius</div>
+      Praeceptor, *pater mē conventum eum venīre iubet*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.02">
+      <div class="line-character">Praeceptor</div>
+      Ubi est *pater tuus*?
+    </div>
+
+    <div class="line-container" id="Bargius.03">
+      <div class="line-character">Bargius</div>
+      In dīversōriō.
+    </div>
+
+    <div class="line-container" id="Praeceptor.04">
+      <div class="line-character">Praeceptor</div>
+      Quandō *pervēnit*?
+    </div>
+
+    <div class="line-container" id="Bargius.05">
+      <div class="line-character">Bargius</div>
+      Modo *tantum*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.06">
+      <div class="line-character">Praeceptor</div>
+      Quis tibi *id tam subitō* nūntiāvit?
+    </div>
+
+    <div class="line-container" id="Bargius.07">
+      <div class="line-character">Bargius</div>
+      *Per mediastīnum<a href="#footnote.01"><sup>(1)</sup></a> mē certiōrem fēcit*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.08">
+      <div class="line-character">Praeceptor</div>
+      Ubi est *ille*?
+    </div>
+
+    <div class="line-container" id="Bargius.09">
+      <div class="line-character">Bargius</div>
+      Prae foribus *praestōlātur*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.10">
+      <div class="line-character">Praeceptor</div>
+      Cūr *eum nōn intrōdūxistī*?
+    </div>
+
+    <div class="line-container" id="Bargius.11">
+      <div class="line-character">Bargius</div>
+      Nōluit *mē sequī intrō*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.12">
+      <div class="line-character">Praeceptor</div>
+      *Quam ob causam*?
+    </div>
+
+    <div class="line-container" id="Bargius.13">
+      <div class="line-character">Bargius</div>
+      Quia, ut ait, *tempus eum urget*.
+    </div>
+
+    <div class="line-container" id="Praeceptor.14">
+      <div class="line-character">Praeceptor</div>
+      Vocā *eum intrō*, ut paucīs *eum* conveniam; *tum abīre cum eō poteris*; sed cūrā [u]t prīmum *ac poteris hīc* adsīs.
+    </div>
+
+    <div class="line-container" id="Bargius.15">
+      <div class="line-character">Bargius</div>
+      *Bene, eō eum* vocātum.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Bargius.07">(1)</a> <b>Mediastīnus, i,</b> <i>propriē,</i> adiūtor medicōrum esse vidētur, sed in genere accipitur dē servīs ac famulīs īnferiōris sortis.</div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-tertius-colloquium-undecimum/">Corderius, Book III, Colloquy 11</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Square brackets mark a letter corrected or supplied.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 231.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
