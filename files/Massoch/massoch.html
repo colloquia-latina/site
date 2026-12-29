@@ -1,0 +1,80 @@
+---
+title: Massoch
+type: Author
+permalink: /massoch/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Massoch'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Stephen C. Massoch, D.D., is known here only from his own book. Its title page calls him “formerly Professor of
+        Ancient Languages in the College at Plescow, Russia” (Pskov). E. J. Stearns, of the Maryland Military Academy at
+        Cambridge, Maryland, looked over the English for him, and says in the introduction that Massoch was born and bred
+        among the scholars of Continental Europe who still spoke Latin.
+        <br><br>
+        <i>The Practical Teacher of the Latin Language</i> was published at Baltimore in 1866. It sets Latin and English side
+        by side in short everyday conversations: the doctor’s visit, the tailor, the coach office, the tea table. The Latin is
+        the spoken Latin of the nineteenth century, with words for coffee, playing cards, chocolate and balloons. In
+        the forty-sixth dialogue a professor and a student argue about whether Americans can ever learn to speak Latin.
+        <br><br>
+        The title page promises one hundred and twenty-seven dialogues. This First Part has forty-seven, and Massoch’s preface
+        says that a second would depend on how the first was received. All forty-seven are given here, with the introduction
+        and the preface.
+        <br><br>
+        Source: the book itself (<a href="https://books.google.com/books?id=fYwAAAAAYAAJ">Google Books</a>, copy at Harvard).
+      </div>
+      <div class="note">
+        <img src="/images/massoch.png" alt="Title page of Massoch’s Practical Teacher of the Latin Language, Baltimore 1866" width="271">
+        <br>
+        The title page of the 1866 edition. Image: Google Books.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
