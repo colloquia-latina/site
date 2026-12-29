@@ -1,0 +1,137 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Octāva - Colloquium Nōnum
+subtitle: "Dē animō ingrātō"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Manners & Morals
+difficulty: Moderate
+sequence: '079'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-8-9/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Arnoldus, Nicolāus
+    </div>
+
+    <div class="line-container" id="Arnoldus.01">
+      <div class="line-character">Arnoldus</div>
+      Unde<a href="#footnote.01"><sup>(1)</sup></a> accēpistī novum istum librum, Nicolāe?
+    </div>
+
+    <div class="line-container" id="Nicolaus.02">
+      <div class="line-character">Nicolāus</div>
+      Ab avunculō meō.<a href="#footnote.02"><sup>(2)</sup></a>
+    </div>
+
+    <div class="line-container" id="Arnoldus.03">
+      <div class="line-character">Arnoldus</div>
+      Num ipsī grātiās ēgistī?<a href="#footnote.03"><sup>(3)</sup></a>
+    </div>
+
+    <div class="line-container" id="Nicolaus.04">
+      <div class="line-character">Nicolāus</div>
+      Oblītus sum, nec opus fuit grātiārum āctiōne. Nōn enim postulāvit eam<a href="#footnote.04"><sup>(4)</sup></a> avunculus.
+    </div>
+
+    <div class="line-container" id="Arnoldus.05">
+      <div class="line-character">Arnoldus</div>
+      Ō ingrātum hominem, quī nōn vult grātiās agere, nisi exāctās!<a href="#footnote.05"><sup>(5)</sup></a> Fuitne tibi grātus liber?
+    </div>
+
+    <div class="line-container" id="Nicolaus.06">
+      <div class="line-character">Nicolāus</div>
+      Fuit omnīnō, &amp; adhūc est.
+    </div>
+
+    <div class="line-container" id="Arnoldus.07">
+      <div class="line-character">Arnoldus</div>
+      Vidē impudentiam tuam: liber est grātus tibi, tū vērō es ingrātus ergā eius datōrem.<a href="#footnote.06"><sup>(6)</sup></a>
+    </div>
+
+    <div class="line-container" id="Nicolaus.08">
+      <div class="line-character">Nicolāus</div>
+      Agnōscō errōrem ac vitium meum.
+    </div>
+
+    <div class="line-container" id="Arnoldus.09">
+      <div class="line-character">Arnoldus</div>
+      Sed ita illud agnōsce, ut ēmendētur.<a href="#footnote.07"><sup>(7)</sup></a>
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Arnoldus.01">(1)</a> ā quō.</div>
+      <div id="footnote.02"><a href="#Nicolaus.02">(2)</a> h. e. <span lang="de">Vetter, Mutter, Bruder.</span></div>
+      <div id="footnote.03"><a href="#Arnoldus.03">(3)</a> <span lang="de">hast du ihm auch Danck gesagt?</span></div>
+      <div id="footnote.04"><a href="#Nicolaus.04">(4)</a> sc. grātiārum āctiōnem.</div>
+      <div id="footnote.05"><a href="#Arnoldus.05">(5)</a> <span lang="de">abgefordert.</span></div>
+      <div id="footnote.06"><a href="#Arnoldus.07">(6)</a> h. e. eum, sc. tuum avunculum, quī tibi dōnō dedit.</div>
+      <div id="footnote.07"><a href="#Arnoldus.09">(7)</a> Ā tē, i. e. ut ēmendēs vitium, atque in posterum nōn amplius sīs ingrātus.</div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div><i>Postulāre</i> est īnstanter &amp; suō quōdam iūre aliquid petere.</div>
+    </div>
+
+    <div class="note">
+      Decuria Octāva: Dē rēbus variīs.<br />
+      The notes are by J. M. Spies.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 108.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

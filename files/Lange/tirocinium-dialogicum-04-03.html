@@ -1,0 +1,125 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Quārta - Colloquium Tertium
+subtitle: "Aliud eiusdem Argūmentī"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- School
+- Writing
+difficulty: Moderate
+sequence: '033'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-4-3/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Andreās, Christophorus
+    </div>
+
+    <div class="line-container" id="Andreas.01">
+      <div class="line-character">Andreās</div>
+      Ubi ēmistī chartam tuam, Christophore, chartam nūllīus pretiī?<a href="#footnote.01"><sup>(1)</sup></a>
+    </div>
+
+    <div class="line-container" id="Christophorus.02">
+      <div class="line-character">Christophorus</div>
+      Tua<a href="#footnote.02"><sup>(2)</sup></a> nōn est melior.
+    </div>
+
+    <div class="line-container" id="Andreas.03">
+      <div class="line-character">Andreās</div>
+      Est sānē:<a href="#footnote.03"><sup>(3)</sup></a> nōn enim perfluit,<a href="#footnote.04"><sup>(4)</sup></a> sīcut tua,<a href="#footnote.05"><sup>(5)</sup></a> quae ferē omnēs litterās trānsmittit, īnstar emporēticae, seu bibulae.
+    </div>
+
+    <div class="line-container" id="Christophorus.04">
+      <div class="line-character">Christophorus</div>
+      Sīc imposuit<a href="#footnote.06"><sup>(6)</sup></a> mihi Semprōnius, mercātor.
+    </div>
+
+    <div class="line-container" id="Andreas.05">
+      <div class="line-character">Andreās</div>
+      Aut potius chartārius seu chartārum cōnfector mercātōrī.
+    </div>
+
+    <div class="line-container" id="Christophorus.06">
+      <div class="line-character">Christophorus</div>
+      Certē paenitet ēmptiōnis meae,<a href="#footnote.07"><sup>(7)</sup></a> quī nōn ūnam atque alteram plagulam, sed integrum ēmī scapum, seu cōdicem vīgintī quattuor plagulās continentem.<a href="#footnote.08"><sup>(8)</sup></a>
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Andreas.01">(1)</a> h. e. quae nūllīus est pretiī, quae inūtilis est ad scrībendum.</div>
+      <div id="footnote.02"><a href="#Christophorus.02">(2)</a> Charta.</div>
+      <div id="footnote.03"><a href="#Andreas.03">(3)</a> profectō melior, quam tua.</div>
+      <div id="footnote.04"><a href="#Andreas.03">(4)</a> h. e. ātrāmentum sīve litterās trānsmittit.</div>
+      <div id="footnote.05"><a href="#Andreas.03">(5)</a> Charta.</div>
+      <div id="footnote.06"><a href="#Christophorus.04">(6)</a> sc. fraudem, in quā locūtiōne semper subaudītur hīc Accūsātīvus. Impōnere alicuī, est aliquem dēcipere.</div>
+      <div id="footnote.07"><a href="#Christophorus.06">(7)</a> vel ēmisse, <span lang="de">daß ichs gekaufft habe.</span></div>
+      <div id="footnote.08"><a href="#Christophorus.06">(8)</a> h. e. quī continet.</div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div>1. <i>Emporētica charta</i> dīcitur, quae scrīptūrae inepta, tantum involūcra mercibus praebet, <span lang="de">Krämer-Papier, Maculatur:</span> dicta ab Emporium, ἐμπόριον, &amp; hoc ab ἐμπορέω, i. e. negōtior, <span lang="de">Handelschafft treiben.</span></div>
+      <div>2. <i>Chartārius</i>, ā Charta, quae ex linteolīs cōnficitur. Unde etiam dēdūcitur Chartophorus, nōn quī chartam, sed īconēs vēndit: quā vōce D. Joh. Val. Andreae ūtitur, Manipul. 3. Mȳthologiae, Apolog. 21.</div>
+    </div>
+
+    <div class="note">
+      Decuria Quārta: Dē rē scholasticā pōmerīdiānā.<br />
+      The notes are by J. M. Spies.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), pp. 49–50.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

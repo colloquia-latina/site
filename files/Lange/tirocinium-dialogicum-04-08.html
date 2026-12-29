@@ -1,0 +1,127 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Quārta - Colloquium Octāvum
+subtitle: "Dē silentiō"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- School
+- Discipline
+difficulty: Moderate
+sequence: '038'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-4-8/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Andreās, Christophorus
+    </div>
+
+    <div class="line-container" id="Andreas.01">
+      <div class="line-character">Andreās</div>
+      Heus! Christophore, rem tibi nārrābō lepidam.
+    </div>
+
+    <div class="line-container" id="Christophorus.02">
+      <div class="line-character">Christophorus</div>
+      Mitte mē, garrule: Praeceptor nōbīs imposuit silentium.<a href="#footnote.01"><sup>(1)</sup></a>
+    </div>
+
+    <div class="line-container" id="Andreas.03">
+      <div class="line-character">Andreās</div>
+      Nōn ignōrō:<a href="#footnote.02"><sup>(2)</sup></a> nec clāmābimus, nec clārā vōce loquēmur, sed admodum submissā.<a href="#footnote.03"><sup>(3)</sup></a>
+    </div>
+
+    <div class="line-container" id="Christophorus.04">
+      <div class="line-character">Christophorus</div>
+      Nec submissē garriendum est.<a href="#footnote.04"><sup>(4)</sup></a>
+    </div>
+
+    <div class="line-container" id="Andreas.05">
+      <div class="line-character">Andreās</div>
+      Quis audiet?<a href="#footnote.05"><sup>(5)</sup></a> nēmō.
+    </div>
+
+    <div class="line-container" id="Christophorus.06">
+      <div class="line-character">Christophorus</div>
+      Errās, Deus audit, quī ubīque praesēns est.<a href="#footnote.06"><sup>(6)</sup></a>
+    </div>
+
+    <div class="line-container" id="Andreas.07">
+      <div class="line-character">Andreās</div>
+      Silēbimus!
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Christophorus.02">(1)</a> Sīc Germānicī: <span lang="de">Er hat uns das Stillschweigen aufgelegt; er hat uns befohlen still zu schweigen.</span></div>
+      <div id="footnote.02"><a href="#Andreas.03">(2)</a> <span lang="de">ich weiß gar wohl.</span></div>
+      <div id="footnote.03"><a href="#Andreas.03">(3)</a> sc. vōce loquēmur, <span lang="de">wir wollen nicht laut, sondern leise reden.</span> Submissā vōce loquī, <span lang="de">mit halber, leiser Stimme reden.</span> Submissē adv. <span lang="de">leise</span>.</div>
+      <div id="footnote.04"><a href="#Christophorus.04">(4)</a> sc. nōbīs, h. e. dēbēmus garrīre.</div>
+      <div id="footnote.05"><a href="#Andreas.05">(5)</a> Sī submissē garriēmus.</div>
+      <div id="footnote.06"><a href="#Christophorus.06">(6)</a> h. e. in omnī locō. <span lang="de">Der allenthalben gegenwärtig ist.</span></div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div>1. <i>Deus ubīque praesēns</i>. Rēctē igitur apud Cic. Lib. 2. dē Lēgib. c. 11. Thalēs dīxit: Hominēs exīstimāre oportēre, Deōs omnia cernere, Deōrum omnia esse plēna. Et Plaut. Captiv. act. 2. sc. 2. v. 63. Est profectō Deus, quī, quae nōs gerimus, auditque &amp; videt. Nōn possum, quīn addam Iēsuītae Drexeliī ēlegāns iūxtā &amp; pium monitum: Lascīva cōgitās, &amp; nōn ērubēscis? Deus videt, impudīca loqueris, nec tē pudet? Deus audit; illūc rapācem, hūc libīdinōsam manum extendis, nec cohorrēs? Deus praesēns est: quidquid agās, quidquid cōgitēs, quibuscumque tē latebrīs condās, mementō tē ubīque dēprehēnsum. Horolog. Angel. Tutelar. Hor. 10. Noct. cap. 5. p. 249.</div>
+    </div>
+
+    <div class="note">
+      Decuria Quārta: Dē rē scholasticā pōmerīdiānā.<br />
+      The notes are by J. M. Spies.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 56.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

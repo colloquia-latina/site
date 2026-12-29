@@ -1,0 +1,134 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Sexta - Colloquium Tertium
+subtitle: "Dē Sapientiā"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Virtues
+- Wisdom
+difficulty: Moderate
+sequence: '053'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-6-3/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Aretophilus, Paulus
+    </div>
+
+    <div class="line-container" id="Aretophilus.01">
+      <div class="line-character">Aretophilus</div>
+      Quid vērō est sapere?
+    </div>
+
+    <div class="line-container" id="Paulus.02">
+      <div class="line-character">Paulus</div>
+      Spīritū Deī ita illūminārī, ut gustum percipiāmus in virtūtibus ac in commūniōne cum agnitō Deō.<a href="#footnote.01"><sup>(1)</sup></a>
+    </div>
+
+    <div class="line-container" id="Aretophilus.03">
+      <div class="line-character">Aretophilus</div>
+      Quid praetereā?
+    </div>
+
+    <div class="line-container" id="Paulus.04">
+      <div class="line-character">Paulus</div>
+      Nihil. Numquid praeter Deum &amp; illūminātae mentis virtūtēs requīris?
+    </div>
+
+    <div class="line-container" id="Aretophilus.05">
+      <div class="line-character">Aretophilus</div>
+      Nōn requīrō quidem,<a href="#footnote.03"><sup>(3)</sup></a> sed tamen scīre aveō:<a href="#footnote.04"><sup>(4)</sup></a> anne omnēs hominēs sapiant?<a href="#footnote.05"><sup>(5)</sup></a>
+    </div>
+
+    <div class="line-container" id="Paulus.06">
+      <div class="line-character">Paulus</div>
+      Paucissimī hominum<a href="#footnote.06"><sup>(6)</sup></a> possīdent sapientiam.
+    </div>
+
+    <div class="line-container" id="Aretophilus.07">
+      <div class="line-character">Aretophilus</div>
+      Quae subest ratiō?<a href="#footnote.07"><sup>(7)</sup></a>
+    </div>
+
+    <div class="line-container" id="Paulus.08">
+      <div class="line-character">Paulus</div>
+      Quia Deum nōn timent: Nam timor Deī est sapientiae initium.<a href="#footnote.08"><sup>(8)</sup></a>
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Paulus.02">(1)</a> ā nōbīs, h. e. quem agnōvimus.</div>
+      <div id="footnote.02">(2) est sapere.</div>
+      <div id="footnote.03"><a href="#Aretophilus.05">(3)</a> sc. aliquid.</div>
+      <div id="footnote.04"><a href="#Aretophilus.05">(4)</a> cupiō.</div>
+      <div id="footnote.05"><a href="#Aretophilus.05">(5)</a> sint sapientēs.</div>
+      <div id="footnote.06"><a href="#Paulus.06">(6)</a> h. e. inter hominēs, seu ex hominibus.</div>
+      <div id="footnote.07"><a href="#Aretophilus.07">(7)</a> <span lang="de">was ist die Ursach?</span></div>
+      <div id="footnote.08"><a href="#Paulus.08">(8)</a> Prov. 1, 7.</div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div>1. <i>Percipit</i>, quasi tōtum capit, &amp; penitus occupat.</div>
+    </div>
+
+    <div class="note">
+      Decuria Sexta: Dē Virtūtibus.<br />
+      The notes are by J. M. Spies.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 75.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

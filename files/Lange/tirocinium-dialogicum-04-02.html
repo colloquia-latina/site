@@ -1,0 +1,126 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Quārta - Colloquium Secundum
+subtitle: "Aliud eiusdem Argūmentī"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- School
+- Writing
+difficulty: Moderate
+sequence: '032'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-4-2/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Christophorus, Andreās
+    </div>
+
+    <div class="line-container" id="Christophorus.01">
+      <div class="line-character">Christophorus</div>
+      Iohannēs dedit mihi pennam mūtuam,<a href="#footnote.01"><sup>(1)</sup></a> sed quae respergit chartam ātrāmentō.
+    </div>
+
+    <div class="line-container" id="Andreas.02">
+      <div class="line-character">Andreās</div>
+      Porrige mihi illam, mūtābō<a href="#footnote.02"><sup>(2)</sup></a> eius cuspidem<a href="#footnote.03"><sup>(3)</sup></a> aut crēnam scalpellō, nisi huius<a href="#footnote.04"><sup>(4)</sup></a> aciēs fuerit obtūsa.<a href="#footnote.05"><sup>(5)</sup></a>
+    </div>
+
+    <div class="line-container" id="Christophorus.03">
+      <div class="line-character">Christophorus</div>
+      Apta nunc esset scrībendō,<a href="#footnote.06"><sup>(6)</sup></a> nisi cuspidem habēret nimis tenuem.
+    </div>
+
+    <div class="line-container" id="Andreas.04">
+      <div class="line-character">Andreās</div>
+      Porrige eam<a href="#footnote.07"><sup>(7)</sup></a> iterum, mox fīet crassior.
+    </div>
+
+    <div class="line-container" id="Christophorus.05">
+      <div class="line-character">Christophorus</div>
+      Hem! facta est dūriuscula<a href="#footnote.08"><sup>(8)</sup></a> &amp; nimis crassa.
+    </div>
+
+    <div class="line-container" id="Andreas.06">
+      <div class="line-character">Andreās</div>
+      Augēbō crēnam, &amp; cuspidem acuam ad minūtās litterās.<a href="#footnote.09"><sup>(9)</sup></a>
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Christophorus.01">(1)</a> h. e. commodāvit, mūtuāvit mihi pennam.</div>
+      <div id="footnote.02"><a href="#Andreas.02">(2)</a> acūminābō. <span lang="de">schärffen</span></div>
+      <div id="footnote.03"><a href="#Andreas.02">(3)</a> <span lang="de">Spitze.</span></div>
+      <div id="footnote.04"><a href="#Andreas.02">(4)</a> Scalpellī.</div>
+      <div id="footnote.05"><a href="#Andreas.02">(5)</a> sīve, ūsū trīta: nam calamī ūsū trītī &amp; obtūsī male pingunt litterās.</div>
+      <div id="footnote.06"><a href="#Christophorus.03">(6)</a> sc. bene, vel ad bene scrībendum: quālēs sunt calamī recentēs ā scalprō, vel scalpellō.</div>
+      <div id="footnote.07"><a href="#Andreas.04">(7)</a> pennam.</div>
+      <div id="footnote.08"><a href="#Christophorus.05">(8)</a> sc. cuspis sīve crēna, <span lang="de">sie ist etwas zu hart und gar zu dick oder grob worden.</span></div>
+      <div id="footnote.09"><a href="#Andreas.06">(9)</a> sc. bene pingendās, sīve scrībendās, <span lang="de">zu reinen Buchstaben.</span></div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div>1. <i>Cuspis</i>, propriē pars est exacūta in gladiō aut hastā: hoc locō in pennā sīve calamō.</div>
+      <div>2. <i>Crēnam</i>. Subtīlem illam, &amp; parvam sectiōnem in dorsō calamī, quō is ātrāmentum remittat, similitūdine quādam crēnam vocāre solēmus. Nam extrēmum sagittae, cui nervus īnseritur, &amp; summa arcūs cornua, quibus extrēma nervī aptantur, crēnae dīcuntur ā sectiōnibus &amp; incīsūrīs. Vid. Jac. Pont. Vol. 1. Progymn. Dial.</div>
+    </div>
+
+    <div class="note">
+      Decuria Quārta: Dē rē scholasticā pōmerīdiānā.<br />
+      The notes are by J. M. Spies.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), pp. 47–48.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

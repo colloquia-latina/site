@@ -1,0 +1,139 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Prīma - Colloquium Tertium
+subtitle: "Aliud eiusdem Argūmentī"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Daily Routine
+- Religion
+difficulty: Moderate
+sequence: '003'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-1-3/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Ioachīmus, Chrīstiānus
+    </div>
+
+    <div class="line-container" id="Ioachimus.01">
+      <div class="line-character">Ioachīmus</div>
+      Surgāmus,<a href="#footnote.02"><sup>(2)</sup></a> Chrīstiāne, surgāmus!
+    </div>
+
+    <div class="line-container" id="Christianus.02">
+      <div class="line-character">Chrīstiānus</div>
+      Bene monēs, Ioachīme, surgam.
+    </div>
+
+    <div class="line-container" id="Ioachimus.03">
+      <div class="line-character">Ioachīmus</div>
+      Utinam ad<a href="#footnote.03"><sup>(3)</sup></a> vōtum Apostolī Paulī!
+    </div>
+
+    <div class="line-container" id="Christianus.04">
+      <div class="line-character">Chrīstiānus</div>
+      Quāle illud est?<a href="#footnote.04"><sup>(4)</sup></a>
+    </div>
+
+    <div class="line-container" id="Ioachimus.05">
+      <div class="line-character">Ioachīmus</div>
+      Ut ēvigilēmus Spīritū, &amp; surgāmus ē lectō somnōque peccātōrum.
+    </div>
+
+    <div class="line-container" id="Christianus.06">
+      <div class="line-character">Chrīstiānus</div>
+      Meminī adhūc, quod herī in scholā hāc dē rē audīvī.
+    </div>
+
+    <div class="line-container" id="Ioachimus.07">
+      <div class="line-character">Ioachīmus</div>
+      Meminisse laudābile est, sed praestāre laudābilius.
+    </div>
+
+    <div class="line-container" id="Christianus.08">
+      <div class="line-character">Chrīstiānus</div>
+      Praestābimus ergō.<a href="#footnote.06"><sup>(6)</sup></a>
+    </div>
+
+    <div class="line-container" id="Ioachimus.09">
+      <div class="line-character">Ioachīmus</div>
+      Utique, sed iuvante Deō;<a href="#footnote.07"><sup>(7)</sup></a> quippe quī dīxit:<a href="#footnote.08"><sup>(8)</sup></a> Sine mē nihil potestis, nihil valētis.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01">(1) <i>Aliud eiusdem Argūmentī:</i> Sc. Colloquium.</div>
+      <div id="footnote.02"><a href="#Ioachimus.01">(2)</a> <span lang="de">Laßt uns aufstehen,</span> est modus permissīvus.</div>
+      <div id="footnote.03"><a href="#Ioachimus.03">(3)</a> Secundum, <span lang="de">nach.</span></div>
+      <div id="footnote.04"><a href="#Christianus.04">(4)</a> sc. vōtum.</div>
+      <div id="footnote.05">(5) Praestāre aliquid, <span lang="de">etwas in der That leisten; würcklich thun.</span></div>
+      <div id="footnote.06"><a href="#Christianus.08">(6)</a> <span lang="de">Wir wollen es dann beobachten, thun.</span></div>
+      <div id="footnote.07"><a href="#Ioachimus.09">(7)</a> <span lang="de">Mit GOtt, mit GOttes Hülffe.</span></div>
+      <div id="footnote.08"><a href="#Ioachimus.09">(8)</a> Joh. 15, 5.</div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div>1. <i>Iuvante Deō</i>, Ēlegāns formula ex participiō, aut Deō bene iuvante, vel: quandō, dum, sī Deus iuvābit, futūrus erit.</div>
+    </div>
+
+    <div class="note">
+      Decuria Prīma: Dē rēbus mātūtīnīs.<br />
+      The notes are by J. M. Spies.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), pp. 5–6.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

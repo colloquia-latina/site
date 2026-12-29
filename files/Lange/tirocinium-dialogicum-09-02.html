@@ -1,0 +1,129 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Nōna - Colloquium Secundum
+subtitle: "Dē cibōrum varietāte"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Meals & Food
+difficulty: Moderate
+sequence: '082'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-9-2/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Chrīstiānus, Polycarpus
+    </div>
+
+    <div class="line-container" id="Christianus.01">
+      <div class="line-character">Chrīstiānus</div>
+      Quālis est hic cibus? vidētur esse crūdus.<a href="#footnote.01"><sup>(1)</sup></a>
+    </div>
+
+    <div class="line-container" id="Polycarpus.02">
+      <div class="line-character">Polycarpus</div>
+      Errās, est coctus, seu ēlixus.
+    </div>
+
+    <div class="line-container" id="Christianus.03">
+      <div class="line-character">[Chrīstiānus]</div>
+      Ego māllem assum<a href="#footnote.02"><sup>(2)</sup></a> edere.
+    </div>
+
+    <div class="line-container" id="Polycarpus.04">
+      <div class="line-character">Polycarpus</div>
+      Quidnī<a href="#footnote.03"><sup>(3)</sup></a> &amp; frīxum? scīlicet prō palātō tuō dēlicātō, quod vel sōlā pulte contentum esse dēbēbat.<a href="#footnote.04"><sup>(4)</sup></a>
+    </div>
+
+    <div class="line-container" id="Christianus.05">
+      <div class="line-character">Chrīstiānus</div>
+      Nec tantum mihi est fastīdium cibī vīliōris,<a href="#footnote.05"><sup>(5)</sup></a> quantum mihi tribuis:<a href="#footnote.06"><sup>(6)</sup></a> [nōn] recūsō tamen carnem grātī sūcī ac sapōris, inprīmīs recentem ac iūrulentam.
+    </div>
+
+    <div class="line-container" id="Polycarpus.06">
+      <div class="line-character">Polycarpus</div>
+      Cūr nōn etiam fūmō indūrātam, aut muriā condītam?
+    </div>
+
+    <div class="line-container" id="Christianus.07">
+      <div class="line-character">[Chrīstiānus]</div>
+      Quia concoctū est difficilior, &amp; parum habet nūtrīmentī.<a href="#footnote.07"><sup>(7)</sup></a>
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Christianus.01">(1)</a> <span lang="de">Sie scheinet roh, ungekocht zu seyn.</span></div>
+      <div id="footnote.02"><a href="#Christianus.03">(2)</a> h. e. cibum coctum, &amp; ad ignem torrefactum: indoctī Assātūram vocant.</div>
+      <div id="footnote.03"><a href="#Polycarpus.04">(3)</a> <span lang="de">warum nicht auch geröstet.</span></div>
+      <div id="footnote.04"><a href="#Polycarpus.04">(4)</a> <span lang="de">welcher auch mit Brey allein zu frieden seyn solte.</span></div>
+      <div id="footnote.05"><a href="#Christianus.05">(5)</a> <span lang="de">ich habe doch keinen so grossen Eckel für der geringen Speise.</span></div>
+      <div id="footnote.06"><a href="#Christianus.05">(6)</a> <span lang="de">wie groß du ihn mir zuschreibest.</span></div>
+      <div id="footnote.07"><a href="#Christianus.07">(7)</a> Alimentī: h. e. quia cibus est difficiliōris concoctiōnis, &amp; in stomachō nōn facile dīgeritur, idcircō parum habet sīve adfert nūtrīmentī.</div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div>1. <i>Muria</i>, est salsāmentum piscium liquāmine, <span lang="de">eine Brühe von Fischthron;</span> Deinde etiam salsūgō marīna, <span lang="de">Herings-Lacke:</span> hīc autem aquam salsam significat.</div>
+    </div>
+
+    <div class="note">
+      Decuria Nōna: Dē Cēnā.<br />
+      The notes are by J. M. Spies.<br />
+      A name in square brackets is not printed there in the book, or is misprinted.<br />
+      Square brackets in the text mark a word or letter corrected or supplied.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), pp. 111–112.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

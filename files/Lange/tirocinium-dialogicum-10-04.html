@@ -1,0 +1,131 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Decima - Colloquium Quārtum
+subtitle: "Dē repetītiōne"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- School
+difficulty: Moderate
+sequence: '094'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-10-4/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Paedagōgus, Tīmotheus
+    </div>
+
+    <div class="line-container" id="Paedagogus.01">
+      <div class="line-character">Paedagōgus</div>
+      Parā tē ad repetītiōnem, Tīmothee.
+    </div>
+
+    <div class="line-container" id="Timotheus.02">
+      <div class="line-character">Tīmotheus</div>
+      Putābam eam hodiē omissum īrī.<a href="#footnote.01"><sup>(1)</sup></a>
+    </div>
+
+    <div class="line-container" id="Paedagogus.03">
+      <div class="line-character">Paedagōgus</div>
+      Numquam omittenda est.<a href="#footnote.02"><sup>(2)</sup></a> Nam crēbra repetītiō<a href="#footnote.03"><sup>(3)</sup></a> est quasi anima studiōrum.<a href="#footnote.04"><sup>(4)</sup></a>
+    </div>
+
+    <div class="line-container" id="Timotheus.04">
+      <div class="line-character">[Tīmotheus]</div>
+      Nec eam dētrectābō;<a href="#footnote.05"><sup>(5)</sup></a> nōn poterunt tamen omnia repetī.<a href="#footnote.06"><sup>(6)</sup></a>
+    </div>
+
+    <div class="line-container" id="Paedagogus.05">
+      <div class="line-character">Paedagōgus</div>
+      Neque hoc postulō.<a href="#footnote.07"><sup>(7)</sup></a> Sufficiat<a href="#footnote.08"><sup>(8)</sup></a> recognōvisse singula summātim.
+    </div>
+
+    <div class="line-container" id="Timotheus.06">
+      <div class="line-character">Tīmotheus</div>
+      Nōn inveniēs mē imparātum.<a href="#footnote.09"><sup>(9)</sup></a>
+    </div>
+
+    <div class="line-container" id="Paedagogus.07">
+      <div class="line-character">Paedagōgus</div>
+      Id experiar.<a href="#footnote.10"><sup>(10)</sup></a>
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Timotheus.02">(1)</a> Quod hodiē repetītiō fuerit omissa.</div>
+      <div id="footnote.02"><a href="#Paedagogus.03">(2)</a> Repetītiō dēbet omittī.</div>
+      <div id="footnote.03"><a href="#Paedagogus.03">(3)</a> Frequēns &amp; quotīdiāna.</div>
+      <div id="footnote.04"><a href="#Paedagogus.03">(4)</a> vel māter, ut suprā loquitur Decur. 4. Colloq. 6.</div>
+      <div id="footnote.05"><a href="#Timotheus.04">(5)</a> recūsābō.</div>
+      <div id="footnote.06"><a href="#Timotheus.04">(6)</a> quae didicimus.</div>
+      <div id="footnote.07"><a href="#Paedagogus.05">(7)</a> sc. ut omnia repetāmus.</div>
+      <div id="footnote.08"><a href="#Paedagogus.05">(8)</a> <span lang="de">es mag genug seyn.</span></div>
+      <div id="footnote.09"><a href="#Timotheus.06">(9)</a> sc. ad repetītiōnem, repetendum.</div>
+      <div id="footnote.10"><a href="#Paedagogus.07">(10)</a> num ad repetītiōnem tē inveniam parātum.</div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div><i>Repetere suā studia</i>, est, redīre ad studia intermissa.</div>
+    </div>
+
+    <div class="note">
+      Decuria Decima: Dē Rēbus Cēnam īnsequentibus.<br />
+      The notes are by J. M. Spies.<br />
+      A name in square brackets is not printed there in the book, or is misprinted.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), pp. 126–127.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

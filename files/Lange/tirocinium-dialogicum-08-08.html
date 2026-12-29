@@ -1,0 +1,133 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Octāva - Colloquium Octāvum
+subtitle: "Dē īrā & odiō"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Manners & Morals
+difficulty: Moderate
+sequence: '078'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-8-8/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Nicolāus, Arnoldus
+    </div>
+
+    <div class="line-container" id="Nicolaus.01">
+      <div class="line-character">Nicolāus</div>
+      Cūr īrāscēris, Arnolde?
+    </div>
+
+    <div class="line-container" id="Arnoldus.02">
+      <div class="line-character">Arnoldus</div>
+      Titius mē fuste percussit.
+    </div>
+
+    <div class="line-container" id="Nicolaus.03">
+      <div class="line-character">Nicolāus</div>
+      Putābam, Titium esse amīcum tuum.<a href="#footnote.01"><sup>(1)</sup></a>
+    </div>
+
+    <div class="line-container" id="Arnoldus.04">
+      <div class="line-character">Arnoldus</div>
+      Ex amīcō factus est inimīcus,<a href="#footnote.02"><sup>(2)</sup></a> odiō dignus.<a href="#footnote.03"><sup>(3)</sup></a>
+    </div>
+
+    <div class="line-container" id="Nicolaus.05">
+      <div class="line-character">Nicolāus</div>
+      Errās, Arnolde; nam dēbēmus etiam hostēs nostrōs dīligere.<a href="#footnote.04"><sup>(4)</sup></a>
+    </div>
+
+    <div class="line-container" id="Arnoldus.06">
+      <div class="line-character">Arnoldus</div>
+      Sed illī<a href="#footnote.05"><sup>(5)</sup></a> nōs nōn dīligunt.
+    </div>
+
+    <div class="line-container" id="Nicolaus.07">
+      <div class="line-character">Nicolāus</div>
+      Nec nōs Deum amāvimus; &amp; ille tamen nōs amat<a href="#footnote.06"><sup>(6)</sup></a> impēnsē, ut ipsum redamēmus,<a href="#footnote.07"><sup>(7)</sup></a> &amp; simul amōre complectāmur<a href="#footnote.08"><sup>(8)</sup></a> inimīcōs nostrōs.
+    </div>
+
+    <div class="line-container" id="Arnoldus.08">
+      <div class="line-character">Arnoldus</div>
+      Bene monēs, ignōscam Titiō, ipsumque amābō.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Nicolaus.03">(1)</a> h. e. quod Titius sit amīcus tuus.</div>
+      <div id="footnote.02"><a href="#Arnoldus.04">(2)</a> meus, seu mihi.</div>
+      <div id="footnote.03"><a href="#Arnoldus.04">(3)</a> h. e. quem odiō habeam.</div>
+      <div id="footnote.04"><a href="#Nicolaus.05">(4)</a> secundum Chrīstī Praeceptum, Matth. 5, 44. Conf. Rom. 12, 20. &amp; 1. Joh. 2, 9. 10. 11.</div>
+      <div id="footnote.05"><a href="#Arnoldus.06">(5)</a> hostēs nostrī.</div>
+      <div id="footnote.06"><a href="#Nicolaus.07">(6)</a> 1. Joh. 4, 10.</div>
+      <div id="footnote.07"><a href="#Nicolaus.07">(7)</a> 1. Joh. 4, 19.</div>
+      <div id="footnote.08"><a href="#Nicolaus.07">(8)</a> 1. Joh. 4, 11. &amp; cap. 3, 11. 14. 15. 16. &amp; alibī.</div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div>1. <i>Īra</i>, dicta ab īre, quod ā sē abeat quasi, quī īrāscitur. Īra est libīdō pūniendī eius, quī laesisse vidētur.</div>
+    </div>
+
+    <div class="note">
+      Decuria Octāva: Dē rēbus variīs.<br />
+      The notes are by J. M. Spies.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), pp. 107–108.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,129 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Sexta - Colloquium Quārtum
+subtitle: "Dē timōre Deī"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Virtues
+- Religion
+difficulty: Moderate
+sequence: '054'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-6-4/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Aretophilus, Paulus
+    </div>
+
+    <div class="line-container" id="Aretophilus.01">
+      <div class="line-character">Aretophilus</div>
+      Quidnam est Timor Deī?
+    </div>
+
+    <div class="line-container" id="Paulus.02">
+      <div class="line-character">Paulus</div>
+      Iam audīvistī:<a href="#footnote.01"><sup>(1)</sup></a> Sapientiae initium: immō virtūtum omnium complexus.<a href="#footnote.02"><sup>(2)</sup></a>
+    </div>
+
+    <div class="line-container" id="Aretophilus.03">
+      <div class="line-character">Aretophilus</div>
+      Haec nōndum satis intellegō.<a href="#footnote.03"><sup>(3)</sup></a>
+    </div>
+
+    <div class="line-container" id="Paulus.04">
+      <div class="line-character">Paulus</div>
+      Ergō tibi dēclārābō.
+    </div>
+
+    <div class="line-container" id="Aretophilus.05">
+      <div class="line-character">Aretophilus</div>
+      Exspectō dēclārātiōnem tuam avidē.
+    </div>
+
+    <div class="line-container" id="Paulus.06">
+      <div class="line-character">Paulus</div>
+      Quī Deum rēctē timet, is eum vērē agnōscit, reverenter<a href="#footnote.04"><sup>(4)</sup></a> amat, &amp; eius iussa<a href="#footnote.05"><sup>(5)</sup></a> exsequitur<a href="#footnote.06"><sup>(6)</sup></a> atque ita voluntātī eius fit cōnfōrmis.
+    </div>
+
+    <div class="line-container" id="Aretophilus.07">
+      <div class="line-character">Aretophilus</div>
+      Ut<a href="#footnote.07"><sup>(7)</sup></a> audiō, ardua<a href="#footnote.08"><sup>(8)</sup></a> rēs est timor Deī.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Paulus.02">(1)</a> Ā mē, proximō vidēlicet dialogō.</div>
+      <div id="footnote.02"><a href="#Paulus.02">(2)</a> Timor Deī omnēs complectitur virtūtēs.</div>
+      <div id="footnote.03"><a href="#Aretophilus.03">(3)</a> sc. quid sit timor Deī.</div>
+      <div id="footnote.04"><a href="#Paulus.06">(4)</a> <span lang="de">mit Ehrerbietung.</span></div>
+      <div id="footnote.05"><a href="#Paulus.06">(5)</a> Deī praecepta &amp; mandāta.</div>
+      <div id="footnote.06"><a href="#Paulus.06">(6)</a> perficit.</div>
+      <div id="footnote.07"><a href="#Aretophilus.07">(7)</a> ā tē.</div>
+      <div id="footnote.08"><a href="#Aretophilus.07">(8)</a> difficilis.</div>
+    </div>
+
+    <div class="footnote">
+      <b>Dictiōnēs ēnucleātae</b>
+      <div>1. <i>Exspectō</i>: rēctius enim composita integra scrībī solent auctōritāte Prīsciānī, Manūtiī, &amp; plūrimōrum ērudītōrum; nisi forte Euphōniae causā litterae commūtentur, ut attulī, affēcī, &amp;c.</div>
+    </div>
+
+    <div class="note">
+      Decuria Sexta: Dē Virtūtibus.<br />
+      The notes are by J. M. Spies.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 76.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
