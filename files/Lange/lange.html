@@ -1,0 +1,84 @@
+---
+title: Lange
+type: Author
+permalink: /lange/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Lange'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Joachim Lange was a German Lutheran theologian, born at Gardelegen in the Altmark in 1670. He was a follower of
+        August Hermann Francke, the leader of the Pietists. He was headmaster at Köslin in Pomerania and, from 1698, of the
+        Friedrichswerder Gymnasium in Berlin. From 1709 until his death in 1744 he was professor of theology at Halle, where
+        he was a leading opponent of the philosopher Christian Wolff. His Latin grammar was widely used in schools and
+        reached twenty-six editions in his lifetime.
+        <br><br>
+        The <i>Tirocinium dialogicum</i> is the set of a hundred short colloquies printed with that grammar as first
+        reading. They are arranged in ten groups of ten, and many of them follow a schoolboy through his day, from waking
+        to lying down at night.
+        <br><br>
+        The text here follows the separate edition that J. M. Spies published at Frankfurt am Main in 1739 for the lowest
+        class of the Latin school at Bergzabern. It prints the sixth and seventh colloquies of the eighth group as one, so
+        there are ninety-nine pages here. Spies’s German preface, his notes and his word lists are not included.
+        <br><br>
+        Sources: the title page and preface of the book itself;
+        <a href="https://www.deutsche-biographie.de/sfz47920.html">Deutsche Biographie</a> (in German);
+        <a href="https://hymnary.org/person/Lange_Joachim">Hymnary.org</a>;
+        <a href="https://digital.francke-halle.de/download/pdf/910781.pdf">Francke Foundations, Halle</a> (the colloquies in
+        the grammar of 1767).
+      </div>
+      <div class="note">
+        <img src="/images/lange.png" alt="Title page of Lange’s Tirocinium dialogicum, Frankfurt 1739" width="271">
+        <br>
+        The title page of the 1739 edition. Image: Google Books.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

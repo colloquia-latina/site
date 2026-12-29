@@ -1,0 +1,130 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Tertia - Colloquium Tertium
+subtitle: "Dē cōnsecrātiōne mēnsae"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Meals & Food
+- Religion
+difficulty: Moderate
+sequence: '023'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-3-3/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Iohannēs, Theophilus
+    </div>
+
+    <div class="line-container" id="Iohannes.01">
+      <div class="line-character">Iohannēs</div>
+      Ōrēmus, Theophile.
+    </div>
+
+    <div class="line-container" id="Theophilus.02">
+      <div class="line-character">Theophilus</div>
+      Ēn! adsum.
+    </div>
+
+    <div class="line-container" id="Iohannes.03">
+      <div class="line-character">Iohannēs</div>
+      Utrum corpore, an animō?
+    </div>
+
+    <div class="line-container" id="Theophilus.04">
+      <div class="line-character">Theophilus</div>
+      Utrōque.
+    </div>
+
+    <div class="line-container" id="Iohannes.05">
+      <div class="line-character">Iohannēs</div>
+      Id audiō: sīc decet hominem, quī cōnstat animō &amp; corpore simul.
+    </div>
+
+    <div class="line-container" id="Theophilus.06">
+      <div class="line-character">Theophilus</div>
+      Egone, quem puerum aut Theophilum aliās vocant, sum homō?
+    </div>
+
+    <div class="line-container" id="Iohannes.07">
+      <div class="line-character">Iohannēs</div>
+      Utique es: dā vērō operam, ut sīs homō Theophilus.
+    </div>
+
+    <div class="line-container" id="Theophilus.08">
+      <div class="line-character">Theophilus</div>
+      Quid sibi vult hoc nōmen?
+    </div>
+
+    <div class="line-container" id="Iohannes.09">
+      <div class="line-character">Iohannēs</div>
+      Significat Deī amantem, tālem tē nunc praestā in precibus.
+    </div>
+
+    <div class="line-container" id="Theophilus.10">
+      <div class="line-character">Theophilus</div>
+      Cūr vērō precāmur?
+    </div>
+
+    <div class="line-container" id="Iohannes.11">
+      <div class="line-character">Iohannēs</div>
+      Nescīs? ut Deum habeāmus in mēnsā propitium, &amp; verbō eius appositōs cibōs cōnsecrēmus.
+    </div>
+
+    <div class="note">
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 35.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

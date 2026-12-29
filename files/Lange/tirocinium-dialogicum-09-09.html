@@ -1,0 +1,139 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Nōna - Colloquium Nōnum
+subtitle: "Dē Philosophicā temporum interpretātiōne"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Vocabulary & Grammar
+difficulty: Moderate
+sequence: '089'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-9-9/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Chrīstiānus, Polycarpus
+    </div>
+
+    <div class="line-container" id="Christianus.01">
+      <div class="line-character">Chrīstiānus</div>
+      Quid didicistī hodiē in scholā, Polycarpe?
+    </div>
+
+    <div class="line-container" id="Polycarpus.02">
+      <div class="line-character">Polycarpus</div>
+      Quid hoc ad cēnam?
+    </div>
+
+    <div class="line-container" id="Christianus.03">
+      <div class="line-character">Chrīstiānus</div>
+      Permultum. Omnis enim cēna condienda est aliquā lēctiōnum repetītiōne.
+    </div>
+
+    <div class="line-container" id="Polycarpus.04">
+      <div class="line-character">Polycarpus</div>
+      Didicī ex coniugātiōne prīmā Praesēns, Imperfectum, Perfectum, Plūsquamperfectum &amp; Futūrum.
+    </div>
+
+    <div class="line-container" id="Christianus.05">
+      <div class="line-character">Chrīstiānus</div>
+      Vidēris mihi simul philosophārī, Polycarpe.
+    </div>
+
+    <div class="line-container" id="Polycarpus.06">
+      <div class="line-character">Polycarpus</div>
+      Egone? vix crēdō.
+    </div>
+
+    <div class="line-container" id="Christianus.07">
+      <div class="line-character">Chrīstiānus</div>
+      Sīn minus, mē audī philosophantem.
+    </div>
+
+    <div class="line-container" id="Polycarpus.08">
+      <div class="line-character">Polycarpus</div>
+      Ēn! auscultō arrēctīs auribus attentāque mente.
+    </div>
+
+    <div class="line-container" id="Christianus.09">
+      <div class="line-character">Chrīstiānus</div>
+      Omne Praesēns in hāc vītā est Imperfectum, nōnne?
+    </div>
+
+    <div class="line-container" id="Polycarpus.10">
+      <div class="line-character">Polycarpus</div>
+      Nōndum satis percipiō mentem tuam, sed perge philosophārī.
+    </div>
+
+    <div class="line-container" id="Christianus.11">
+      <div class="line-character">Chrīstiānus</div>
+      Omne Perfectum &amp; Plūsquamperfectum est Futūrum, scīlicet in vītā aeternā.
+    </div>
+
+    <div class="line-container" id="Polycarpus.12">
+      <div class="line-character">Polycarpus</div>
+      Nunc tē intellegō, Philosophe.
+    </div>
+
+    <div class="line-container" id="Christianus.13">
+      <div class="line-character">Chrīstiānus</div>
+      Quae cum ita sint, praesentibus, quae imperfecta sunt, ita ūtāmur, ut fruī possīmus perfectīs &amp; plūsquamperfectīs, certō futūrīs.
+    </div>
+
+    <div class="note">
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), pp. 120–121.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

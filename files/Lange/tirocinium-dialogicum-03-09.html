@@ -1,0 +1,164 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Tertia - Colloquium Nōnum
+subtitle: "Dē pōtū"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Meals & Food
+difficulty: Moderate
+sequence: '029'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-3-9/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Iohannēs, Theophilus
+    </div>
+
+    <div class="line-container" id="Iohannes.01">
+      <div class="line-character">Iohannēs</div>
+      Quotiēs bibere solēs in prandiō?
+    </div>
+
+    <div class="line-container" id="Theophilus.02">
+      <div class="line-character">Theophilus</div>
+      Quotiēs sitiō, seu, ad modum sītis.
+    </div>
+
+    <div class="line-container" id="Iohannes.03">
+      <div class="line-character">Iohannēs</div>
+      Quō pōtus genere ūteris?
+    </div>
+
+    <div class="line-container" id="Theophilus.04">
+      <div class="line-character">Theophilus</div>
+      Optimō &amp; maximē parābilī.
+    </div>
+
+    <div class="line-container" id="Iohannes.05">
+      <div class="line-character">Iohannēs</div>
+      Ecquod illud est?
+    </div>
+
+    <div class="line-container" id="Theophilus.06">
+      <div class="line-character">Theophilus</div>
+      Aqua.
+    </div>
+
+    <div class="line-container" id="Iohannes.07">
+      <div class="line-character">Iohannēs</div>
+      Hanc tibi sōlī servā; nōn invideō: mihi placet cerevisia.
+    </div>
+
+    <div class="line-container" id="Theophilus.08">
+      <div class="line-character">Theophilus</div>
+      Sed quaenam?
+    </div>
+
+    <div class="line-container" id="Iohannes.09">
+      <div class="line-character">Iohannēs</div>
+      Secundāria; prīmāria enim tentat caput, &amp; nocet studiīs; praetereā magis irrītat, quam restinguit.
+    </div>
+
+    <div class="line-container" id="Theophilus.10">
+      <div class="line-character">Theophilus</div>
+      Ego aquam bibere pergō, quippe quae nec mūcet, nec acēscit.
+    </div>
+
+    <div class="line-container" id="Iohannes.11">
+      <div class="line-character">Iohannēs</div>
+      Sed aqua dēbilitat stomachum.
+    </div>
+
+    <div class="line-container" id="Theophilus.12">
+      <div class="line-character">Theophilus</div>
+      Falleris: cōnsuētūdō fit altera nātūra.
+    </div>
+
+    <div class="line-container" id="Iohannes.13">
+      <div class="line-character">Iohannēs</div>
+      Vīnum tamen aquā est melius.
+    </div>
+
+    <div class="line-container" id="Theophilus.14">
+      <div class="line-character">Theophilus</div>
+      Adde, &amp; pretiōsius, immō nōn rārō multō nocentius.
+    </div>
+
+    <div class="line-container" id="Iohannes.15">
+      <div class="line-character">Iohannēs</div>
+      Vix crēdiderim.
+    </div>
+
+    <div class="line-container" id="Theophilus.16">
+      <div class="line-character">Theophilus</div>
+      Crēde mihi; plūrēs enim pereunt vīnō, quam aquā.
+    </div>
+
+    <div class="line-container" id="Iohannes.17">
+      <div class="line-character">Iohannēs</div>
+      In vīnō tamen, secundum prōverbium, est vēritās.
+    </div>
+
+    <div class="line-container" id="Theophilus.18">
+      <div class="line-character">Theophilus</div>
+      Sed prōdita aut violāta.
+    </div>
+
+    <div class="note">
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 43.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

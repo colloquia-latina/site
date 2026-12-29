@@ -1,0 +1,154 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Septima - Colloquium Decimum
+subtitle: "Dē quattuor Coniugātiōnibus"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Vocabulary & Grammar
+difficulty: Moderate
+sequence: '070'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-7-10/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Hermannus, Valentīnus
+    </div>
+
+    <div class="line-container" id="Hermannus.01">
+      <div class="line-character">Hermannus</div>
+      Recitāstī hodiē Coniugātiōnēs in scholā?
+    </div>
+
+    <div class="line-container" id="Valentinus.02">
+      <div class="line-character">Valentīnus</div>
+      Recitāvī, sed tantum prīmam Amō, &amp; ultimam Audiō.
+    </div>
+
+    <div class="line-container" id="Hermannus.03">
+      <div class="line-character">Hermannus</div>
+      Ōrdō coniugātiōnum nōn est conveniēns scholae seu disciplīnae: saltem disciplīna coniugātiōnēs rēctius, quam Grammatica, ōrdinat.
+    </div>
+
+    <div class="line-container" id="Valentinus.04">
+      <div class="line-character">Valentīnus</div>
+      Quōmodō ergō?
+    </div>
+
+    <div class="line-container" id="Hermannus.05">
+      <div class="line-character">Hermannus</div>
+      Initium facit ab Audiō, certē tamen post Amō statim collocat Audiō.
+    </div>
+
+    <div class="line-container" id="Valentinus.06">
+      <div class="line-character">Valentīnus</div>
+      Quamobrem, seu quō sēnsū?
+    </div>
+
+    <div class="line-container" id="Hermannus.07">
+      <div class="line-character">Hermannus</div>
+      Ante omnia oportet audīre puerum, quid Praeceptor doceat &amp; moneat; deinde amāre ea, quae audīvit, &amp; velle mōrem gerere ac prōficere: aut sī māvīs, prīmum amet sapientiam &amp; studia: Amor vērō exacuat sēnsum attentē audiendī.
+    </div>
+
+    <div class="line-container" id="Valentinus.08">
+      <div class="line-character">Valentīnus</div>
+      Quid posteā?
+    </div>
+
+    <div class="line-container" id="Hermannus.09">
+      <div class="line-character">Hermannus</div>
+      Statim legendum frequenter, &amp; discendum libenter.
+    </div>
+
+    <div class="line-container" id="Valentinus.10">
+      <div class="line-character">Valentīnus</div>
+      Sīc legō retinet locum tertium.
+    </div>
+
+    <div class="line-container" id="Hermannus.11">
+      <div class="line-character">Hermannus</div>
+      Retinet omnīnō; sed doceō suō locō movētur, &amp; quārtum accipit, seu ultimum.
+    </div>
+
+    <div class="line-container" id="Valentinus.12">
+      <div class="line-character">Valentīnus</div>
+      Quae subest ratiō?
+    </div>
+
+    <div class="line-container" id="Hermannus.13">
+      <div class="line-character">Hermannus</div>
+      Id postulat nātūra disciplīnae. Nēmō enim rēctē docēre potest aliōs, nisi anteā diū multumque audierit attentē, amāverit impēnsē, &amp; lēgerit, seu didicerit quam dīligentissimē litterārum studia.
+    </div>
+
+    <div class="line-container" id="Valentinus.14">
+      <div class="line-character">Valentīnus</div>
+      Bene philosophāris in ipsā Grammaticā.
+    </div>
+
+    <div class="line-container" id="Hermannus.15">
+      <div class="line-character">Hermannus</div>
+      Cūr vērō quattuor Coniugātiōnibus praemittitur sum?
+    </div>
+
+    <div class="line-container" id="Valentinus.16">
+      <div class="line-character">Valentīnus</div>
+      Quia esse seu existere dēbet in rērum nātūrā, quī vult audīre, amāre, legere, docēre.
+    </div>
+
+    <div class="note">
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), pp. 96–97.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

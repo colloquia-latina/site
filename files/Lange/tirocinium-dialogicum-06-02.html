@@ -1,0 +1,105 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Sexta - Colloquium Secundum
+subtitle: "Dē Auctōre seu fonte virtūtum"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Virtues
+- Religion
+difficulty: Moderate
+sequence: '052'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-6-2/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Aretophilus, Paulus
+    </div>
+
+    <div class="line-container" id="Aretophilus.01">
+      <div class="line-character">Aretophilus</div>
+      Unde est aut oritur virtūs, cārissime Paule?
+    </div>
+
+    <div class="line-container" id="Paulus.02">
+      <div class="line-character">Paulus</div>
+      Ā Deō summō perfectissimōque bonō, ut omnium bonōrum auctōre, ita etiam virtūtum fonte inexhaustō.
+    </div>
+
+    <div class="line-container" id="Aretophilus.03">
+      <div class="line-character">Aretophilus</div>
+      Quōmodō exhaurīmus ex hoc fonte?
+    </div>
+
+    <div class="line-container" id="Paulus.04">
+      <div class="line-character">Paulus</div>
+      Per precēs, animō Deī dōna in sē dērīvante, ac sincērō; quī etiam ipse Deī dōnum est.
+    </div>
+
+    <div class="line-container" id="Aretophilus.05">
+      <div class="line-character">Aretophilus</div>
+      Ergō, ut intellegō, extrā commūniōnem cum Deō nūlla est virtūs, nūllum virtūtis exercitium?
+    </div>
+
+    <div class="line-container" id="Paulus.06">
+      <div class="line-character">Paulus</div>
+      Rēctē intellegis: incipis iam sapere per Deī grātiam.
+    </div>
+
+    <div class="note">
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 74.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,119 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Octāva - Colloquium Nōnum
+subtitle: "Dē animō ingrātō"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Manners & Morals
+difficulty: Moderate
+sequence: '079'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-8-9/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Arnoldus, Nicolāus
+    </div>
+
+    <div class="line-container" id="Arnoldus.01">
+      <div class="line-character">Arnoldus</div>
+      Unde accēpistī novum istum librum, Nicolāe?
+    </div>
+
+    <div class="line-container" id="Nicolaus.02">
+      <div class="line-character">Nicolāus</div>
+      Ab avunculō meō.
+    </div>
+
+    <div class="line-container" id="Arnoldus.03">
+      <div class="line-character">Arnoldus</div>
+      Num ipsī grātiās ēgistī?
+    </div>
+
+    <div class="line-container" id="Nicolaus.04">
+      <div class="line-character">Nicolāus</div>
+      Oblītus sum, nec opus fuit grātiārum āctiōne. Nōn enim postulāvit eam avunculus.
+    </div>
+
+    <div class="line-container" id="Arnoldus.05">
+      <div class="line-character">Arnoldus</div>
+      Ō ingrātum hominem, quī nōn vult grātiās agere, nisi exāctās! Fuitne tibi grātus liber?
+    </div>
+
+    <div class="line-container" id="Nicolaus.06">
+      <div class="line-character">Nicolāus</div>
+      Fuit omnīnō, &amp; adhūc est.
+    </div>
+
+    <div class="line-container" id="Arnoldus.07">
+      <div class="line-character">Arnoldus</div>
+      Vidē impudentiam tuam: liber est grātus tibi, tū vērō es ingrātus ergā eius datōrem.
+    </div>
+
+    <div class="line-container" id="Nicolaus.08">
+      <div class="line-character">Nicolāus</div>
+      Agnōscō errōrem ac vitium meum.
+    </div>
+
+    <div class="line-container" id="Arnoldus.09">
+      <div class="line-character">Arnoldus</div>
+      Sed ita illud agnōsce, ut ēmendētur.
+    </div>
+
+    <div class="note">
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 108.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

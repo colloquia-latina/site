@@ -1,0 +1,130 @@
+---
+title: Tīrōcinium Dialogicum - Decuria Prīma - Colloquium Quīntum
+subtitle: "Aliud eiusdem Argūmentī"
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- Daily Routine
+- Religion
+difficulty: Moderate
+sequence: '005'
+character_count: 2
+permalink: /lange/tirocinium-dialogicum-1-5/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Ioachīmus, Chrīstiānus
+    </div>
+
+    <div class="line-container" id="Ioachimus.01">
+      <div class="line-character">Ioachīmus</div>
+      Tenēsne dicta sacra, quae hodiē recitanda sunt?
+    </div>
+
+    <div class="line-container" id="Christianus.02">
+      <div class="line-character">Chrīstiānus</div>
+      Quaenam?
+    </div>
+
+    <div class="line-container" id="Ioachimus.03">
+      <div class="line-character">Ioachīmus</div>
+      Ō tē oblīviōsum, nōnne recordāris monitum Praeceptōris?
+    </div>
+
+    <div class="line-container" id="Christianus.04">
+      <div class="line-character">Chrīstiānus</div>
+      Quāle? nōn recordor.
+    </div>
+
+    <div class="line-container" id="Ioachimus.05">
+      <div class="line-character">Ioachīmus</div>
+      Ergō recitābō tibi, &amp; quidem prius: Quotquot baptīzātī, seu sacrō baptismāte Chrīstō cōnsecrātī estis, Chrīstum induistis. Posterius: Induite novum hominem, quī &amp;c. Sed reliqua nōndum teneō, discam autem statim.
+    </div>
+
+    <div class="line-container" id="Christianus.06">
+      <div class="line-character">Chrīstiānus</div>
+      Discam &amp; ego.
+    </div>
+
+    <div class="line-container" id="Ioachimus.07">
+      <div class="line-character">Ioachīmus</div>
+      Utinam vērō ad vōtum Praeceptōris, immō Paulī ac ipsius Deī!
+    </div>
+
+    <div class="line-container" id="Christianus.08">
+      <div class="line-character">Chrīstiānus</div>
+      Quōrsum illud?
+    </div>
+
+    <div class="line-container" id="Ioachimus.09">
+      <div class="line-character">Ioachīmus</div>
+      Ut dē induendō Chrīstō sēriō cōgitēmus, quotiēs vestēs induimus corporī.
+    </div>
+
+    <div class="line-container" id="Christianus.10">
+      <div class="line-character">Chrīstiānus</div>
+      Cōgitābimus sānē.
+    </div>
+
+    <div class="line-container" id="Ioachimus.11">
+      <div class="line-character">Ioachīmus</div>
+      Sed sēriō ac sincērē. Certē stolā iūstitiae, quam Chrīstus dōnat animae, nihil est decentius, nihil nōbilius.
+    </div>
+
+    <div class="note">
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), p. 8.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
