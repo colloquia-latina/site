@@ -1,0 +1,123 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Trīcēsimum Secundum
+subtitle: "Michaēl, Renātus"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- School
+difficulty: Moderate
+sequence: '032'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-alterum-et-tricesimum/
+difficulty: Moderate
+sequence: '132'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-32/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Monētur is, quī mūtuō accipit, rē sibi mūtuātā abūtī nōn dēbēre.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Michaēl, Renātus
+    </div>
+
+    <div class="line-container" id="Michael.01">
+      <div class="line-character">Michaēl</div>
+      Habēsne scalpellum?
+    </div>
+
+    <div class="line-container" id="Renatus.02">
+      <div class="line-character">Renātus</div>
+      Habeō.
+    </div>
+
+    <div class="line-container" id="Michael.03">
+      <div class="line-character">Michaēl</div>
+      Ōrō tē, commodā *id* mihi parumper.
+    </div>
+
+    <div class="line-container" id="Renatus.04">
+      <div class="line-character">Renātus</div>
+      Quandō reddēs?
+    </div>
+
+    <div class="line-container" id="Michael.05">
+      <div class="line-character">Michaēl</div>
+      *Quamprīmum* duās pennās *spīcāverō*.
+    </div>
+
+    <div class="line-container" id="Renatus.06">
+      <div class="line-character">Renātus</div>
+      Accipe, sed eā lēge ut *id* integrum reddās.
+    </div>
+
+    <div class="line-container" id="Michael.07">
+      <div class="line-character">Michaēl</div>
+      Eā conditiōne acceptum intelligō, etiamsī *monitum nōn adiēcissēs*.
+    </div>
+
+    <div class="line-container" id="Renatus.08">
+      <div class="line-character">Renātus</div>
+      Intelligentī, ut vulgō dīcitur, *vel* pauca sufficiunt.
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-alterum-et-tricesimum/">Corderius, Book I, Colloquy 32</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 35.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

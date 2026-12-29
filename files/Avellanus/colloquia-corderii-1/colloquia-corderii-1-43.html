@@ -1,0 +1,144 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Quadrāgēsimum Tertium
+subtitle: "Paquētus, Custōs"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- School
+difficulty: Moderate
+sequence: '043'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-quadragesimum-tertium/
+difficulty: Moderate
+sequence: '143'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-43/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Est quidem pecūnia Custōdī, attamen Paquētō mūtuum exiguum rogantī sē dare posse negat, nisi quid post rēs ēmptās supersit.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Paquētus, Custōs
+    </div>
+
+    <div class="line-container" id="Paquetus.01">
+      <div class="line-character">Paquētus</div>
+      Dā mihi mūtuō *duōs dēnāriōs*.
+    </div>
+
+    <div class="line-container" id="Custos.02">
+      <div class="line-character">Custōs</div>
+      Nunc mihi nōn *suppetit*.
+    </div>
+
+    <div class="line-container" id="Paquetus.03">
+      <div class="line-character">Paquētus</div>
+      Quid obstat? *Atquī* sciō tē *nūper* pecūniam *accēpisse*.
+    </div>
+
+    <div class="line-container" id="Custos.04">
+      <div class="line-character">Custōs</div>
+      *Accēpisse nōn negō, vērumtamen, aliquī libellī, aliaque mihi emenda sunt* necessāria.
+    </div>
+
+    <div class="line-container" id="Paquetus.05">
+      <div class="line-character">Paquētus</div>
+      Nōlō tuum commodum remorārī.
+    </div>
+
+    <div class="line-container" id="Custos.06">
+      <div class="line-character">Custōs</div>
+      *Quum mihi necessāria ēmerō, libenter tē participem faciam* sī quid *residuum fuerit*.
+    </div>
+
+    <div class="line-container" id="Paquetus.07">
+      <div class="line-character">Paquētus</div>
+      Intereā igitur spērāns exspectābō; sed quid sī nihil tibi superfuerit?
+    </div>
+
+    <div class="line-container" id="Custos.08">
+      <div class="line-character">Custōs</div>
+      Statim dīcam tibi, nē frūstrā diūtius exspectēs.
+    </div>
+
+    <div class="line-container" id="Paquetus.09">
+      <div class="line-character">Paquētus</div>
+      Quandō emēs ea quae dēcrēvistī?
+    </div>
+
+    <div class="line-container" id="Custos.10">
+      <div class="line-character">Custōs</div>
+      Crās, ut spērō, aut summum<a href="#footnote.01"><sup>(1)</sup></a> perendiē.
+    </div>
+
+    <div class="line-container" id="Paquetus.11">
+      <div class="line-character">Paquētus</div>
+      Bene habet,<a href="#footnote.02"><sup>(2)</sup></a> tempus brevissimum *est*.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Custos.10">(1)</a> <b>Summum, adv., minimum, adv.,</b> hoc est: nōn plūs, nōn longius; nihil minus, saltem. Diēs, quī crāstinum sequitur, est <i>perendiē;</i> ergō: crās, vel <i>nōn sērius</i> quam perendiē.</div>
+      <div id="footnote.02"><a href="#Paquetus.11">(2)</a> <b>Bene habet,</b> est idem ac <i>rēs bene sē habet,</i> rēs bene succēdit.</div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-quadragesimum-tertium/">Corderius, Book I, Colloquy 43</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 46.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
