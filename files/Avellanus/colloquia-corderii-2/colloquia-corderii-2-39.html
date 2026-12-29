@@ -1,0 +1,152 @@
+---
+title: Colloquia Corderiī - Liber Secundus - Colloquium Trīcēsimum Nōnum
+subtitle: "Rūblius, Lepusculus"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Secundus
+topic:
+- School
+difficulty: Moderate
+sequence: '114'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-secundus-colloquium-undequadragesimum/
+difficulty: Moderate
+sequence: '239'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-2-39/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Puer probus cōnsilium bonum bonō animō accipit, et eī, quī id impertit, grātiās reddit.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Rūblius, Lepusculus
+    </div>
+
+    <div class="line-container" id="Rublius.01">
+      <div class="line-character">Rūblius</div>
+      Quid fēcistī rēgulā meā?
+    </div>
+
+    <div class="line-container" id="Lepusculus.02">
+      <div class="line-character">Lepusculus</div>
+      Reliquī *eam* in pergulā superiōre.
+    </div>
+
+    <div class="line-container" id="Rublius.03">
+      <div class="line-character">Rūblius</div>
+      Cūr eam *ibi* relīquistī?
+    </div>
+
+    <div class="line-container" id="Lepusculus.04">
+      <div class="line-character">Lepusculus</div>
+      Oblītus *eram*.
+    </div>
+
+    <div class="line-container" id="Rublius.05">
+      <div class="line-character">Rūblius</div>
+      Nōn rēctē factum; sed tū sīc ferē solēs, *quum* quid tibi commodātum *sit*.
+    </div>
+
+    <div class="line-container" id="Lepusculus.06">
+      <div class="line-character">Lepusculus</div>
+      *Pudet* mē negligentiae meae.
+    </div>
+
+    <div class="line-container" id="Rublius.07">
+      <div class="line-character">Rūblius</div>
+      Nisi mōrēs mūtāre velīs, *poenituisse nōn sufficit*.
+    </div>
+
+    <div class="line-container" id="Lepusculus.08">
+      <div class="line-character">Lepusculus</div>
+      Deum precābor, ut *ipse mihi mōrēs* mūtāre velit.
+    </div>
+
+    <div class="line-container" id="Rublius.09">
+      <div class="line-character">Rūblius</div>
+      *Deus nōn mūtābit tuōs mōrēs sine tuā operā; tū ipse videās ut mōrēs mūtēs, aliōquīn* nēmō tibi *fidem habēbit*.
+    </div>
+
+    <div class="line-container" id="Lepusculus.10">
+      <div class="line-character">Lepusculus</div>
+      *Scītē mē monēre vidēris; grātiās tibi habeō prō cōnsiliō tam salūbrī*.
+    </div>
+
+    <div class="line-container" id="Rublius.11">
+      <div class="line-character">Rūblius</div>
+      Ī nunc rēgulam *meam quaesītum, eā enim, ad līneās* in chartā *dūcendās nunc egeō*.
+    </div>
+
+    <div class="line-container" id="Lepusculus.12">
+      <div class="line-character">Lepusculus</div>
+      *Ībō sine morā*.
+    </div>
+
+    <div class="line-container" id="Rublius.13">
+      <div class="line-character">Rūblius</div>
+      *Affer eam, quaesō*, ad mē, in cubiculum.
+    </div>
+
+    <div class="line-container" id="Lepusculus.14">
+      <div class="line-character">Lepusculus</div>
+      Mox *eam* habēbis.
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-secundus-colloquium-undequadragesimum/">Corderius, Book II, Colloquy 39</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 148.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

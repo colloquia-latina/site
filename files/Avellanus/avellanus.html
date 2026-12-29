@@ -1,0 +1,86 @@
+---
+title: Avellanus
+type: Author
+permalink: /avellanus/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Avellanus'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Arcadius Avellanus was born Mogyoróssy Arkád at Esztergom in Hungary on 6 February 1851. He came to the United States
+        in 1878 and turned his surname into Latin: <i>mogyoró</i> is the Hungarian for hazelnut, <i>avellana</i> the Latin.
+        He spent his life arguing that Latin should be spoken, and preferred it to any other language himself. From 1894 to
+        1902 he edited a Latin periodical, the <i>Praeco Latinus</i>, at Philadelphia, and he later taught at St. John’s
+        College in Brooklyn. He is best known for his Latin versions of modern fiction, among them <i>Insula Thesauraria</i>
+        (<i>Treasure Island</i>, 1922). He died on 16 June 1935.
+        <br><br>
+        His edition of the colloquies of <a href="/corderius/">Corderius</a> (Philadelphia, 1904) gathers what had first
+        appeared in the <i>Praeco Latinus</i>: three books, with ten colloquies of the fourth. It is not a plain reprint. He
+        says on the title page that he polished the Latin, pruned it, and put new colloquies in place of some of the old, and
+        he added notes in Latin. The book is dedicated to a community of Dominican nuns whom he had taught to speak Latin.
+        <br><br>
+        In the text given here, words between asterisks are Avellanus’s: they are not in the text of Corderius on this site, or
+        they differ from it. Differences of spelling alone are not marked, and neither are words he left out. His own spelling
+        is kept, because he defends it in the notes (<i>imo</i>, <i>intelligo</i>, <i>Virgilius</i>). Where he wrote a
+        colloquy himself, or nearly all of it, one line at the top says so and nothing in it is marked. All three books, the ten
+        colloquies of the fourth, and the preface are given; the end of the last colloquy is missing from the scan used.
+        <br><br>
+        Sources: the book itself;
+        <a href="https://en.wikipedia.org/wiki/Arcadius_Avellanus">Wikipedia</a>;
+        <a href="https://onlinebooks.library.upenn.edu/webbin/who/Avellanus,%20Arcadius,%201851-1935">The Online Books Page</a>.
+      </div>
+      <div class="note">
+        <img src="/images/avellanus.png" alt="Title page of Avellanus’s edition of the Colloquies of Corderius, Philadelphia 1904" width="271">
+        <br>
+        The title page of 1904. Image: University of Illinois, by way of HathiTrust.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

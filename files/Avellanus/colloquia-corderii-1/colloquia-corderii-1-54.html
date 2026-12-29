@@ -1,0 +1,140 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Quīnquāgēsimum Quārtum
+subtitle: "Mōysēs, Olīvetānus"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- Games
+difficulty: Moderate
+sequence: '054'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-quinquagesimum-quartum/
+difficulty: Moderate
+sequence: '154'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-54/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Opera Deī nōs ad eum laudandum movēre dēberent.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Mōysēs, Olīvetānus
+    </div>
+
+    <div class="line-container" id="Moyses.01">
+      <div class="line-character">Mōysēs</div>
+      *Iam dūdum*<a href="#footnote.01"><sup>(1)</sup></a> taedet mē lūsūs scholasticōs *totiēs repetere*.
+    </div>
+
+    <div class="line-container" id="Olivetanus.02">
+      <div class="line-character">Olīvetānus</div>
+      Quid igitur *faciēs*?
+    </div>
+
+    <div class="line-container" id="Moyses.03">
+      <div class="line-character">Mōysēs</div>
+      Eāmus in hortum nostrum.
+    </div>
+
+    <div class="line-container" id="Olivetanus.04">
+      <div class="line-character">Olīvetānus</div>
+      *Ecquid ibi* agēmus?
+    </div>
+
+    <div class="line-container" id="Moyses.05">
+      <div class="line-character">Mōysēs</div>
+      Ambulābimus, colloquēmur, beneficia *Deī* in eius operibus commemorābimus.
+    </div>
+
+    <div class="line-container" id="Olivetanus.06">
+      <div class="line-character">Olīvetānus</div>
+      Nihil sānē iūcu[n]dius; sed interim petenda *esset* ā praeceptōre venia.
+    </div>
+
+    <div class="line-container" id="Moyses.07">
+      <div class="line-character">Mōysēs</div>
+      *Ego prō mē* iam impetrāvī, item *prō ūnō quem mēcum assūmere* vellem.<a href="#footnote.02"><sup>(2)</sup></a>
+    </div>
+
+    <div class="line-container" id="Olivetanus.08">
+      <div class="line-character">Olīvetānus</div>
+      Bene rēs habet; eāmus Deō *comitante*.
+    </div>
+
+    <div class="line-container" id="Moyses.09">
+      <div class="line-character">Mōysēs</div>
+      Precor ut *ipse* nōs cūstōdiat.
+    </div>
+
+    <div class="line-container" id="Olivetanus.10">
+      <div class="line-character">Olīvetānus</div>
+      Ego quoque idem precor tēcum.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Moyses.01">(1)</a> <b>Iam dūdum,</b> iam prīdem, ē longō tempore, iam diū, ex diūturnō tempore.</div>
+      <div id="footnote.02"><a href="#Moyses.07">(2)</a> Verba <b>Corderīī</b> ipsius: “Iam impetrāvī mihi, &amp; item ūnī quem vellem dūcere.”</div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-quinquagesimum-quartum/">Corderius, Book I, Colloquy 54</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Square brackets mark a letter corrected or supplied.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 60.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

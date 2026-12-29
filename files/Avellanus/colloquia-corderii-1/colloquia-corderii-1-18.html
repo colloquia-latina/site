@@ -1,0 +1,108 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Duodēvīcēsimum
+subtitle: "Trimondus, Messor"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- School
+difficulty: Moderate
+sequence: 018
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-duodevicesimum/
+difficulty: Moderate
+sequence: '118'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-18/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Monitum breve, sed puerīs perquam congruum.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Trimondus, Messor
+    </div>
+
+    <div class="line-container" id="Trimondus.01">
+      <div class="line-character">Trimondus</div>
+      Nōn decet hīc ōtiārī, aut garrīre, dum praeceptor exspectātur.
+    </div>
+
+    <div class="line-container" id="Messor.02">
+      <div class="line-character">Messor</div>
+      Quid ais, nōn decet? — īmō vērō nōn licet, nisi vāpulāre<a href="#footnote.01"><sup>(1)</sup></a> *velīmus*.
+    </div>
+
+    <div class="line-container" id="Trimondus.03">
+      <div class="line-character">Trimondus</div>
+      Tū igitur audī mē dum *pēnsum recitō; deinde ego tē audiam*.
+    </div>
+
+    <div class="line-container" id="Messor.04">
+      <div class="line-character">Messor</div>
+      *Age, recitā*.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Messor.02">(1)</a> <b>Vāpulāre,</b> idem ac <i>luere, poenam dare,</i> pūnīrī, poenam <i>accipere.</i></div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-duodevicesimum/">Corderius, Book I, Colloquy 18</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 22.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,124 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Septimum Decimum
+subtitle: "Crīspus, Sandrōtus"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- School
+difficulty: Moderate
+sequence: '017'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-decimum-septimum/
+difficulty: Moderate
+sequence: '117'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-17/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Quī mōrem gerit, reprehendī nōn timet. Is dēnique sapiēns est, quī praecepta servat. Puer quisque prūdēns sīc sē geret, ut nihil sibi timendum sit.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Crīspus, Sandrōtus
+    </div>
+
+    <div class="line-container" id="Crispus.01">
+      <div class="line-character">Crīspus</div>
+      Iamne tenēs quae reddenda sunt hōrā tertiā?
+    </div>
+
+    <div class="line-container" id="Sandrotus.02">
+      <div class="line-character">Sandrōtus</div>
+      Teneō.
+    </div>
+
+    <div class="line-container" id="Crispus.03">
+      <div class="line-character">Crīspus</div>
+      Ego quoque.
+    </div>
+
+    <div class="line-container" id="Sandrotus.04">
+      <div class="line-character">Sandrōtus</div>
+      Ergō cōnfābulēmur paulisper.
+    </div>
+
+    <div class="line-container" id="Crispus.05">
+      <div class="line-character">Crīspus</div>
+      Sed sī intervēnerit observātor<a href="#footnote.01"><sup>(1)</sup></a>, putābit nōs garrīre.
+    </div>
+
+    <div class="line-container" id="Sandrotus.06">
+      <div class="line-character">Sandrōtus</div>
+      Quid timēs, ubi nihil timendum est? Sī vēnerit, nōn dēprehendet nōs in ōtiō, aut in rē malā; audiat, sī velit, nostrum colloquium.
+    </div>
+
+    <div class="line-container" id="Crispus.07">
+      <div class="line-character">Crīspus</div>
+      Optimē loqueris; sēcēdāmus aliquō<a href="#footnote.02"><sup>(2)</sup></a>, in angulum *quemdam*, nē quis nōs impediat.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Crispus.05">(1)</a> <b>Observātor,</b> est puer, potissimum adultior, cuius officium esse solet vidēre ut ōrdō ac disciplīna servētur.</div>
+      <div id="footnote.02"><a href="#Crispus.07">(2)</a> <b>Aliquō,</b> adv., quod respondet quaestiōnī <i>quō?</i></div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-decimum-septimum/">Corderius, Book I, Colloquy 17</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 21.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

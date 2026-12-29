@@ -1,0 +1,118 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Ūndēvīcēsimum
+subtitle: "E., F."
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- School
+difficulty: Moderate
+sequence: 019
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-undevicesimum/
+difficulty: Moderate
+sequence: '119'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-19/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Coelō serēnō puer māvult sub diō scrībere.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      E., F.
+    </div>
+
+    <div class="line-container" id="E.01">
+      <div class="line-character">E.</div>
+      Cūr nōn scrībis?
+    </div>
+
+    <div class="line-container" id="F.02">
+      <div class="line-character">F.</div>
+      Iam scrīpsī meam pāginam; tū vērō?
+    </div>
+
+    <div class="line-container" id="E.03">
+      <div class="line-character">E.</div>
+      Eō scrīptum in āreā.
+    </div>
+
+    <div class="line-container" id="F.04">
+      <div class="line-character">F.</div>
+      Quid ita?
+    </div>
+
+    <div class="line-container" id="E.05">
+      <div class="line-character">E.</div>
+      Quia coelum *est serēnum*.
+    </div>
+
+    <div class="line-container" id="F.06">
+      <div class="line-character">F.</div>
+      Festīnā, tempus *fugit, et ratiō*<a href="#footnote.01"><sup>(1)</sup></a> mox exigētur.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#F.06">(1)</a> <b>Ratiōnem exigere;</b> praeceptor “ratiōnem exigit,” quum exāminat, interrogat, in āctiōnēs puerōrum inquīrit.</div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-undevicesimum/">Corderius, Book I, Colloquy 19</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 22.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

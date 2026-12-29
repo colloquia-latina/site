@@ -1,0 +1,149 @@
+---
+title: Colloquia Corderiī - Liber Secundus - Colloquium Quīnquāgēsimum Quīntum
+subtitle: "Philippīnus, Vuthērius"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Secundus
+topic:
+- Weather
+- House
+difficulty: Moderate
+sequence: '130'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-secundus-colloquium-quinquagesimum-quintum/
+difficulty: Moderate
+sequence: '255'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-2-55/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Dē asperitāte frīgoris, et dē incommodīs fornācium fūmantium.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Philippīnus, Vuthērius
+    </div>
+
+    <div class="line-container" id="Philippinus.01">
+      <div class="line-character">Philippīnus</div>
+      Quō nunc īs?
+    </div>
+
+    <div class="line-container" id="Vutherius.02">
+      <div class="line-character">Vuthērius</div>
+      In *vapōrārium*.<a href="#footnote.01"><sup>(1)</sup></a>
+    </div>
+
+    <div class="line-container" id="Philippinus.03">
+      <div class="line-character">Philippīnus</div>
+      Quid eō?
+    </div>
+
+    <div class="line-container" id="Vutherius.04">
+      <div class="line-character">Vuthērius</div>
+      *Etiam rogās? Annōn* sentīs *frīgus*?
+    </div>
+
+    <div class="line-container" id="Philippinus.05">
+      <div class="line-character">Philippīnus</div>
+      *Quis frīgus* nōn sentiat? *Certē* acerbum *satis est; ast* ego in *culīnam mē recipere māllem*.
+    </div>
+
+    <div class="line-container" id="Vutherius.06">
+      <div class="line-character">Vuthērius</div>
+      Atquī praeceptor *hoc interdīxit*.
+    </div>
+
+    <div class="line-container" id="Philippinus.07">
+      <div class="line-character">Philippīnus</div>
+      Nōn ignōrō, sed *suam* veniam *prius impetrārem*.
+    </div>
+
+    <div class="line-container" id="Vutherius.08">
+      <div class="line-character">Vuthērius</div>
+      *Eccūr in vapōrāriō calefierī* nōn vīs?
+    </div>
+
+    <div class="line-container" id="Philippinus.09">
+      <div class="line-character">Philippīnus</div>
+      Vapōrēs *furnī*, caput *mihi tentant, (quod utique nōn firmissimum* habeō), unde fit ut facile ex capite labōrem.
+    </div>
+
+    <div class="line-container" id="Vutherius.10">
+      <div class="line-character">Vuthērius</div>
+      *Mihi* quoque *idem haud rārō fit; sed iam fūmō vapōrāriī quōdammodo assuēfactus sum*.
+    </div>
+
+    <div class="line-container" id="Philippinus.11">
+      <div class="line-character">Philippīnus</div>
+      *Idem* et ego *tentō, spērōque fore ut pedetentim assuēfīam*; vērum praestat *ut tentāmina id genus* hōrīs pōmerīdiānīs *fīant, ubi nimius* aestus dēferbuerit.
+    </div>
+
+    <div class="line-container" id="Vutherius.12">
+      <div class="line-character">Vuthērius</div>
+      *At* nunc tempus nōn est hīc philosophandī diūtius, iam mihi dentēs *prae* frīgore crepitant.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Vutherius.02">(1)</a> <i>Propriē</i> est tubus ad vapōrem in balneum (lavātōrium) dēferendum; balneum, lavācrum, lavātrīna commūnis studiōsōrum.</div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-secundus-colloquium-quinquagesimum-quintum/">Corderius, Book II, Colloquy 55</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 172.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,147 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Septuāgēsimum Secundum
+subtitle: "H., I."
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- Studying
+difficulty: Moderate
+sequence: '072'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-alterum-et-septuagesimum/
+difficulty: Moderate
+sequence: '172'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-72/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      H., I.
+    </div>
+
+    <div class="line-container" id="H.01">
+      <div class="line-character">H.</div>
+      Vīsne mēcum *pēnsum repetere*?
+    </div>
+
+    <div class="line-container" id="I.02">
+      <div class="line-character">I.</div>
+      Cūr tam *properē*?
+    </div>
+
+    <div class="line-container" id="H.03">
+      <div class="line-character">H.</div>
+      Nē observātor nōs garrientēs aut ōtiōsōs *dēprehendat*.
+    </div>
+
+    <div class="line-container" id="I.04">
+      <div class="line-character">I.</div>
+      Age, *tum*, repetāmus, sed uter *nostrum inchoābit*?
+    </div>
+
+    <div class="line-container" id="H.05">
+      <div class="line-character">H.</div>
+      Ego, *utique*, quia victor sum.
+    </div>
+
+    <div class="line-container" id="I.06">
+      <div class="line-character">I.</div>
+      *Ēloquere* igitur.
+    </div>
+
+    <div class="line-container" id="H.07">
+      <div class="line-character">H.</div>
+      <i>Prūdēns,</i> nōmen adiectīvum, *secundum <i>genus</i> sīc flectitur*:<br />
+      <i>*Nom. Sing. generis masculīnī*,</i> <b>Hic prūdēns,</b><br />
+      ″         <br />
+      ″          “ <i>*foēminīnī*,</i> <b>haec prūdēns,</b><br />
+      ″         <br />
+      ″          “ <i>*neutrius*,</i> <b>hoc prūdēns.</b><br />
+      Idem nōmen in cāsūs *sīc flectitur*:<br />
+      <i>*Cas*. Nom. Sing.</i> <b>Hic, haec, hoc prūdēns</b>
+    </div>
+
+    <div class="line-container" id="I.08">
+      <div class="line-character">I.</div>
+      ″  <i>Gen.</i> <b>*huius* prūdentis</b>
+    </div>
+
+    <div class="line-container" id="H.09">
+      <div class="line-character">H.</div>
+      ″  <i>Dat.</i> <b>*huic* prūdentī</b>
+    </div>
+
+    <div class="line-container" id="I.10">
+      <div class="line-character">I.</div>
+      ″  <i>Acc.</i> <b>*hunc, hanc* prūdentem, *hoc* prūdēns,</b>
+    </div>
+
+    <div class="line-container" id="H.11">
+      <div class="line-character">H.</div>
+      ″  <i>*Voc.</i> <b>ō prūdēns*,</b>
+    </div>
+
+    <div class="line-container" id="I.12">
+      <div class="line-character">I.</div>
+      ″  <i>*Abl.</i> (ab) <b>hōc, hāc, hōc prūdente,</b> v. <b>prūdentī*.</b><br />
+      (*Sīc deinceps in plūrālī*.)
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-alterum-et-septuagesimum/">Corderius, Book I, Colloquy 72</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), pp. 85–86.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

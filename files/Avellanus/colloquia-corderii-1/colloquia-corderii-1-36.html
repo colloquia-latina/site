@@ -1,0 +1,144 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Trīcēsimum Sextum
+subtitle: "Gruānus, Forestus"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- School
+difficulty: Moderate
+sequence: '036'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-tricesimum-sextum/
+difficulty: Moderate
+sequence: '136'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-36/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Cavendum est, nē favōribus nōbīs concessīs, abūtāmur.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Gruānus, Forestus
+    </div>
+
+    <div class="line-container" id="Gruanus.01">
+      <div class="line-character">Gruānus</div>
+      Vīsne mihi commodāre tuum <i>Terentium?</i>
+    </div>
+
+    <div class="line-container" id="Forestus.02">
+      <div class="line-character">Forestus</div>
+      Volō equidem, modo *eum* ā <i>Conrādō,</i> cui ūtendum *dederam, repetās*.
+    </div>
+
+    <div class="line-container" id="Gruanus.03">
+      <div class="line-character">Gruānus</div>
+      Quō *indiciō*<a href="#footnote.01"><sup>(1)</sup></a> vīs repetam?
+    </div>
+
+    <div class="line-container" id="Forestus.04">
+      <div class="line-character">Forestus</div>
+      Nempe hōc, quod *epistolās* eius habeō.
+    </div>
+
+    <div class="line-container" id="Gruanus.05">
+      <div class="line-character">Gruānus</div>
+      Id mihi satis est.
+    </div>
+
+    <div class="line-container" id="Forestus.06">
+      <div class="line-character">Forestus</div>
+      Sed quandō reddēs?
+    </div>
+
+    <div class="line-container" id="Gruanus.07">
+      <div class="line-character">Gruānus</div>
+      Quum *textum in tria vel* quātuor *pēnsa exscrīpserō*.
+    </div>
+
+    <div class="line-container" id="Forestus.08">
+      <div class="line-character">Forestus</div>
+      Mātūrā<a href="#footnote.02"><sup>(2)</sup></a> igitur, nē studiō *meō* incommodēs.
+    </div>
+
+    <div class="line-container" id="Gruanus.09">
+      <div class="line-character">Gruānus</div>
+      Mātūrābō.
+    </div>
+
+    <div class="line-container" id="Forestus.10">
+      <div class="line-character">Forestus</div>
+      Sed heus, tū cavē *eum* maculēs, aliōquīn posthāc *aegrē tibi commodābō*.
+    </div>
+
+    <div class="line-container" id="Gruanus.11">
+      <div class="line-character">Gruānus</div>
+      Nempe indignus essem beneficiō.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Gruanus.03">(1)</a> <i>Hoc est,</i> quid exhibeam <i>Conrādō,</i> ex quō intelligat mē tuā auctōritāte ac nōmine Terentium petere?</div>
+      <div id="footnote.02"><a href="#Forestus.08">(2)</a> <b>Mātūrō¹, vī, tum,</b> est idem ac <i>mātūrē,</i> tempestīvē, agō; properō, festīnō.</div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-tricesimum-sextum/">Corderius, Book I, Colloquy 36</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 40.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

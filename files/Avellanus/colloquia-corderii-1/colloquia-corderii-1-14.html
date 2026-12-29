@@ -1,0 +1,143 @@
+---
+title: Colloquia Corderiī - Liber Prīmus - Colloquium Quārtum Decimum
+subtitle: "Comes, Olīvārius"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Primus
+topic:
+- School
+difficulty: Moderate
+sequence: '014'
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-primus-colloquium-decimum-quartum/
+difficulty: Moderate
+sequence: '114'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-1-14/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Puer, quī lūdō aberat, socium dē rēbus in lūdō, sē absente, gestīs percontātur.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Comes, Olīvārius
+    </div>
+
+    <div class="line-container" id="Comes.01">
+      <div class="line-character">Comes</div>
+      Quid āctum est in audītōriō hōrā tertiā?
+    </div>
+
+    <div class="line-container" id="Olivarius.02">
+      <div class="line-character">Olīvārius</div>
+      Partēs *ōrātiōnis ē pēnsō erant tractātae*.
+    </div>
+
+    <div class="line-container" id="Comes.03">
+      <div class="line-character">Comes</div>
+      Nihilne amplius?
+    </div>
+
+    <div class="line-container" id="Olivarius.04">
+      <div class="line-character">Olīvārius</div>
+      Dīxissem, nisi mē interpellāssēs.
+    </div>
+
+    <div class="line-container" id="Comes.05">
+      <div class="line-character">Comes</div>
+      Errāvī; perge.
+    </div>
+
+    <div class="line-container" id="Olivarius.06">
+      <div class="line-character">Olīvārius</div>
+      Posteā dictāvit praeceptor argūmentum <i>*vernāculum*</i> hodiē vertendum.
+    </div>
+
+    <div class="line-container" id="Comes.07">
+      <div class="line-character">Comes</div>
+      Quandō reddendum?
+    </div>
+
+    <div class="line-container" id="Olivarius.08">
+      <div class="line-character">Olīvārius</div>
+      Crās merīdiē.
+    </div>
+
+    <div class="line-container" id="Comes.09">
+      <div class="line-character">Comes</div>
+      Iamne vertistī?
+    </div>
+
+    <div class="line-container" id="Olivarius.10">
+      <div class="line-character">Olīvārius</div>
+      *Utique, vertī*.
+    </div>
+
+    <div class="line-container" id="Comes.11">
+      <div class="line-character">Comes</div>
+      Dictā mihi, quaesō, vernāculum.
+    </div>
+
+    <div class="line-container" id="Olivarius.12">
+      <div class="line-character">Olīvārius</div>
+      *Excipe*; festīnā, nam habeō scrībere *aliquid*.
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-primus-colloquium-decimum-quartum/">Corderius, Book I, Colloquy 14</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 19.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

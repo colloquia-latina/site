@@ -1,0 +1,135 @@
+---
+title: Colloquia Corderiī - Liber Secundus - Colloquium Ūndēvīcēsimum
+subtitle: "Reichartus, Niger"
+type: Colloquium
+author: Avellanus
+collection: Colloquia Corderii Liber Secundus
+topic:
+- School
+difficulty: Moderate
+sequence: 094
+character_count: 2
+permalink: /corderius/colloquia-scholastica-liber-secundus-colloquium-undevicesimum/
+difficulty: Moderate
+sequence: '219'
+character_count: 2
+permalink: /avellanus/colloquia-corderii-2-19/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/avellanus/" class="navbar-item btn">Avellanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+
+    <div class="note">
+      <b>Argūmentum:</b> <i>Niger cubiculum commūn[e] petēns, rogātur ā Richardō ut cingulum huius sēcum afferat.</i>
+    </div>
+
+    <div class="characters" id="personae">
+      Persōnae<br />
+      Reichartus, Niger
+    </div>
+
+    <div class="line-container" id="Reichartus.01">
+      <div class="line-character">Reichartus</div>
+      Quō ascendis?
+    </div>
+
+    <div class="line-container" id="Niger.02">
+      <div class="line-character">Niger</div>
+      In cubiculum nostrum.
+    </div>
+
+    <div class="line-container" id="Reichartus.03">
+      <div class="line-character">Reichartus</div>
+      *Quō prōpositō*?
+    </div>
+
+    <div class="line-container" id="Niger.04">
+      <div class="line-character">Niger</div>
+      *Ad* thēcam *meam* scrīptōriam *dēferendum*.
+    </div>
+
+    <div class="line-container" id="Reichartus.05">
+      <div class="line-character">Reichartus</div>
+      *Rogō tē, meum quoque* cingulum eādem operā *mihi afferre nē gravēris*.
+    </div>
+
+    <div class="line-container" id="Niger.06">
+      <div class="line-character">Niger</div>
+      Ubi *eum reperiam*?
+    </div>
+
+    <div class="line-container" id="Reichartus.07">
+      <div class="line-character">Reichartus</div>
+      Super arcam meam.
+    </div>
+
+    <div class="line-container" id="Niger.08">
+      <div class="line-character">Niger</div>
+      *Bene est*, afferam, *sī eum repererō*; sed tū *intereā* mē hīc *praestolāre*.<a href="#footnote.01"><sup>(1)</sup></a>
+    </div>
+
+    <div class="line-container" id="Reichartus.09">
+      <div class="line-character">Reichartus</div>
+      Nusquam<a href="#footnote.02"><sup>(2)</sup></a> *mē hinc movēbō*.
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.01"><a href="#Niger.08">(1)</a> <b>Praestolor,¹ ātus,</b> exspectō.</div>
+      <div id="footnote.02"><a href="#Reichartus.09">(2)</a> In nūllum locum, in nūllō locō.</div>
+    </div>
+
+    <div class="note">
+      Avellanus’s version of <a href="/corderius/colloquia-scholastica-liber-secundus-colloquium-undevicesimum/">Corderius, Book II, Colloquy 19</a>. Words between asterisks are his: they are not in the text of Corderius given on this site, or they differ from it. Words he left out are not marked.<br />
+      The notes are by Avellanus.<br />
+      Square brackets mark a letter corrected or supplied.<br />
+      Source: Arcadius Avellanus, <i>Colloquiorum Maturini Corderii Galli libri tres</i> (Philadelphia, 1904), p. 119.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
