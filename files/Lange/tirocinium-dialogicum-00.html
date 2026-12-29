@@ -1,0 +1,93 @@
+---
+title: Tīrōcinium Dialogicum - Dedicātiō & Praefātiō
+subtitle: J. M. Spies
+type: Colloquium
+author: Lange
+collection: Tirocinium Dialogicum
+topic:
+- School
+- Education
+difficulty: Moderate
+sequence: '000'
+character_count: 1
+permalink: /lange/tirocinium-dialogicum-praefatio/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/lange/" class="navbar-item btn">Lange</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Dedicatio.01" lang="de">
+      Denen<br />
+      INFERIORIBUS<br />
+      der<br />
+      Lateinischen Schule<br />
+      zu<br />
+      Bergzabern<br />
+      dedicirt<br />
+      Diese, zu ihrem besondern Nutzen<br />
+      verfertigte<br />
+      Arbeit<br />
+      der<br />
+      AUCTOR.
+    </div>
+
+    <div class="line-container" id="Praefatio.02" lang="de">
+      <b>Vorbericht.</b><br />
+      Geneigter Leser!<br />
+      So viel ich mich zu erinnern weiß, sind Langii Colloquia zu zweyenmahlen, zu Giesen nemlich, und Tübingen mit teutschen Notis durch den Druck ans Tages Licht gebracht worden. Ob zwar an der Illustrirung selbsten ich nichts auszusetzen habe; finde ich doch noch vieles vor die Anfänger in der Lateinischen Sprache (zu welcher Methode und Anführung eine besondere Gabe GOttes erfordert wird) zu erinnern. Es ist bekandt, daß die Ellipses und Participal-Constructiones einen jeden Auctorem, er scheine so leicht er wolle, schwer machen: Will sichs also gebühren, der lieben Jugend damit aufs deutlichste zu begegnen. Wann nun in oben gedachten Editionibus diese zwey Haupt-Stück, nebst andern vielfältig vorkommenden Observationibus aus der Grammatic jedesmal desideriret werden, habe ich nicht umhin gekönnt, dieses alles aufs leichteste zu resolviren. Zweytens finden sich die schwere Vocabula und Verba, wie sie à Nominativo oder in Præsente haben, zwar nach ihrer rechten Bedeutung, die sich hieher schickt, durch den Druck unterschieden, nebst denen Phrasibus accurat aufgezeichnet, ohne deren Wissen ein Anfänger das Wort, wie ers vor sich stehen siehet, im Lexico zu finden meinet, dadurch zuweilen nicht nur eine falsche Interpretation heraus kommt, sondern auch der Knab durch vergebliches Aufschlagen nur verdrießlich gemacht wird. Drittens habe ich alle vorkommende Philologica, &amp; Moralia, nicht nur ad Tironum captum attemperata, sondern auch wann sie zu schweren Lectionen gelangen ihren Nutzen darin finden werden, mit allem Fleiß zu zeigen, vor nöthig erachtet. Niemand bilde sich ein, dieses Tirocinium Dialogicum sey an allen Orten ad discipulorum captum eingerichtet; vielmehr glaube ich, der Hr. Auctor habe durch die viele flosculos &amp; elegantias seine Erudition studiô zuerkennen geben wollen; woran auch manch geübter zu kauen haben wird. Wann unter andern in Decuriæ tertiæ Colloquio primo diese Redens-Art: jugum enim dicitur detrectari, &amp; non detrectari, vorkommt, (ejusmodi scopuli plerumque præternavigari solent) wird wahr gemacht, was ich so eben angezogen. Vor dißmahl habe ich sie ohnerörtert wollen stehen lassen, vielleicht sehe ichs, doch in ihrem rechten Verstand, von einem andern; wo nicht, soll dieser Sentenz in der 2ten Auflage nicht ausbleiben. Was ich sonsten mit dieser geringen Schul-Arbeit sagen will, ist, daß ich denen Tironibus latinæ linguæ den kürtzesten Weg damit habe zeigen wollen. Ich hoffe auch zu GOtt, es werde dieses Vorhaben ohne Nutzen nicht abgehen. Will nun ein unzeitiger Splitter-Richter dieses Büchlein mit Verheissung es besser zu machen, tadlen, kan ichs geschehen lassen. Mir ist genug, daß ichs mit meinen Informationibus treu und redlich meyne. Lebe wohl.<br />
+      Bergzabern, den 1. Jan. 1739.
+    </div>
+
+    <div class="note">
+      The dedication and preface are in German, as in the book.<br />
+      Source: Joachim Lange, <i>Tirocinium dialogicum</i>, edited by J. M. Spies (Frankfurt am Main, 1739), three unnumbered pages at the front.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
