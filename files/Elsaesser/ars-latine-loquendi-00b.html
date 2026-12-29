@@ -1,0 +1,93 @@
+---
+title: Ars Latīnē Loquendī - Novae Ēditiōnis Praefātiō
+subtitle: "Thōmās Elsaesser, 1909"
+type: Colloquium
+author: Elsaesser
+collection: Ars Latine Loquendi
+topic:
+- Education
+difficulty: Moderate
+sequence: '000b'
+character_count: 0
+permalink: /elsaesser/ars-latine-loquendi-praefatio-nova/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/elsaesser/" class="navbar-item btn">Elsaesser</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Praefatio.01">
+      Triennium intercessit, cum haec “Ars Latīnē loquendī” prīmum prōdiit.
+    </div>
+
+    <div class="line-container" id="Praefatio.02">
+      Intereā complūribus in locīs ā virīs litterātīs in iūdicium vocāta praeter exspectātiōnem ūnō ferē, quod quidem in nostram nōtitiam pervēnerit, cōnsēnsū benignē interpretāta, approbāta, linguae Latīnae studiōsīs commendāta est.
+    </div>
+
+    <div class="line-container" id="Praefatio.03">
+      Sīc autem dē opusculō exīstimant: hōc genere litterārum puerōs certē nōn minus dēlectārī quam ad amōrem studiumque linguae Latīnae excitārī; docendī ratiōnem populārem esse et fēstīvam; latīnitātem, licet satis multī in librum irrēpserint errōrēs, cēterum tamen pūram atque ēmendātam; singula dēnique capita iūcundā excellere varietāte magnāque cōpiā rērum.
+    </div>
+
+    <div class="line-container" id="Praefatio.04">
+      In hāc novā ēditiōne ōrdinem ac dispositiōnem operis mūtanda nōn esse putāvimus; contrā nōbīs cūrae fuit tam latīnitātem et quae praetereā corrēctiōne indigēbant, recognōscere et ēmendāre, quam complūribus in locīs rīmās explēre et quae saepissimē adscrīpta est interpretātiōnem Gallicam typīs Italicīs, quōs vocant, ā textū Latīnō distinguere magis et sēparāre.
+    </div>
+
+    <div class="line-container" id="Praefatio.05">
+      Ūnum praetereā caput novum (72) priōrum numerō addidimus multaque capitī 75 nōmina urbium.
+    </div>
+
+    <div class="line-container" id="Praefatio.06">
+      <i>Maretiolī Īdibus Iūliīs 1909.</i>
+    </div>
+
+    <div class="note">
+      Source: Thomas Elsaesser, <i>Ars Latine loquendi</i>, 2nd edition (Roulers and Brussels: Jules de Meester, 1909), p. VII.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
