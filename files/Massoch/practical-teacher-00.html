@@ -1,0 +1,108 @@
+---
+title: The Practical Teacher - Introduction & Preface
+subtitle: E. J. Stearns & Stephen C. Massoch
+type: Colloquium
+author: Massoch
+collection: The Practical Teacher
+topic:
+- Education
+- Vocabulary & Grammar
+difficulty: Easy
+sequence: '000'
+character_count: 0
+permalink: /massoch/practical-teacher-preface/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/massoch/" class="navbar-item btn">Massoch</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <h3>Introduction</h3>
+
+    <div class="line-container" id="Stearns.01" lang="en">
+      At the request of Dr. Massoch, I have looked over the following pages, and have made some slight changes in the English to render it more idiomatic. For the Latin, those who know the Doctor will want no guaranty; those who do not, may rest assured that they have here the accredited colloquial usage of the scholars of Continental Europe by one born and bred among them. Such expressions as might not pass muster with Quinctilian or Varro, find their warrant in the Vulgate, or in the ecclesiastical Latin derived from it. Such phrases as <i>male prospicere,</i> to look ill, have undoubtedly an unfamiliar look and sound to the classic eye and ear; but they do not differ more from the Latin of Cicero and Terence than does the English of the present day from that of Bacon and Shakespeare.
+    </div>
+
+    <div class="line-container" id="Stearns.02" lang="en">
+      In regard to the pronunciation of the Latin language, the <i>English</i> pronunciation is <i>certainly wrong</i>. The prevailing Continental pronunciation, which probably comes very near to the ancient, sounds <i>a</i> as in <i>father</i> or in <i>fathom</i>,—<i>e</i> as in <i>they</i> or in <i>them</i>,—<i>i</i> as in <i>marine</i> or in <i>pin</i>,—<i>u</i> as <i>oo</i> in <i>fool</i>, or as in <i>full</i>,—<i>y</i> like <i>i</i> as above,—<i>c</i> before <i>e</i> or <i>i</i>, and <i>t</i> before <i>ia</i>, <i>ie</i>, or <i>io</i>, like <i>ts</i>,—<i>sc</i> like <i>ss</i>,—<i>j</i> like the English <i>y</i>,—<i>g</i> as in <i>get</i> and <i>give</i>,—<i>qui</i>, kwee, and <i>cui</i>, koóee; other letters as in English.
+    </div>
+
+    <div class="line-container" id="Stearns.03" lang="en">
+      E. J. Stearns.<br />
+      <i>Maryland Military Academy, Cambridge, Dorchester Co., Md.</i>
+    </div>
+
+    <h3>Preface</h3>
+
+    <div class="line-container" id="Massoch.04" lang="en">
+      The Latin has this peculiar advantage over all other modern languages, that it is the mother of them, and is cultivated, not only by men of letters, but by persons of almost every rank and profession in Europe; and in Hungary, Transylvania, and other parts, liberal education, without it, is deemed incomplete.
+    </div>
+
+    <div class="line-container" id="Massoch.05" lang="en">
+      Too much pains, therefore, cannot be taken by the teachers of this almost universal language, to render the attainment of it as easy and practicable as possible to their pupils. To this end I have composed these practical dialogues, as deep study and long experience and the writings of the best authors of my own country have suggested to me; and I flatter myself, it will be found, that the present work contains everything necessary for practical use.
+    </div>
+
+    <div class="line-container" id="Massoch.06" lang="en">
+      In this I have pursued such a plan as seemed to me most likely to cultivate the habit of speaking Latin correctly and fluently, and to make the study of it plain and easy to every capacity. Thus there are to be found a great variety of familiar phrases on entertaining and instructive subjects, wherein are introduced such expressions as I conceived requisite to give a competent idea of the genius of the Latin language; confining myself, however, in this particular, to such words only as are in general use, and have been liable to no objections from the learned.
+    </div>
+
+    <div class="line-container" id="Massoch.07" lang="en">
+      In a word, the present work contains many valuable improvements; and I flatter myself that it will merit the approbation of the public, and prove acceptable to those who are engaged in the arduous office of teaching the Latin language.
+    </div>
+
+    <div class="line-container" id="Massoch.08" lang="en">
+      The publication of the Second Part will depend on the reception which this First Part may meet with from the public.
+    </div>
+
+    <div class="note">
+      Both are in English, as in the book.<br />
+      Source: Stephen C. Massoch, <i>The Practical Teacher of the Latin Language</i>, Part I (Baltimore: M. H. Waite, 1866), two unnumbered pages at the front.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
