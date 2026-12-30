@@ -1,0 +1,87 @@
+---
+title: Asinus 11 - Pontānus et amīcī
+subtitle: "Pontano welcomes his friends"
+type: Colloquium
+author: Pontano
+collection: Asinus
+topic:
+- Conversation
+- Nature
+difficulty: Challenging
+sequence: '411'
+character_count: 0
+permalink: /pontano/asinus-11/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/pontano/" class="navbar-item btn">Pontano</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Pardus, Pontānus
+    </div>
+
+    <div class="line-container" id="Pardus.01">
+      <div class="line-character">Pardus</div>
+      Et bene et fēlīciter cum familiāribus hīs tuīs agitur, dum tē valentem cōnspicimus, dum quae rūris sunt, ea tē summō studiō, singulārī dīligentiā cūrantem intuēmur. Quodque quatriduum hoc in sēcessū, procul ab negōtiīs, vacuus etiam urbānīs cūrīs requiēveris, novum tē excūdisse aliquid tua prō cōnsuētūdine arbitrāmur. Quōci[r]cā tantō etiam iūcundius, magisque ē sententia nōbīscum agitur, eōque et valentem salvēre tē hilarī maximē animō iubēmus, et perscrūtātiōnibus grātulāmur. Quandō ōtium tibi nūllum absque mentis negōtiō fuisse tibi unquam, abundē cognitum et perspectum nōbīs est.
+    </div>
+
+    <div class="line-container" id="Pontanus.02">
+      <div class="line-character">Pontānus</div>
+      Ego vērō amīcissimōs hominēs, ac Mūsārum nostrārum alumnōs eā voluptāte hīs in hortīs accipiō amplectorque quā coelesteis rēs, diēbus hīs in hāc ipsā sōlitūdine, vel magis sēcessū sum contemplātus. Sīquidem contemplātiōnis ipsius commūnicātiō cum studiōsīs rērum eārundem virīs, is profectō frūctūs est etiam suāvissimus.
+    </div>
+
+    <div class="note">
+      The page title is ours.<br />
+      Square brackets mark a letter or word corrected or supplied.<br />
+      Source: Giovanni Pontano, <i>Asinus</i>, in the volume of his prose works printed by Aldus’s heirs (Venice, April 1519), fol. 183v.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

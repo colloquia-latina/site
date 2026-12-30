@@ -1,0 +1,82 @@
+---
+title: Asinus 12 - Epistula Summontiī ad Suardīnum
+subtitle: "Summontius thanks Suardinus and says what will be printed next"
+type: Colloquium
+author: Pontano
+collection: Asinus
+topic:
+- Books & Library
+- Education
+difficulty: Challenging
+sequence: '412'
+character_count: 0
+permalink: /pontano/asinus-12/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/pontano/" class="navbar-item btn">Pontano</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Summontius
+    </div>
+
+    <div class="line-container" id="Summontius.01">
+      <div class="line-character">Summontius</div>
+      Nēqua in rē nōn fēlīx Ioviānus Pontānus habērētur, contigit illī Suardīne Suarde, ut tē quoque amīcum habēret. Nam (quae tua est ex antīquā nōbilitāte generōsitās) mortuī fāmae ita cōnsuluistī, ut maiōra inter vīvōs officia vix optanda videantur. Omittō quō vīvum semper studiō coluerīs, utque illīus Ūraniam paulō ante ipsius obitum ūnā cum Meteōrīs Hesperidum hortīs, atque Ēclogīs quam ēmendātissime Venetiīs edendam cūrāris. Idem posteā, vix audīta eius morte, neque precibus, neque adhortātiōnibus, nōn etiam pecūniae modum ūllum fēcistī, dōnec nōs ad excūdenda hīc deinceps reliqua parātōs iam, accīnctōsque vīderis. Quō fit, ut tibi nōn parum dēbitūrī sint, quīcunque absolūtam hanc quamprīmum ēditiōnem vidēbunt. Nam post haec quae dē Sermōne Aristotelicō mōre scrīpta sunt, postque Historiam bellī Neāpolītānī, quae duo nōn dum omnīnō authōre ab ipsō ēlimāta, quodque miserābile magis sit, nōn dum suīs omnibus ōrnāta procoemiīs, ita ut erant suāsū tuō praemīsimus, īnsequentur statim quī reliquī sunt in philosophiā dē fortūna, ac dē immānitāte librī. Dēmum vērō ultimō quasi partū rēs astrologicae, quod ūnum superest, in lūcem prodībunt. Valē.
+    </div>
+
+    <div class="note">
+      This letter is printed after the dialogue.<br />The page title is ours.<br />
+      Square brackets mark a letter or word corrected or supplied.<br />
+      Source: Giovanni Pontano, <i>Asinus</i>, in the volume of his prose works printed by Aldus’s heirs (Venice, April 1519), fol. 184v.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
