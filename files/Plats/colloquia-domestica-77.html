@@ -1,0 +1,118 @@
+---
+title: Colloquia Domestica 77 - Reconditur pileus in scrīniō
+subtitle: "The hat is put away"
+type: Colloquium
+author: Plats
+collection: Colloquia Domestica
+topic:
+- Family & Home
+- Daily Life
+difficulty: Moderate
+sequence: '077'
+character_count: 0
+permalink: /plats/colloquia-domestica-77/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/plats/" class="navbar-item btn">Plats</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="PL.01">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la"><i>Reconditur pileus in scrīniō.</i></div>
+        <div class="line-right" lang="fr"><i>On serre le chapeau dans l’armoire.</i></div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de"><i>Man verwahrt den Hut im Schrank.</i></div>
+        <div class="line-right" lang="ru"><i>Прячутъ шляпу въ шкапъ.</i></div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.02">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Heus virgō, reconditusne est pileus meus?</div>
+        <div class="line-right" lang="fr">Mademoiselle, mon chapeau est-il serré? (gardé?)</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Jungfer, ist mein Hut verwahrt.</div>
+        <div class="line-right" lang="ru">Слушай дѣвица, спрятана ли моя шляпа?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.03">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Hera illum condidit, ut putō.</div>
+        <div class="line-right" lang="fr">Madame l’a serré, à ce que je croi.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Die Frau, glaube ich, hat ihn verwahrt.</div>
+        <div class="line-right" lang="ru">Думаю, что госпожа (хозяйка) ее спрятала.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.04">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Nōn suō locō redditus est; thēca enim illīc in scamnō restat: indī illum eō oportet; hāc enim dē caussā thēcam hanc ēmī: nam pulverem quaeque rēs facile colligunt, etiam in ipsō scrīniō: nōn est diū, ex quō pileum hunc ēmī novum, sed brevī nihil melior vetere erit.</div>
+        <div class="line-right" lang="fr">On ne l’y a pas mis; [car la] boite est là sur le banc: Il faut l’y mettre; c’est pour cela que j’ai acheté la boite: la poudre vient sur les choses, même dans l’armoire: il n’y a pas long tems, que j’ai acheté ce chapeau [neuf], et il sera bientot comme le vieux.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Man hat ihn nicht hinein gelegt; denn das Futteral steht dort auf der Bank: man muß ihn hinein legen; denn darum habe ich das Futteral machen lassen: der Staub fällt auf die Sachen so gar im Schranken; es ist noch nicht lange, daß ich den neuen Hut gekauft habe, und er wird bald so seyn, wie der alte.</div>
+        <div class="line-right" lang="ru">Не въ свое мѣсто положена; ибо шляпникъ стоитъ на лавкѣ: надобно ее туда положить; вить для тово то я и шляпникъ здѣлалъ: ибо пыль ложится на все, и въ шкапахъ: вишь недавно еще, я эту шляпу новую купилъ, но скоро не лучше будетъ старой.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: <i>Dialogues domestiques. Gespräche von Haus-Sachen. Домашніе разговоры. Colloquia domestica</i> (St Petersburg: Imperial Academy of Sciences, 1801), pp. 152–155.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
