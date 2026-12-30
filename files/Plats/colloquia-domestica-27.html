@@ -1,0 +1,130 @@
+---
+title: Colloquia Domestica 27 - Coqua saccharum ab herīlī fīlia petit
+subtitle: "The cook asks the daughter for sugar"
+type: Colloquium
+author: Plats
+collection: Colloquia Domestica
+topic:
+- Family & Home
+- Meals & Food
+difficulty: Moderate
+sequence: '027'
+character_count: 0
+permalink: /plats/colloquia-domestica-27/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/plats/" class="navbar-item btn">Plats</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="PL.01">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la"><i>Coqua saccharum ab herīlī fīlia petit.</i></div>
+        <div class="line-right" lang="fr"><i>La cuisiniere demande du sucre à Mademoiselle.</i></div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de"><i>Die Köchin verlangt Zucker von der Jungfer.</i></div>
+        <div class="line-right" lang="ru"><i>Повариха проситъ сахару у дѣвицы.</i></div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.02">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Opus, mea hera, mihi est saccharō, cuius nūllum frustulum superest.</div>
+        <div class="line-right" lang="fr">Mademoiselle! il me faut du sucre, il n’y en a plus.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Jungfer! ich brauche Zucker, es ist keiner mehr da.</div>
+        <div class="line-right" lang="ru">Сударыня, надобно мнѣ сахару; у меня ужъ его ничево нѣтъ.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.03">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ergō saccharī nīl superest. Tunc, quantum fuit saccharī, cōnsūmsistī?</div>
+        <div class="line-right" lang="fr">N’y a t il plus de sucre, qu’avez vous donc fait de tout le sucre, qu’il y avoit?</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Ist kein Zucker mehr da? was habt ihr denn mit allen dem Zucker gemacht, der da gewesen ist?</div>
+        <div class="line-right" lang="ru">Ничего сахару не осталось? куды ты только сахару дѣвала (истратила)</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.04">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ad iūscula vīnō incoctā, quae nūper fierī iussa erant, adhibuī.</div>
+        <div class="line-right" lang="fr">Je l’ai employé aux soupes au vin, qu’il faut faire dernierement.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Ich habe ihn zu den Weinsuppen gebrauchet, die man letzthin machen müssen.</div>
+        <div class="line-right" lang="ru">Клала (издержала) въ похлебки, которыя ономеднись варить приказывали.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.05">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Nē mihi quidem eius quidquam superest. Abī ad Vertum, et illum rogā duo cuneāta Canāriēnsis saccharī pondera et trēs saccharī crystallinī lībrās.</div>
+        <div class="line-right" lang="fr">Je n’en ai point non plus, allez, chez Mr. Vertus et lui dites, de vous donner deux pains de sucre de Canaries, et trois livres de sucre Candi.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Ich habe auch keinen, gehet hin zum Herrn Vertus, und sagt ihm, er sollte euch zwey Hüthe Canarien-Zucker geben und drey Pfund Kandel-Zucker.</div>
+        <div class="line-right" lang="ru">Да и у меня его ничево нѣтъ Поди къ Верту, и возьми у него двѣ головы Кенарскаго сахару, да три фунта леденцу.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: <i>Dialogues domestiques. Gespräche von Haus-Sachen. Домашніе разговоры. Colloquia domestica</i> (St Petersburg: Imperial Academy of Sciences, 1801), pp. 64–65.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

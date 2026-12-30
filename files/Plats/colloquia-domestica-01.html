@@ -1,0 +1,118 @@
+---
+title: Colloquia Domestica 1 - Nūnciātur adventus alicuius
+subtitle: "Visitors are announced"
+type: Colloquium
+author: Plats
+collection: Colloquia Domestica
+topic:
+- Conversation
+- Daily Life
+difficulty: Moderate
+sequence: '001'
+character_count: 0
+permalink: /plats/colloquia-domestica-1/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/plats/" class="navbar-item btn">Plats</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="PL.01">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la"><i>Nūnciātur adventus alicuius.</i></div>
+        <div class="line-right" lang="fr"><i>On se fait annoncer.</i></div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de"><i>Man läßt sich anmelden.</i></div>
+        <div class="line-right" lang="ru"><i>О себѣ сказываются.</i></div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.02">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Vērōnus atque uxor eius suā amplissimō Cōnsiliāriō obsequia dēlāta volunt, nisique illī importūnī aderunt, habitum sibi honōrem crēdent, sī licēre, hodiē post merīdiem invīsere illum, intellēxerint.</div>
+        <div class="line-right" lang="fr">Monsieur et Madame Veron, font faire leurs Complimens, à Monsieur le Conseiller, et s’ils ne l’incommodent pas; ils se donneront l’honneur de le venir voir cet aprèsdiné.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Der Herr Veron und die Frau Veronin lassen sich dem Herrn Rath schön empfehlen, und wofern sie demselben nicht beschwerlich sind, so wollen sie sich die Ehre geben ihn diesen Nachmittag zu besuchen.</div>
+        <div class="line-right" lang="ru">Господинъ Веронъ и его сожительница приказали свой поклонъ отдать господину Совѣтнику; и ежели его не обезпокоятъ; хотятъ имѣть честь, пріѣхать къ нему въ домъ сегодни послѣ обѣда.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.03">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ībō nūnciātum amplissimō Cōnsiliāriō, quī intus est.</div>
+        <div class="line-right" lang="fr">Je m’en vai le dire à Monsieur le Conseiller, il est dans sa chambre.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Ich wills dem Herrn Rath gleich sagen, er ist in seinem Zimmer.</div>
+        <div class="line-right" lang="ru">Я тотчасъ доложу господину Совѣтнику; онъ у себя въ покоѣ.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.04">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Referēs tū, clārissimō virō, Vērōnō et uxōrī eius, amplissimum cōnsiliārium illōs invicem perofficiōsē resalūtārī iussisse, et plūrimō sibi honōrī dūcere, perque id grātum fore, sī illī sē vīsere nōn graventur.</div>
+        <div class="line-right" lang="fr">Vous direz à Monsieur et à Madame Veron: que Monsieur le Conseiller leur fait reciproquement faire ses Complimens, et qu’ils lui feront bien de l’honneur et du plaisir s’ils veulent prendre la peine de le venir voir.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Er soll dem Herrn Veron und der Frau Veronin sagen: der Herr Rath lasse sich Ihnen ebenfalls schön empfehlen, und sie werden ihm sehr viel Ehre und Vergnügen erweisen, wenn sie sich die Mühe geben wollten ihn zu besuchen.</div>
+        <div class="line-right" lang="ru">Донеси господину Верону и его сожительницѣ, что господинъ Совѣтникъ приказалъ также имъ поклониться, и они ему много чести сдѣлаютъ и пріятности, ежели примутъ трудъ къ нему пріѣхать.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: <i>Dialogues domestiques. Gespräche von Haus-Sachen. Домашніе разговоры. Colloquia domestica</i> (St Petersburg: Imperial Academy of Sciences, 1801), pp. 8–9.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

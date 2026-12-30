@@ -1,0 +1,91 @@
+---
+title: Plats
+type: Author
+permalink: /plats/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Plats'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Georg Philipp Plats (1682–1736) wrote schoolbooks of French for Germans, brought out by the bookseller Peter Conrad Monath in
+        Nuremberg. The first of them, <a href="https://digital.slub-dresden.de/werkansicht/dlf/66787/1"><i>Le Cellarius François</i></a> (1720),
+        was a word book promising the most necessary French words “sans peine”; it had an introduction for those who wished to learn the language
+        “without rules, as a game, and yet thoroughly”. A collection of French and German dialogues on everyday things, <i>Nouveaux Dialogues
+        François-Allemands</i>, came out with Monath in 1724. Both were still being printed long after his death. More about his life we have not found.
+        <br><br>
+        The book given here is the one by which his dialogues became known in Russia, thirteen years after he died. It was printed in 1749 by the Imperial Academy
+        of Sciences in St Petersburg, without the name of an author, under a title in four languages: <i>Dialogues domestiques. Gespräche
+        von Hauß-Sachen. Домашніе разговоры. Colloquia domestica</i>. The Russian was the work of Vasily Lebedev, a translator at the
+        Academy, who also put a Latin grammar and Cornelius Nepos into Russian; in July 1749 he reported that he had made it in his free time. An earlier translation by the poet Vasily Trediakovsky had been turned down after Crusius judged it badly.
+        The Latin is by <a href="https://words.fromoldbooks.org/Chalmers-Biography/c/crusius-christian.html">Christian Crusius</a> (1715–1767), a philologist from Saxony, then a member of the Academy and afterwards professor of eloquence at Wittenberg.
+        <br><br>
+        There are ninety-six dialogues, and nearly all of them take place at home. Guests are announced, tea and coffee are poured and discussed,
+        pipes are lit, dinners are planned, a servant is late and a maid is scolded, someone falls asleep in her chair and someone wants his
+        chocolate. In between come the “compliments”: what to say on meeting, on sitting down, on leaving, on New Year’s Day. Young Russians learned the dialogues by heart.
+        The book was printed again and again, in St Petersburg, in Riga and in Leipzig, for more than fifty years.
+        <br><br>
+        In the book the four columns run side by side across two facing pages: French and German on the left, Russian and Latin on the right.
+        Here the Latin stands first with the French beside it, and the German and the Russian under them. The text is that of the printing of 1801. It is a careless and worn printing, and it was compared throughout with the first, of 1749, by which
+        missing letters were made good. Words in [ ] correct misprints. Long marks have been added to the Latin; the French, German and Russian
+        keep their spelling, but the long s is written s.
+        <br><br>
+        The dates of Plats’s life are those of the <a href="https://katalog.ub.uni-heidelberg.de/cgi-bin/titel.cgi?katkey=1633824562">Heidelberg University library</a>. On
+        Lebedev’s report: A. Lifshits, <a href="https://publications.hse.ru/pubs/share/folder/r8hj5nzo20/139631136.pdf">“Concerning the Ways of Perceiving European Culture in Mid-18th Century Russia: The Lomonosov Circle”</a>, p. 26–27, where the Nuremberg dialogues are named beside the
+        Petersburg book. The translators are named by the <a href="https://press-libfl.tilda.ws/evropeyskie-izdaniya-dlya-detey">Library for Foreign Literature in Moscow</a>.
+        The texts were read from Google’s scans of both printings.
+      </div>
+      <div class="note">
+        <img src="/images/plats.png" alt="Title page of the Colloquia Domestica, St Petersburg, 1749" width="300">
+        <br>
+        The title page of the first printing, 1749, cleaned of specks and pen marks.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

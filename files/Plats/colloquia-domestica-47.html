@@ -1,0 +1,130 @@
+---
+title: Colloquia Domestica 47 - Aliae
+subtitle: "The same"
+type: Colloquium
+author: Plats
+collection: Colloquia Domestica
+topic:
+- Meals & Food
+- Friendship
+difficulty: Moderate
+sequence: '047'
+character_count: 0
+permalink: /plats/colloquia-domestica-47/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/plats/" class="navbar-item btn">Plats</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="PL.01">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la"><i>Aliae.</i></div>
+        <div class="line-right" lang="fr"><i>Autres.</i></div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de"><i>Andere.</i></div>
+        <div class="line-right" lang="ru"><i>О томъ же.</i></div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.02">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Nōn dīmittere tē ā mē nisi prānsum vellem sī mihi dignum tē hodiē adparātum mēnsae fore, spērāre possem.</div>
+        <div class="line-right" lang="fr">Je vous retiendrois ici à diner, Monsieur, si j’avois quelque chose, qui fût digne de vous.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Ich wollte Sie zum Mittag-Essen hier behalten, mein Herr, wann ich etwas hätte, das gut genug für Ihnen wäre.</div>
+        <div class="line-right" lang="ru">Желалъ бы я васъ, государь мой, удержать у себя обѣдать, ежели бы я то имѣлъ, что вамъ бы пріятно было.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.03">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Tū semper bellē īnstruere convīvium nōstī; at nōlim ego nunc tibi molestus esse.</div>
+        <div class="line-right" lang="fr">Vous pouvez toujours traiter magnifiquement Monsieur; mais je ne veux pas vous donner d’incommodité.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Sie können immer sehr wohl bewirten, mein Herr, ich will Ihnen aber nicht beschwerlich fallen.</div>
+        <div class="line-right" lang="ru">У васъ всегда богатой бываетъ столъ; только я васъ теперь обеспокоить не хочу.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.04">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quō sī hāc tenuitāte parcissimae mēnsae nōn offenderis, honōre mē et voluptāte adfēcerīs.</div>
+        <div class="line-right" lang="fr">Si vous voulez vous contenter d’un petit traitement, vous me ferez honneur et plaisir.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Wofern Sie mit einer geringen Bewirtung vorlieb nehmen wollen, so werden Sie mir eine Ehre und einen Gefallen erweisen.</div>
+        <div class="line-right" lang="ru">Ежели вы симъ малымъ обѣдомъ довольны будете, то я сіе почту себѣ за великую честь и угожденіе.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PL.05">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ego quidem honōrem mihi habitum et oblātum beneficium interpretābor.</div>
+        <div class="line-right" lang="fr">Ce sera moi, qui en recevrai l’honneur et l’avantage.</div>
+      </div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="de">Ich vielmehr werde solche Ehre und Vergnügen geniessen.</div>
+        <div class="line-right" lang="ru">Наипаче я приму то за честь и удовольствіе.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: <i>Dialogues domestiques. Gespräche von Haus-Sachen. Домашніе разговоры. Colloquia domestica</i> (St Petersburg: Imperial Academy of Sciences, 1801), pp. 100–101.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
