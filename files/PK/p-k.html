@@ -1,0 +1,98 @@
+---
+title: P. K.
+type: Author
+permalink: /p-k/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'P. K.'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Nobody seems to know who P. K. was. The initials stand under the short address to the reader of this book, and on the title
+        pages of his first book, <i>Nomenclatura trilinguis Anglo-Latino-Graeca</i>, a small vocabulary in English, Latin and
+        Greek “composed for the benefit of the English youth”. That one did well. It was printed for Benjamin Crayle and George
+        Conyers in 1688, revised by one R. C., and reached a twelfth edition in 1745. Conyers sold both books at the
+        Golden Ring in Little Britain, the London street of booksellers.
+        <br><br>
+        <i>The Scholar’s Instructor, In a Familiar Way of Speaking</i> was meant to follow it: the first book, says P. K., contains
+        chiefly words, this second one “Sentences in Familiar Dialogues”. It has eighty pages, cost a shilling and has no date;
+        library catalogues put it at about 1700. An example in its chapter on logic speaks of obedience “to the Queen”, which
+        would suit the reign of Anne (1702–1714).
+        <br><br>
+        The dialogues are in sixteen sections, in three columns: English, Latin and Greek. The first eleven are phrases for the
+        table, the schoolroom, a wedding, a walk, friendship and travel; in the twelfth a scholar takes leave of his master; the
+        last four are conversations between two friends. P. K. does not say where he found them. More than nine in ten of the
+        Latin lines, and nearly all the Greek, are in the <a href="/shirley/"><i>Introductorium</i> of James Shirley</a> (1656), from which the
+        last four dialogues come in shortened form. Many of the same phrases stood already in the
+        <a href="/posselius/">Greek and Latin colloquies of Johannes Posselius</a>. P. K. sorted the phrases by subject, which Shirley had not done.
+        <br><br>
+        After the dialogues come fifty-three rules of behavior and 225 English proverbs, each with Latin beside it. The Latin of
+        the proverbs is seldom a translation: it is a saying of the same kind, often from Plautus, Terence, Horace or
+        the <i>Adages</i> of Erasmus. “When Two Sundays come together” is answered by “when the nightingale runs out of song”.
+        <br><br>
+        The rest of the book is not given here: Latin verses in alphabetical order for the game of capping verses, short rules for
+        writing a colloquy, a theme, a letter or a speech, lists of terms of logic, rhetoric and the sciences, some fables of Aesop in the three languages, and
+        a page on the Greek alphabet.
+        <br><br>
+        The columns are here put in the order Latin, Greek, English. The English keeps its spelling. Letters or words in [ ] correct
+        misprints, and names in [ ] have been supplied. Phrases that run on from one number to the next have been joined. Long
+        marks have been added to the Latin, and the abbreviations and joined letters of the Greek type are written out.
+        <br><br>
+        Sources: the book itself (Google scan); the catalogue entry of the <a href="https://play.google.com/store/books/details?id=NiRlAAAAcAAJ"><i>Nomenclatura</i> of 1688</a> and of its
+        <a href="https://play.google.com/store/books/details?id=s_GwUfuI8sEC">twelfth edition</a> at Google Books. The Greek was read from the scan and
+        compared with Shirley and Posselius.
+      </div>
+      <div class="note">
+        <img src="/images/p-k.png" alt="Title page of The Scholar’s Instructor, London, about 1700" width="300">
+        <br>
+        The title page, cleaned of specks and pen marks.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

@@ -1,0 +1,89 @@
+---
+title: The Scholar’s Instructor - Title and Address to the Reader
+subtitle: "The second book for a young beginner"
+type: Colloquium
+author: P. K.
+collection: The Scholar’s Instructor
+topic:
+- Education
+difficulty: Easy
+sequence: '000a'
+character_count: 0
+permalink: /p-k/scholars-instructor-title/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/p-k/" class="navbar-item btn">P. K.</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="PK.01" lang="en">
+      The Scholar’s Instructor, In a Familiar Way of Speaking.
+    </div>
+
+    <div class="line-container" id="PK.02" lang="en">
+      Whereby the Young Beginner may speedily attain the Knowledge of the <i>English</i>, <i>Latin</i> and <i>Greek</i> Tongues; Gathered for the Use and Delight of Masters and Scholars:
+    </div>
+
+    <div class="line-container" id="PK.03" lang="en">
+      Containing,<br>I. Familiar Dialogues.<br>II. Rules of Civility and Behaviour towards GOD and Man.<br>III. Proverbial Sentences.<br>IV. Capping Verses.<br>V. The Way to make <i>Themes</i>, <i>Orations</i>, <i>Declamations</i>, <i>Epistles</i>, &amp;c.<br>VI. Terms of Art Used in <i>Logick</i> and <i>Rhetorick</i>.<br>VII. An Expositor of all Arts and Sciences.
+    </div>
+
+    <div class="line-container" id="PK.04" lang="en">
+      London: Printed for <i>George Conyers</i>, at the <i>Golden Ring</i> in <i>Little-Britain</i>, where is Sold <i>Nomenclatura Trilinguis</i>, a Vocabulary <i>English</i>, <i>Latin</i> and <i>Greek</i>, by <i>P. K.</i> and <i>R. C.</i> Recommended by divers Eminent School-masters. <i>Price</i> 1 s.
+    </div>
+
+    <div class="line-container" id="PK.05" lang="en">
+      Reader,<br>My Nomenclatura Trilinguis finding a kind Reception, encouraged the Publication of this Second Book; as the Nomenclatura or Word Book is proper for a young Beginner as a first, so this I think may be as proper for a Second: The first containing Words chiefly, this Second Sentences in Familiar Dialogues,<br>Yours, P. K.
+    </div>
+
+    <div class="note">
+      Parts I to III are given here.<br>Source: P. K., <i>The Scholar’s Instructor, In a Familiar Way of Speaking</i> (London: printed for George Conyers, about 1700), title page and p. 2.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

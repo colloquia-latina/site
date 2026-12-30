@@ -1,0 +1,133 @@
+---
+title: The Scholar’s Instructor - Sectiō VII
+subtitle: "Coloquies about Marriage"
+type: Colloquium
+author: P. K.
+collection: The Scholar’s Instructor
+topic:
+- Conversation
+- Family & Home
+difficulty: Easy
+sequence: '007'
+character_count: 0
+permalink: /p-k/scholars-instructor-7/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/p-k/" class="navbar-item btn">P. K.</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="PK.01">
+      <div class="line-character">1.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Perendiē ductūrus sum.</div>
+        <div class="line-right" lang="el">Ἣν μεταύριον γαμήσω.</div>
+        <div class="line-right" lang="en">I am to marry the next day after to morrow.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.02">
+      <div class="line-character">2.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quaenam est spōnsa?</div>
+        <div class="line-right" lang="el">Τίς δέ ἐστι νύμφη;</div>
+        <div class="line-right" lang="en">Who is your Bride?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.03">
+      <div class="line-character">3.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Dorothēa.</div>
+        <div class="line-right" lang="el">Δωροθέα.</div>
+        <div class="line-right" lang="en">Dorothy.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.04">
+      <div class="line-character">4–6.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Dē hāc tibi congrātulāmur, nam nōn sōlum pulchra est, sed bene etiam ēducāta, et ad cūranda negōtia domestica, bene īnstitūta.</div>
+        <div class="line-right" lang="el">Ταύτης σοι συγχαίρομεν, οὐ γὰρ μόνον καλή ἐστιν, ἀλλὰ καὶ εὖ τεθραμμένη, καὶ πρὸς τὸ οἰκουρῆσαι ἄριστα πεπαιδευμένη.</div>
+        <div class="line-right" lang="en">We wish you joy of her, for she is not only beautiful, but well bred, and instructed to be a good Housewife.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.05">
+      <div class="line-character">7.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ita aiunt.</div>
+        <div class="line-right" lang="el">Οὕτω λέγουσι.</div>
+        <div class="line-right" lang="en">So they say.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.06">
+      <div class="line-character">8.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ego nōvī certō.</div>
+        <div class="line-right" lang="el">Ἐγὼ ἀκριβῶς οἶδα.</div>
+        <div class="line-right" lang="en">I know it certainly.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.07">
+      <div class="line-character">9–10.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Sī mē amātis, vestrā praesentiā nūptiās meās cohonestētis.</div>
+        <div class="line-right" lang="el">Εἰ ἐμὲ ἀγαπᾶτε, τῇ ὑμετέρᾳ παρουσίᾳ τὸν γάμον μου κοσμῆτε.</div>
+        <div class="line-right" lang="en">If you love me, grace my Wedding with your Presence.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: P. K., <i>The Scholar’s Instructor, In a Familiar Way of Speaking</i> (London: printed for George Conyers, about 1700), p. 15.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
