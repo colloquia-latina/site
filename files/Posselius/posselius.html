@@ -1,0 +1,94 @@
+---
+title: Posselius
+type: Author
+permalink: /posselius/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Posselius'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Johannes Posselius the Elder (1528–1591) was a schoolmaster and Greek scholar of northern Germany. Born at Parchim in
+        Mecklenburg, he studied at Rostock from 1542 to 1545, and then taught at Wismar, at Burg on the island of Fehmarn and,
+        from 1550, in a school at Rostock. He became master of arts in 1552, had charge of a house of students in the university from
+        1553, and was twice rector of the university (1566 and 1569). He was professor of Greek there; the year in which he got the chair is
+        not certain. Calls to Bremen, Hamburg and Lübeck he refused. In 1568–69 he went to Austria with the theologian David
+        Chytraeus. He died at Rostock on 15 August 1591.
+        <br><br>
+        His books were made for teaching Greek: a Greek syntax (1565), often reprinted, an edition of Pindar’s
+        Olympian odes (1586), and a book of Greek conversation. His son of the same name (1565–1623) held the chair of Greek after him, and library
+        catalogues do not agree which of the two made the colloquies. The dedication is dated 1588, when the father was still
+        teaching and the son was about twenty-three.
+        <br><br>
+        The <i>Familiarium colloquiorum libellus</i> has Greek on the left page and Latin on the right. The first part gives
+        phrases for school, table, play, visits, travel and the sick-bed; several of the later pieces are true dialogues. After
+        them come a dialogue on how to study, and a speech in Latin on learning and teaching the two languages. The book was
+        printed in Germany and in England for more than half a century, and an English version, made word for word by Edmund Reeve, came out in
+        London in 1623. James Shirley took much of his <a href="/shirley/">Introductorium</a> (1656) from it, or from a book very close to it.
+        <br><br>
+        The text is that of the printing of 1601. The numbers of the colloquies are not in the book. Phrases which the book prints
+        one under the other with a brace are given on one line, as (prandium / coena). Speakers marked in the book by an initial
+        are named in full. Letters or words in [ ] correct misprints or fill places which cannot be read. Long marks have been
+        added to the Latin; the joined letters and abbreviations of the Greek type are written out.
+        <br><br>
+        Sources: the book itself (Google scan);
+        <a href="https://www.deutsche-biographie.de/sfz97005.html">Allgemeine Deutsche Biographie</a>;
+        <a href="https://archive.org/details/numbered_posselius"><i>Familiārium colloquium Graecē et Latīnē libellus, ēditiō cum
+        macrīs</i></a>, typed from the London printing of 1656 by Diana with corrections by Beduerus (CC BY 4.0), with which text and long
+        marks were compared and from which the words blotted out in colloquy XXIV are taken; Edmund Reeve’s version of 1623 as typed by the
+        Text Creation Partnership, used to check the Latin speech.
+      </div>
+      <div class="note">
+        <img src="/images/posselius.png" alt="Title page of Posselius’s Familiarium colloquiorum libellus, Wittenberg 1601" width="271">
+        <br>
+        The title page of the 1601 printing, with a library stamp and notes in an old hand.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
