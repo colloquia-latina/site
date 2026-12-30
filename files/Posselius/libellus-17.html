@@ -1,0 +1,125 @@
+---
+title: Familiarium Colloquiorum Libellus - XVII. Mandandī ac pollicendī fōrmulae
+subtitle: "Asking a favour and making a promise"
+type: Colloquium
+author: Posselius
+collection: Familiarium Colloquiorum Libellus
+topic:
+- Conversation
+difficulty: Easy
+sequence: '017'
+character_count: 0
+permalink: /posselius/colloquium-17/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/posselius/" class="navbar-item btn">Posselius</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Posselius.01">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la"><i>Mandandī ac pollicendī fōrmulae.</i></div>
+        <div class="line-right" lang="el"><i>Παραδε[ίγ]ματα τοῦ προστάττειν καὶ ὑπισχνεῖσθαι.</i></div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Posselius.02">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quaesō, ut haec rēs tibi cordī sit.</div>
+        <div class="line-right" lang="el">Δέομαί σου, τοῦτο τὸ πρᾶγμά σοι μέλειν.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Posselius.03">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Etiam atque etiam rogō, ut hoc negōtium tibi cūrae sit.</div>
+        <div class="line-right" lang="el">Ἀξιῶ σε ὡς δύναμαι μάλιστα τούτου τοῦ πράγματος φροντίζειν.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Posselius.04">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Sī mē amās, hoc efficiēs fidēliter et dīligenter.</div>
+        <div class="line-right" lang="el">Εἰ ἐμὲ ἀγαπᾷς, τοῦτο ἐπιτελέσεις πιστῶς καὶ ἐπιμελῶς.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Posselius.05">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ego tibi hoc effectum reddam, et quidem propediem.</div>
+        <div class="line-right" lang="el">Ἐγώ σοι τοῦτο ἐξεργάσομαι, καὶ μὲν ὡς ὅτι τάχιστα.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Posselius.06">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ēventum praestāre nōn possum, illud polliceor, mihi nec fidem, nec studium dēfutūrum.</div>
+        <div class="line-right" lang="el">Τὸ ἐκβὰν οὐ δύναμαι κατεργάζεσθαι, τοῦτο ὑπισχνοῦμαι, ἐμοὶ οὐδὲ πίστιν οὐδὲ σπουδὴν ἐπιλείψειν.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Posselius.07">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ōrātiōne nihil polliceor, sed rē praestābō quicquid est amīcī sincērī, et ex animō benevolentis.</div>
+        <div class="line-right" lang="el">Τῷ λόγῳ οὐδὲν ὑπισχνοῦμαι, ἀλλὰ τῷ ἔργῳ διαπράξομαι πᾶν, ὅ τι ἐστὶ φίλου γνησίου, καὶ παντὶ θυμῷ εὔνου.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: Johannes Posselius, <i>Οἰκείων διαλόγων βιβλίον ἑλληνιστί. Familiarium colloquiorum libellus Graece et Latine</i> (Wittenberg: Crato’s press for Zacharias Schürer, 1601).
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
