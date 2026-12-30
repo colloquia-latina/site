@@ -1,0 +1,126 @@
+---
+title: Latinum Ydeoma - Colloquium 5
+subtitle: "A pupil asks leave to move to another school"
+type: Colloquium
+author: Hündern
+collection: Latinum Ydeoma
+topic:
+- School
+- Travel
+difficulty: Moderate
+sequence: '005'
+character_count: 2
+permalink: /huendern/colloquium-5/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/huendern/" class="navbar-item btn">Hündern</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Scholāris, Magister
+    </div>
+
+    <div class="line-container" id="Huendern.01">
+      <i>Capitulum secundum dē modō petendī favōrem recessūs. Loquitur scholāris cum magistrō.</i>
+    </div>
+
+    <div class="line-container" id="Huendern.02">
+      <div class="line-character">Scholāris</div>
+      Vīsum est parentibus meīs, colende magister, tempus ut mē ad alia loca recipiam studiī grātiā. Quārē clēmentiam vestram ōrō ut fīat favōre vestrae dignitātis.
+    </div>
+
+    <div class="line-container" id="Huendern.03">
+      <div class="line-character">Magister</div>
+      Numquid alicuius reī molestia tē indūxit ut amplius nōbīscum esse recūsēs?
+    </div>
+
+    <div class="line-container" id="Huendern.04">
+      <div class="line-character">Scholāris</div>
+      Praeceptum genitōris meī potissima est occāsiō, cui ut oboediam necesse est.
+    </div>
+
+    <div class="line-container" id="Huendern.05">
+      <div class="line-character">Magister</div>
+      Quōrsum tē pater dīrigit?
+    </div>
+
+    <div class="line-container" id="Huendern.06">
+      <div class="line-character">Scholāris</div>
+      Wratislaviam, colende magister.
+    </div>
+
+    <div class="line-container" id="Huendern.07">
+      <div class="line-character">Magister</div>
+      Sōlus ībis illāc?
+    </div>
+
+    <div class="line-container" id="Huendern.08">
+      <div class="line-character">Scholāris</div>
+      Nōn, sed cum cīvibus nostrīs, quī modo [nūndinārum] grātiā illāc [proficīscuntur].
+    </div>
+
+    <div class="line-container" id="Huendern.09">
+      <div class="line-character">Magister</div>
+      Vāde in pāce, et sī quid vel praeceptōribus tuīs vel aliīs dēbēs, solūtiōnem benivolam prōcūrātō.
+    </div>
+
+    <div class="line-container" id="Huendern.10">
+      <div class="line-character">Scholāris</div>
+      Faciam, optime magister, ut dīcitis, et mē vestrīs dēvoveō mandātīs.
+    </div>
+
+    <div class="note">
+      A word in square brackets corrects a misprint in the book or supplies a missing word. Medieval spellings have been put into the usual form.
+      <br>
+      Source: Andreas Hündern, <i>Latinum ydeoma</i> (Wrocław: Conrad Baumgarten, about 1503).
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

@@ -1,0 +1,91 @@
+---
+title: Hündern
+type: Author
+permalink: /huendern/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Hündern'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Andreas Hündern (also written Hundern, Hundorn or Huendern) was a schoolmaster and clerk from Silesia. He was born about 1465;
+        his father Gregor was a tanner in Wrocław (Breslau). He entered the university of Kraków in 1480, moved to Erfurt in
+        1482, became master of arts there in 1487 and was still teaching at Erfurt in 1491. After that he seems to have been a
+        schoolmaster. From 1494 he was clerk of the town and of its court at Löwenberg (Lwówek Śląski), and from April
+        1497 clerk of the court in Wrocław, where his handwriting can be followed in the records until about 1506. The year of
+        his death is not known.
+        <br><br>
+        Besides this book he wrote a guide to letter-writing, the <i>Ars epistolandi nova</i>, printed at Erfurt in the 1490s, and
+        a long letter in verse (1487) to the poet Hinrich Boger.
+        <br><br>
+        The <i>Latinum ydeoma</i> (“Latin conversation”) is a small book of sixteen printed pages. It was written about 1493 and printed about 1503. The model was
+        the books of the same name by Paulus Niavis (Paul Schneevogel), who began this kind of school dialogue in the 1480s; Hündern is
+        his first known follower, and <a href="/corvinus/">Laurentius Corvinus</a>, another Silesian, came soon after. In
+        the prologue Hündern complains that boys learn grammar for ten years and still cannot ask in Latin for leave to go out. So he
+        puts into Latin what they say every day: asking to be admitted to the school or to leave it, greetings and
+        invitations, excuses for staying away, sharing breakfast, fear of the examination, marbles and spinning tops.
+        <br><br>
+        The text was read from the scan of the copy in Ghent. The print uses many abbreviations, which are written out here. Medieval spellings
+        have been put into the usual form (scolaris has become scholāris, nunctius nūntius), long marks and most of the punctuation have been
+        added, and the colloquies have been numbered, which they are not in the book. Words in [ ] correct misprints or supply a
+        missing word.
+        <br><br>
+        Sources: the book itself (Google scan);
+        <a href="https://de.wikipedia.org/wiki/Andreas_H%C3%BCndern">Wikipedia (in German)</a>, which rests on Franz Josef Worstbrock and Oliver Humberg;
+        the summary of Oliver Humberg’s critical edition, <a href="https://doi.org/10.36191/mjb/2023-58-1-5">“Das <i>Latinum Ydeoma</i> des Schlesiers Andreas
+        Hündern”</a>, <i>Mittellateinisches Jahrbuch</i> 58 (2023), pp. 58–107. That edition was not available when this text was made.
+      </div>
+      <div class="note">
+        <img src="/images/huendern.png" alt="First page of Hündern’s Latinum ydeoma, Wrocław, about 1503" width="380">
+        <br>
+        The top of the first page. The book has no separate title page.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

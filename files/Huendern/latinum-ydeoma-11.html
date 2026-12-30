@@ -1,0 +1,137 @@
+---
+title: Latinum Ydeoma - Colloquium 11
+subtitle: "Off to the university at Kraków"
+type: Colloquium
+author: Hündern
+collection: Latinum Ydeoma
+topic:
+- School
+- Travel
+- Education
+difficulty: Moderate
+sequence: '011'
+character_count: 2
+permalink: /huendern/colloquium-11/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/huendern/" class="navbar-item btn">Hündern</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Scholāris, Magister
+    </div>
+
+    <div class="line-container" id="Huendern.01">
+      <i>Alia collocūtiō scholāris cum magistrō.</i>
+    </div>
+
+    <div class="line-container" id="Huendern.02">
+      <div class="line-character">Scholāris</div>
+      Placuit, optime magister, parentibus meīs ut mē ad ūniversālia studia recipiam. Quārē vōbīs grātiās agō quam amplissimās, quod mē tam diū īnstitūtiōnibus vestrīs suāvissimīs nōn estis dēdignātus manūdūcere. Obsecrōque ut ad hoc cōnsēnsus vester accēdat.
+    </div>
+
+    <div class="line-container" id="Huendern.03">
+      <div class="line-character">Magister</div>
+      Cuius cōnsiliō id agitur?
+    </div>
+
+    <div class="line-container" id="Huendern.04">
+      <div class="line-character">Scholāris</div>
+      Amīcōrum meōrum et praecipuē cuiusdam sacerdōtis, patruēlis meī, quī nōn sōlum cōnsiliō, vērum etiam auxiliīs ad hanc rem cooperātus est.
+    </div>
+
+    <div class="line-container" id="Huendern.05">
+      <div class="line-character">Magister</div>
+      Bene facit presbyter ille. Quam ūniversitātem īnstituistī subintrāre?
+    </div>
+
+    <div class="line-container" id="Huendern.06">
+      <div class="line-character">Scholāris</div>
+      Cracoviēnsem, colende magister, ex cōnsiliō eiusdem sacerdōtis.
+    </div>
+
+    <div class="line-container" id="Huendern.07">
+      <div class="line-character">Magister</div>
+      Quamcumque ingressus fueris, hoc maximē cūrā, ut pecūniās et tempus nōn cōnsūmpsisse grātīs videāris. Nam gymnasia et bonōs et malōs ēnūtriunt. Maximē autem volō ut tē meliōribus adiungās, tum praeceptōribus tum sociīs, quae via rēctissima est ad disciplīnās capessendās.
+    </div>
+
+    <div class="line-container" id="Huendern.08">
+      <div class="line-character">Scholāris</div>
+      Ūtar in eā rē vestrīs manūductiōnibus, quās semper expertus sum suāvissimās.
+    </div>
+
+    <div class="line-container" id="Huendern.09">
+      <div class="line-character">Magister</div>
+      Cum quō profectūrus es?
+    </div>
+
+    <div class="line-container" id="Huendern.10">
+      <div class="line-character">Scholāris</div>
+      Cum mercātōribus nostrīs.
+    </div>
+
+    <div class="line-container" id="Huendern.11">
+      <div class="line-character">Magister</div>
+      Vāde et cūrā ut doctior redeās quam abīvistī.
+    </div>
+
+    <div class="line-container" id="Huendern.12">
+      <div class="line-character">Scholāris</div>
+      Cōnābor sēdulō, optime magister.
+    </div>
+
+    <div class="note">
+      A word in square brackets corrects a misprint in the book or supplies a missing word. Medieval spellings have been put into the usual form.
+      <br>
+      Source: Andreas Hündern, <i>Latinum ydeoma</i> (Wrocław: Conrad Baumgarten, about 1503).
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

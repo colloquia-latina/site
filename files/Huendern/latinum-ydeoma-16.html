@@ -1,0 +1,83 @@
+---
+title: Latinum Ydeoma - Colloquium 16
+subtitle: "Handing out the week’s duties"
+type: Colloquium
+author: Hündern
+collection: Latinum Ydeoma
+topic:
+- School
+difficulty: Moderate
+sequence: '016'
+character_count: 0
+permalink: /huendern/colloquium-16/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/huendern/" class="navbar-item btn">Hündern</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Huendern.01">
+      <i>Aliud.</i>
+    </div>
+
+    <div class="line-container" id="Huendern.02">
+      Neque hoc omittendum est, praesertim cum frequenter ūsū venit, ut, cum scholārēs sāturnī diē fīnītīs vesperīs dīmittuntur, antequam exeunt, officia quaedam, quibus hebdomadātim nōnnūllī scholārium [praesident], aliīs obsignāre solitī sunt. In quā rē adeō rudēs scholārēs nostrī hāctenus inventī sunt, ut etiam mīrum sit et pudōre dignum in rē tam facilī ac modicā eōs tantum oberrāre. Quāpropter, ut in cēterīs fēcimus, in hōc quoque eōrundem ignōrantiae, quantum in nōbīs est, succurrimus. Hīs ergō verbīs vel similibus eā rē barbarōrum mōre dīmissō ūtentur.
+    </div>
+
+    <div class="line-container" id="Huendern.03">
+      [Custōdiam] virgārum Iōannī dē Nissā in futūrum committō. Officium praeparandī virgās obsignō Andreae Zcymmerman et Allexandrō Eschken sociīs. [Custōdiam] librōrum cantālium habēbunt Ipolitus Bombergk et Bartholomaeus Wilhelm. Ad prīmum chorum praesignātōrem cōnstituō Martīnum Fideler. In secundō praenūntiet versūs cantandōs Balthazar Zcegk. Collectārium futūrae hebdomadae ēligō Bonifācium Womrode. Collēctam in futūrum leget Iōhannēs Schroter. Temptāte ergō officia vestra dīligenter.
+    </div>
+
+    <div class="note">
+      A word in square brackets corrects a misprint in the book or supplies a missing word. Medieval spellings have been put into the usual form.
+      <br>
+      Source: Andreas Hündern, <i>Latinum ydeoma</i> (Wrocław: Conrad Baumgarten, about 1503).
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
