@@ -1,0 +1,150 @@
+---
+title: Childrens Talk - Colloquy 22
+subtitle: "Michael the Master, and Nychasius the Boy"
+type: Colloquium
+author: Hoole
+collection: Childrens Talk
+topic:
+- School
+- Conversation
+difficulty: Easy
+sequence: '023'
+character_count: 0
+permalink: /hoole/childrens-talk-22/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/hoole/" class="navbar-item btn">Hoole</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Hoole.01">
+      <div class="line-character">Michael.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Men’ quaeris, Nichasius?</div>
+        <div class="line-right" lang="en">Do you enquire for me, Nychasius?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.02">
+      <div class="line-character">Nychasius.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Etiam venerande praeceptor.</div>
+        <div class="line-right" lang="en">Yes, reverend Master.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.03">
+      <div class="line-character">Michael.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quid affers mihi?</div>
+        <div class="line-right" lang="en">What do you bring me?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.04">
+      <div class="line-character">Nychasius.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Equidem nihil afferō.</div>
+        <div class="line-right" lang="en">Truly I bring nothing.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.05">
+      <div class="line-character">Michael.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quid ais igitur?</div>
+        <div class="line-right" lang="en">What do you say then?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.06">
+      <div class="line-character">Nychasius.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Adolēscēns quīdam tē expectat domī: Sī nōn est molestum, is tē cupit convenīre.</div>
+        <div class="line-right" lang="en">A Youth tarries for you at home: If it be no trouble to you, he desires to speak with you.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.07">
+      <div class="line-character">Michael.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Nōn tū mihi potes expedīre, quid nōs velit?</div>
+        <div class="line-right" lang="en">Cannot you resolve me what he would with me?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.08">
+      <div class="line-character">Nychasius.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Minimē. Habet quid sub veste, quod affert tibi.</div>
+        <div class="line-right" lang="en">No. He hath something under his Cloaths, which he brings you.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.09">
+      <div class="line-character">Michael.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Praecurre, et dīc mē cōnfestim affore.</div>
+        <div class="line-right" lang="en">Run before, and tell him I will be with him presently.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.10">
+      <div class="line-character">Nychasius.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Abeō.</div>
+        <div class="line-right" lang="en">I am gone.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: Charles Hoole, <i>Childrens Talk, English &amp; Latin</i> (London: Printed for the Company of Stationers, 1697), p. 59.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

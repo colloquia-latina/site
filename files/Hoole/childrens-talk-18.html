@@ -1,0 +1,142 @@
+---
+title: Childrens Talk - Colloquy 18
+subtitle: "Arnold the Master, Bernard the Scholar"
+type: Colloquium
+author: Hoole
+collection: Childrens Talk
+topic:
+- School
+- Games
+difficulty: Easy
+sequence: '018'
+character_count: 0
+permalink: /hoole/childrens-talk-18/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/hoole/" class="navbar-item btn">Hoole</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Hoole.01">
+      <div class="line-character">Arnoldus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ecquis inter vōs est lūdendī cupidus?</div>
+        <div class="line-right" lang="en">Is there any among you that hath a good mind to play?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.02">
+      <div class="line-character">Bernardus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ūniversī hercle id cupimus.</div>
+        <div class="line-right" lang="en">We all of us indeed desire that.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.03">
+      <div class="line-character">Arnoldus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quid dabitis mihi sī vōbīs faciam lūdendī cōpiam.</div>
+        <div class="line-right" lang="en">What will you give me if I grant you leave to play?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.04">
+      <div class="line-character">Bernardus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Omnēs amābimus tē plūrimum.</div>
+        <div class="line-right" lang="en">We will all love you most dearly.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.05">
+      <div class="line-character">Arnoldus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quā in rē dēclārābitis istum amōrem?</div>
+        <div class="line-right" lang="en">In what will you shew that love?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.06">
+      <div class="line-character">Bernardus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Obtemperābimus tuīs preceptīs usque. Nunquam offendēmus: summam operam impendēmus in studendō.</div>
+        <div class="line-right" lang="en">We will constantly obey your commands. We will never displease you; we will ply our books as fast as we can.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.07">
+      <div class="line-character">Arnoldus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Sī fefelleritis, quam poenam irrogābō?</div>
+        <div class="line-right" lang="en">What punishment shall I inflict upon you, in case you deceive me?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.08">
+      <div class="line-character">Bernardus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quamvīs poenam irrogātō, aut nōs hīc perpetuō deinceps, tanquam maleficōs, dētinētō vinctōs in hoc carcere.</div>
+        <div class="line-right" lang="en">Impose what punishment you will, or keep us here perpetually hereafter bound in this prison, like a company of Malefactors.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.09">
+      <div class="line-character">Arnoldus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Sententiae vestrae accēdō, placet conditiō. Lūdite ūniversī; sed honestē.</div>
+        <div class="line-right" lang="en">I yield to what you say I like the motion. Play all; but so as to behave your selves civilly.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: Charles Hoole, <i>Childrens Talk, English &amp; Latin</i> (London: Printed for the Company of Stationers, 1697), pp. 48–49.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
