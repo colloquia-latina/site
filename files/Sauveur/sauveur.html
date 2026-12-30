@@ -1,0 +1,90 @@
+---
+title: Sauveur
+type: Author
+permalink: /sauveur/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Sauveur'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Lambert Sauveur was a French teacher of languages who emigrated to the United States. He was born in 1826; library
+        catalogues give 1907 as the year of his death, but 1911 is also found. He opened a language school in Boston, and
+        in 1877 founded the summer Normal School of Languages at Amherst College. He directed it until 1883, and again from
+        1895.
+        <br><br>
+        He was one of the first in America to teach by what was called the Natural Method: the teacher speaks only the new
+        language from the first lesson, and grammar comes last. He explained it in <i>Causeries avec mes élèves</i> and in his
+        <i>Introduction to the Teaching of Living Languages without Grammar or Dictionary</i>, both of 1874.
+        <br><br>
+        <i>Talks with Caesar</i> (New York, 1878) does the same for Latin. Sauveur takes a sentence or two of the
+        <i>Gallic War</i> at a time and talks them over with the class, in short statements, questions and answers, and
+        nearly always in Caesar’s own words. The talks begin with “Gallia est divisa” and end, twenty chapters later, among
+        subjunctives and reported speech. E. A. Fay, of the National Deaf-Mute College in Washington, read the proofs.
+        <br><br>
+        The preface and all twenty chapters of talks are given here. The rest of the book is not: it has the plain text of
+        four books of Caesar, a translation of the first, some notes on it, and tables of grammar.
+        <br><br>
+        Sources: the book itself (<a href="https://archive.org/details/talkswithcaesard00newy">Internet Archive</a>);
+        <a href="https://consecratedeminence.wordpress.amherst.edu/2014/08/15/summer-school-no-longer-a-fad">Amherst College
+        Archives</a>;
+        <a href="https://assets.cambridge.org/97811084/08462/excerpt/9781108408462_excerpt.pdf">Cambridge University
+        Press</a> (on the Natural Method);
+        <a href="https://www.academia.edu/122904667/Living_Latin_1880_c_2000_ideology_and_identity_PhD_Thesis_"><i>Living
+        Latin (1880 – c. 2000)</i></a>.
+      </div>
+      <div class="note">
+        <img src="/images/sauveur.png" alt="Title page of Sauveur’s Talks with Caesar, New York 1878" width="271">
+        <br>
+        The title page of the 1878 edition, from the copy in the Library of Congress. Image:
+        <a href="https://archive.org/details/talkswithcaesard00newy">Internet Archive</a>.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
