@@ -1,0 +1,114 @@
+---
+title: The Scholar’s Instructor - Sectiō XV
+subtitle: "Coloquies about News, between James and John"
+type: Colloquium
+author: P. K.
+collection: The Scholar’s Instructor
+topic:
+- Conversation
+difficulty: Easy
+sequence: '015'
+character_count: 0
+permalink: /p-k/scholars-instructor-15/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/p-k/" class="navbar-item btn">P. K.</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="PK.01">
+      <div class="line-character"></div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la"><i>Iacōbus et Iōannēs.</i></div>
+        <div class="line-right" lang="el"><i>Ἰάκωβος, καὶ Ἰωάννης.</i></div>
+        <div class="line-right" lang="en"><i>James, and John.</i></div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.02">
+      <div class="line-character">Iacōbus</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Nihil novī ā nostrīs portās?</div>
+        <div class="line-right" lang="el">Οὐδὲν καινὸν παρὰ τῶν ἡμετέρων φέρεις;</div>
+        <div class="line-right" lang="en">No News from our Friends?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.03">
+      <div class="line-character">Iōannēs</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Nihil habeō praeter ea quae iactantur, in tōnstrīnīs, in vehiculīs, et in nāvibus.</div>
+        <div class="line-right" lang="el">Οὐδὲν ἔχω, πλὴν ὅ,τι θρυλλεῖται, ἐν τοῖς κουρείοις, ἐν ἁμάξαις, καὶ ἐν νηυσί.</div>
+        <div class="line-right" lang="en">I have no other than what is talked of, at the Barbers, at the Carriers, and a Ship-board.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.04">
+      <div class="line-character">Iacōbus</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ubi mīlitēs dominantur, ibi nec sacrīs templīs nec Mūsīs parcitur.</div>
+        <div class="line-right" lang="el">Ὅπου οἱ στρατιῶται κυριεύουσιν, ἐκεῖ οὐδὲ τῶν ἁγίων ἱερῶν, οὐδὲ Μουσῶν φείδονται.</div>
+        <div class="line-right" lang="en">Where Soldiers bear the Sway, there is no sparing Churches nor Learning.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="PK.05">
+      <div class="line-character">Iōannēs</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Rēctē igitur Xenophōn et sapienter dīxit, pāx vidētur hominibus esse magnum bonum, bellum vērō maximum malum. Sed nōn tē morābor diūtius. Aliās plūribus colloquēmur, quandō erit utrīque commodum. Nunc aliō mē vocant negōtia quaedam.</div>
+        <div class="line-right" lang="el">Ὀρθῶς οὖν καὶ σοφῶς λέγων Ξενοφῶν φησὶ, εἰρήνη δοκεῖ μέγα ἀγαθὸν τοῖς ἀνθρώποις, πόλεμος δὲ μέγιστον [κ]ακόν. Ἀλλὰ οὐ καθέξω σε πλείονα χρόνον. Ἐν ἑτέροις καιροῖς διὰ πλειόνων ποιησόμεθα τὴν συνουσίαν, ὁπότε ἑκατέρῳ ἔσται ἐπιτήδειον. Νῦν ἄλλοσέ με καλεῖ πράγματά τινα.</div>
+        <div class="line-right" lang="en">Therefore Xenophon said well and wisely, men account Peace a very good thing, but War the greatest Unhappiness. But I will detain thee no longer. We will talk more another time, when it shall be convenient for both. Now some Business calls me to another place.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: P. K., <i>The Scholar’s Instructor, In a Familiar Way of Speaking</i> (London: printed for George Conyers, about 1700), pp. 29–30.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
