@@ -1,0 +1,82 @@
+---
+title: Elsaesser
+type: Author
+permalink: /elsaesser/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Elsaesser'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Thomas Elsaesser (1844–1917) was a Benedictine monk of the abbey of Maredsous in Belgium.
+        <br><br>
+        His <i>Ars Latine loquendi</i>, headed “Nos in schola Latine loquimur”, first came out in 1906. In the preface he
+        says why he wrote it: boys taught for years by good masters could still hardly put an everyday sentence into Latin,
+        for want of practice. He had met the trouble himself as a boy, and for years copied out words and phrases from old
+        and recent authors until they made a book. A second edition, corrected and enlarged, followed in 1909. He also wrote
+        a Latin grammar in dialogue, <i>Linguam discito lingua</i> (Roulers, 1910).
+        <br><br>
+        The book has seventy-five chapters, nearly all in the form of talk between a master and his class: on coming late,
+        excuses, paper, pen and ink, laughing, greetings, and much else. Again and again a speaker gives several ways of
+        saying the same thing, with the French beside them.
+        <br><br>
+        The text follows the second edition. The two prefaces and all seventy-five chapters are here.
+        <br><br>
+        Sources: the title page and prefaces of the book itself;
+        <a href="https://la.wikisource.org/wiki/Scriptor:Thomas_Elsaesser">Vicifons</a>, the Latin Wikisource (his dates).
+      </div>
+      <div class="note">
+        <img src="/images/elsaesser.png" alt="Title page of Elsaesser’s Ars Latine loquendi, 1909" width="271">
+        <br>
+        From the title page of the second edition, 1909. Image: Institute of Literary Research of the Polish Academy of
+        Sciences, through <a href="https://rcin.org.pl/">RCIN</a>.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

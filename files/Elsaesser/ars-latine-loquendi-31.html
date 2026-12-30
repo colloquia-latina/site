@@ -1,0 +1,114 @@
+---
+title: Ars Latīnē Loquendī - Colloquium Trīcēsimum Prīmum
+subtitle: "Dē verbō mīrandī"
+type: Colloquium
+author: Elsaesser
+collection: Ars Latine Loquendi
+topic:
+- Conversation
+- Friendship
+difficulty: Moderate
+sequence: '031'
+character_count: 2
+permalink: /elsaesser/ars-latine-loquendi-31/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/elsaesser/" class="navbar-item btn">Elsaesser</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Carolus, Hugō
+    </div>
+
+    <div class="line-container" id="Carolus.01">
+      <div class="line-character">Carolus</div>
+      Mīrārī satis aciem ingeniī et animī tranquillitātem tuam, Hugō, nōn queō.<br />
+      Mīrē quam celeriter percipis.<br />
+      Permīrum mihi vidētur tē rēs vel difficillimās tam celeriter (sine negōtiō) comprehendere (intelligere).<br />
+      Ā magistrō interrogātus nunquam nōn habēs quid respondeās.<br />
+      Mīrum (mīrandum) in modum semper respondēs.<br />
+      Et quid memoria tua mīrius?<br />
+      Omnēs admīrantur bonae fideī memoriam tuam.<br />
+      Mē saepius stupidum tenet tenāx memoria tua.<br />
+      Memoria bona (firma), industria et labōris patientia (<i lang="fr">persévérance</i>) tua sunt mīrābilēs, (mīrandae, mīrificae, admīrābilēs).<br />
+      Ingenium tuum in maximā apud omnēs admīrātiōne est (habet admīrātiōnem, movet admīrātiōnem, admīrātiōne afficit).<br />
+      Mīrum est quantum prōfēcistī.<br />
+      Nōn erit mīrandum, sī quandō ad honōrēs ascendēs.<br />
+      Mīrum nī posterius amplissimōs (altissimōs) dignitātis gradūs cōnsequeris (adipīscēris — <i lang="fr">parvenir aux dignités</i>).<br />
+      Dēmīror, sī unquam puer ingeniō (<i lang="fr">intelligence</i>) praestantior in hāc scholā fuit.<br />
+      Ēmīror autem (<i lang="fr">mais je vois avec étonnement</i>) — nōlī, quaesō, hoc graviter ferre — quod successū ēlātus condiscipulōs dēspicere coepistī. Quid respondēs?<a href="#footnote.a"><sup>(*)</sup></a>
+    </div>
+
+    <div class="line-container" id="Hugo.02">
+      <div class="line-character">Hugō</div>
+      Iūcundē facis, Carole, quod tam honōrificīs verbīs mē prōsequeris (summō honōrī mihi dūcō, quod), sed mīror, unde colligās mē esse ēlātum.<br />
+      Mīror, unde tāle quid in mentem tibi vēnerit.<br />
+      Mīror, quis istud tibi inculcāverit (<i lang="fr">mettre dans la tête</i>).<br />
+      Mīror, unde eiusmodī suspīciō nāta sit.<br />
+      Mīror, quamobrem (quā dē causā) mōrēs meōs mūtāverim.<br />
+      Mīror, sī quis dēspectus meī vel ūnum poterit exemplum prōferre.<br />
+      Mīror praecipuē, sī unquam tibi ipsī occāsiōnem querendī praebuī.<br />
+      Nūlla unquam inter nōs querimōnia intercessit (<i lang="fr">avoir une raison de nous plaindre l’un de l’autre</i>).<br />
+      Plānē nōn dubitēs velim, quīn sim ēlātus (persuāsissimum tibi sit velim mē nōn esse ēlātum), namque penitus īnsidet in animō meō illud Apostolī: “Ego plantāvī, Apollō rigāvit, Deus autem incrēmentum dedit.”
+    </div>
+
+    <div class="footnote">
+      <b>Notae</b>
+      <div id="footnote.a"><a href="#Carolus.01">(*)</a> Adverte “<i>Mīrārī</i>[”] saepius idem significat ac: “<i lang="fr">je suis curieux de savoir</i>.”</div>
+    </div>
+
+    <div class="note">
+      French in italics is the author’s own explanation of the Latin before it.<br />
+      The book gives the speakers by initials. The names are filled out from the dialogue itself.<br />
+      Source: Thomas Elsaesser, <i>Ars Latine loquendi</i>, 2nd edition (Roulers and Brussels: Jules de Meester, 1909), pp. 161–163.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
