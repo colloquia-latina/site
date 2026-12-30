@@ -1,0 +1,82 @@
+---
+title: Aegidius 1 - Epistula Summontiī
+subtitle: "Summontius sends the dialogue to Aegidius"
+type: Colloquium
+author: Pontano
+collection: Aegidius
+topic:
+- Education
+- Conversation
+difficulty: Challenging
+sequence: '301'
+character_count: 0
+permalink: /pontano/aegidius-1/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/pontano/" class="navbar-item btn">Pontano</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Summontius
+    </div>
+
+    <div class="line-container" id="Summontius.01">
+      <div class="line-character">Summontius</div>
+      Nōminis tuī clāritūdō ea est Aegidī pater, ut Pontānī fāmae nōn parum cōnsultum īrī videam, sī dialogus, quem ille tibi īnscrīpsit, venīre iam incipiat in manūs hominum. Tantum vērō abest, ut ob hanc ēditiōnem mihi fortasse quicquam dēbeās, ut etiam iūre coāctus rem tibi tuam videar reddidisse. Accipe igitur mē ministrō, Pontānī tuī mūnus, et tē ipsum in illīus quasi speculō dīcentem intuēre, Quodque facis, prōpāgāre mē nōmen illīus cōnantem adiuvā singulārī ēloquentiā tuā, quā Chrīstiāne mī Cicerō animus hominum dominārīs. Ut intellegant per tē omnēs, quantus vir fuerit Ioviānus Pontānus, sīquī sunt, quōs praeclāra ipsius opera, aut nōn dum vīsa, aut forte parum cognita nōn moveant. Hoc melius facere quam tū, nēmō potest. Nam cum ēloquentium longē sīs religiōsissimus, id etiam fēlīcitāte ingeniī cōnsecūtus es, ut et religiōsōrum omnium, quōscunque haec tulit aetās, idem facile sīs ēloquentissimus. Valē.
+    </div>
+
+    <div class="note">
+      Aegidius is the Augustinian friar and preacher Giles of Viterbo. Summontius is Pietro Summonte, who published the dialogue after Pontano’s death.<br />The page title is ours.<br />
+      Square brackets mark a letter or word corrected or supplied.<br />
+      Source: Giovanni Pontano, <i>Aegidius</i>, in the volume of his prose works printed by Aldus’s heirs (Venice, April 1519), fol. 154v.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
