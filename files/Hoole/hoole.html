@@ -1,0 +1,96 @@
+---
+title: Hoole
+type: Author
+permalink: /hoole/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Hoole'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        Charles Hoole (1610–1667) was an English schoolmaster, clergyman and writer of schoolbooks. Born at Wakefield in
+        Yorkshire, he went to the free school there and then to Lincoln College, Oxford (B.A. 1634, M.A. 1636). Through his
+        kinsman Robert Sanderson he became master of the free school at Rotherham. In 1642 he was made rector of Great Ponton in
+        Lincolnshire, but Parliament took the living from him in the Civil War, and he moved to London and kept a private
+        school near Aldersgate Street. After the Restoration Sanderson, by then bishop of Lincoln, made him his chaplain. He
+        was rector of Stock in Essex from December 1660 until his death there on 7 March 1667.
+        <br><br>
+        Hoole put many of the usual schoolbooks into English beside the Latin, among them the colloquies of Corderius (1657)
+        and the <i>Orbis Pictus</i> of Comenius (1659). His own <i>New Discovery of the Old Art of Teaching School</i> (1660)
+        describes how an English school of his day was run.
+        <br><br>
+        The Latin of <i>Childrens Talk</i> is not his. It is the <i>Pueriles confabulatiunculae</i>, a set of short
+        colloquies printed by 1565 and long used in English schools, which Hoole says was written, “as it is probable,” in
+        Dutch and Latin by Evaldus Gallus. Little else seems to be known of Gallus, but one dialogue (Colloquy 21) has
+        a letter addressed to him by name. John Brinsley had put part of the book into English in 1617. Hoole’s version, with the
+        English and Latin side by side, is dedicated from his school in Goldsmiths Alley on 21 April 1652; there was a
+        printing in 1659, and the one followed here is of 1697.
+        <br><br>
+        The book opens with common phrases, and then has thirty-five dialogues: children getting out of bed, late for school,
+        quarrelling over a seat or a stolen knife, waiting at table, and asking riddles. Two are numbered 21 in the
+        printing, so the last is 34. The English keeps its spelling of 1697. An asterisk is Hoole’s own mark, set before a
+        saying. Words or letters in [ ] correct misprints, most of them with the help of the 1659 printing. Long marks have been added
+        to the Latin.
+        <br><br>
+        Sources: the book itself (<a href="https://books.google.com/books?id=4wBnAAAAcAAJ">Google Books</a>, copy at the British
+        Library); the 1659 printing as typed by the Text Creation Partnership;
+        <a href="https://en.wikipedia.org/wiki/Charles_Hoole">Wikipedia</a>, after the
+        <a href="https://en.wikisource.org/wiki/Dictionary%20of%20National%20Biography,%201885-1900/Hoole,%20Charles"><i>Dictionary
+        of National Biography</i></a>; <a href="https://quod.lib.umich.edu/e/eebo/A16874.0001.001?view=toc">Brinsley’s version of
+        1617</a>; <a href="https://academic.oup.com/book/62682/chapter/561956784">Cathy Shrank, “Dialogue in the Schoolroom”</a>
+        (for the date 1565).
+      </div>
+      <div class="note">
+        <img src="/images/hoole.png" alt="Title page of Hoole’s Childrens Talk, English and Latin, London 1697" width="271">
+        <br>
+        The title page of the 1697 printing. Image: Google Books.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>

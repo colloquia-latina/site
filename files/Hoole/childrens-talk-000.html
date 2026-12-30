@@ -1,0 +1,121 @@
+---
+title: Childrens Talk - The Epistle Dedicatory
+subtitle: "To his really Respected Good Friends, Mr. Joseph and Mr. Humphrey Primate, Citizens of London"
+type: Colloquium
+author: Hoole
+collection: Childrens Talk
+topic:
+- Education
+difficulty: Easy
+sequence: '000a'
+character_count: 0
+permalink: /hoole/childrens-talk-epistle-dedicatory/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/hoole/" class="navbar-item btn">Hoole</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Hoole.01" lang="en">
+      CHILDRENS TALK, ENGLISH &amp; LATIN, Divided into several Clauses: Wherein the Propriety of both Languages is kept. That Children by the help of their Mother-Tongue, may more easily learn to discourse in good Latin amongst themselves.
+    </div>
+
+    <div class="line-container" id="Hoole.02" lang="en">
+      There are also Numbers set down betwixt both, which do shew the Place and natural use of any Word or Phrase.
+    </div>
+
+    <div class="line-container" id="Hoole.03" lang="en">
+      By Charles Hoole, Master of Arts, L. C. Oxon, Teacher of a private Grammar-School betwixt Goldsmiths-Alley in Red-cross-street, and Maidenhead-Court in Aldersgate-street, London.
+    </div>
+
+    <div class="line-container" id="Hoole.04" lang="en">
+      M. Cord. Lib. 3. Col. 34. <i>Latin it self doth consist rather in Use and Authority, than Reason or Rule.</i>
+    </div>
+
+    <div class="line-container" id="Hoole.05" lang="en">
+      LONDON, Printed for the Company of Stationers. 1697.
+    </div>
+
+    <div class="line-container" id="Hoole.06" lang="en">
+      <i>The Epistle Dedicatory.</i>
+    </div>
+
+    <div class="line-container" id="Hoole.07" lang="en">
+      To his really Respected Good FRIENDS, Mr. Joseph and Mr. Humphrey Primate, Citizens of London.
+    </div>
+
+    <div class="line-container" id="Hoole.08" lang="en">
+      Your Desires are (worthy Sirs) to have your Sons gain a faculty of speaking Latin, as well as English; a thing which I observe many Parents wish for, and some School masters more studiously labour after; but the many difficulties that attend the work (especially in a Mort Language, and with Children not throughly grounded, many of whose Parents being illiterate, or intending something else, do not care, or afford any encouragement to have their Sons brought up in a Scholar-like way) hath made most of our Profession, either not at all to undertake the Task, or not till a perfect Knowledge be had of the Grammar-Rules, which is very rare, (I had almost said impossible) before Discretion.
+    </div>
+
+    <div class="line-container" id="Hoole.09" lang="en">
+      To help forward your good Wishes herein, I have formerly furnished them with store of Words, and some necessary Rules, or Directions how to put them together in form of Speech, imitating ever and anon the expressions of those Authors, whereof they were then capable. And observing that Colloquies are most suitable to Children (who like nothing serious long) and excellently profitable to attain ability of Discourse, by comparing Language with Language: I have purposely translated so many of the choicest Books of them, and disposed them in such Method, as may readiliest enable young Learners (as they pass the Grammar-Rules, and lower Authours) to write or speak properly upon any occasion, that so being acquainted with the Language aforehand, they may more chearfully proceed in Authours truly Classical, and excerpt and note from thence such Grammatical, Rhetorical, Moral and other quaint Passages, as themselves are able to observe, or their Masters bid them mind.
+    </div>
+
+    <div class="line-container" id="Hoole.10" lang="en">
+      And because a Man that keeps not the road, is likely many times to be left to go alone, and Children must be led along by an easier (though perhaps it be not a shorter) way than Men may presume to take. I make use of such Books especially, as are generally received in Grammar-Schools; and have begun with <i>Pueriles Confabulatiunculæ,</i> writ heretofore (as it is probable) in Dutch and Latine by Evaldus Gallus, and with us commonly taught in Latin only, to young smatterers in that tongue, because it seems cheap and pleasant.
+    </div>
+
+    <div class="line-container" id="Hoole.11" lang="en">
+      This therefore at present, I beseech you be pleased to accept on your Son’s behalf, whom I thus study to benefit at a Distance, because I am engag’d to you by special Favours here, whereof I ought not to be backward to let the World take notice, however your selves account it enough to have done a Courtesie.
+    </div>
+
+    <div class="line-container" id="Hoole.12" lang="en">
+      And now the God of all goodness supply you and yours with meet gifts and graces to do him service, and increase your comforts here and hereafter: Let me remain
+    </div>
+
+    <div class="line-container" id="Hoole.13" lang="en">
+      Yours most ready to profit yours,<br>CH. HOOLE.<br>From my School in Goldsmiths-Alley.<br>April 21. 1652.
+    </div>
+
+    <div class="note">
+      Source: Charles Hoole, <i>Childrens Talk, English &amp; Latin</i> (London: Printed for the Company of Stationers, 1697), title page and Epistle Dedicatory.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

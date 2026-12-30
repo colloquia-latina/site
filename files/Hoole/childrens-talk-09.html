@@ -1,0 +1,150 @@
+---
+title: Childrens Talk - Colloquy 9
+subtitle: "Andrew the Master, Bartholomew the Scholar"
+type: Colloquium
+author: Hoole
+collection: Childrens Talk
+topic:
+- School
+- Meals & Food
+difficulty: Easy
+sequence: '009'
+character_count: 0
+permalink: /hoole/childrens-talk-9/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/hoole/" class="navbar-item btn">Hoole</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Hoole.01">
+      <div class="line-character">Andreas.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Cūr tū caeterīs tardius venīs ad lūdum?</div>
+        <div class="line-right" lang="en">Why come you later than the rest to the school?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.02">
+      <div class="line-character">Bartholomaeus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Māter iussit mē paululum operīrī, dum paret Holus.</div>
+        <div class="line-right" lang="en">My Mother bad me tarry a little, whilst she got the Pottage ready.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.03">
+      <div class="line-character">Andreas.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Quandō solet holus dēcoquere?</div>
+        <div class="line-right" lang="en">When doth she use to make Pottage?</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.04">
+      <div class="line-character">Bartholomaeus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Sub hōram duodecimam.</div>
+        <div class="line-right" lang="en">About twelve a clock.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.05">
+      <div class="line-character">Andreas.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">At nunc est ultrā prīmam.</div>
+        <div class="line-right" lang="en">But now it is past one.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.06">
+      <div class="line-character">Bartholomaeus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Nunquam hoc ēvenit illī ante hac. Quīnetiam, cum lentior esset in apparandō, nōn sum illīus lentitūdinem remorātus veritus nīmīrum tuum imperium. Itaque imprānsus hōrsum prōcurrī.</div>
+        <div class="line-right" lang="en">This never did befall her afore. Besides, because she was somewhat long in getting it ready, I did not tarry upon her slowness, because I stood in awe forsooth of your command. And therefore I came hither without my dinner.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.07">
+      <div class="line-character">Andreas.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ain’ tū?</div>
+        <div class="line-right" lang="en">Say you so.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.08">
+      <div class="line-character">Bartholomaeus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Dīcō enimvērō.</div>
+        <div class="line-right" lang="en">I say so indeed.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.09">
+      <div class="line-character">Andreas.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Miseret mē tuī scīlicet. Caeterum vesperī coenā līberālius.</div>
+        <div class="line-right" lang="en">Truly I pity thee. But eat your Supper more plentifully at night.</div>
+      </div>
+    </div>
+
+    <div class="line-container" id="Hoole.10">
+      <div class="line-character">Bartholomaeus.</div>
+      <div class="line-bilingual">
+        <div class="line-left" lang="la">Ubi parcē prandētur, nōn coenātur līberāliter.</div>
+        <div class="line-right" lang="en">*Where one hath had little or nothing to his dinner, he cannot look for much Plenty to his supper.</div>
+      </div>
+    </div>
+
+    <div class="note">
+      Source: Charles Hoole, <i>Childrens Talk, English &amp; Latin</i> (London: Printed for the Company of Stationers, 1697), pp. 20–21.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
