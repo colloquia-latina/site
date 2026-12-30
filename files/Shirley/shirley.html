@@ -1,0 +1,96 @@
+---
+title: Shirley
+type: Author
+permalink: /shirley/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Shirley'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        James Shirley (1596–1666) was an English playwright, poet and schoolmaster. Born in London in September 1596, he went
+        to Merchant Taylors’ School, then to St John’s College, Oxford, and St Catharine’s College, Cambridge. He was ordained
+        and held a church living at or near St Albans, but left it, as Anthony Wood tells it, on turning Roman Catholic, and
+        became master of the grammar school in the town. In 1625 he moved to London to write for the stage. More than thirty
+        plays followed, among them <i>The Traitor</i>, <i>Hyde Park</i>, <i>The Lady of Pleasure</i> and <i>The
+        Cardinal</i>; from 1636 to 1640 he worked in Ireland. The closing of the theatres in 1642 ended that career.
+        <br><br>
+        Shirley seems to have served under the Earl of Newcastle at the start of the Civil War. Afterwards he went back to
+        teaching, mostly, says Wood, in Whitefriars in London, and began to write schoolbooks: <i>Via ad Latinam linguam
+        complanata</i> (1649), <i>Grammatica Anglo-Latina</i> (1651), <i>Grammaticae Latinae institutiones</i> (1654) and the
+        <i>Manuductio</i> (second edition 1660), a grammar for children with a list of phrases. He also helped John Ogilby
+        with his translations of Homer. By Wood’s account he and his second wife died of fright and exposure after the Great
+        Fire of London. They were buried at St Giles in the Fields on 29 October 1666.
+        <br><br>
+        The <i>Introductorium</i> (1656) sets English, Latin and Greek side by side in three columns. It has three parts:
+        familiar colloquies, fables of Aesop, and chosen <i>Dialogues of the Dead</i> of Lucian. The first part, given here,
+        has six “centuries” of phrases for the table, the schoolroom, the street and the sick-bed, numbered by tens, and five
+        dialogues. Shirley does not say where they come from. Nearly half of the longer Latin phrases and sentences are found
+        word for word in the Greek and Latin colloquies of Johannes Posselius (printing of 1601), and about a third of the
+        sentences in the dialogues are in Erasmus’s <a href="/erasmus/">Colloquia Familiaria</a>.
+        <br><br>
+        The columns are here put in the order Latin, Greek, English. The English keeps its spelling of 1656. Letters or words
+        in [ ] correct misprints or fill places too dark to read. Long marks have been added to the Latin, and the
+        abbreviations and joined letters of the Greek type are written out.
+        <br><br>
+        Sources: the book itself (copy at Cambridge University Library); the English and Latin of the same printing as typed by
+        the Text Creation Partnership;
+        <a href="https://en.wikipedia.org/wiki/James_Shirley">Wikipedia</a>;
+        <a href="https://words.fromoldbooks.org/Wood-AthenaeOxonienses/shirley-james.html">Anthony Wood, <i>Athenae
+        Oxonienses</i></a>; the <a href="https://leme.library.utoronto.ca/lexicons/1033">Lexicons of Early Modern English</a>
+        (for the <i>Manuductio</i>).
+      </div>
+      <div class="note">
+        <img src="/images/shirley.png" alt="Title page of Shirley’s Introductorium Anglo-Latino-Graecum, London 1656" width="271">
+        <br>
+        The title page of the 1656 printing, cleaned of specks and of a written shelf-mark.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
