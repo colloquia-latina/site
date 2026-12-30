@@ -1,0 +1,98 @@
+---
+title: Greek and English Dialogues - Opinions
+subtitle: "Opinions of Celebrated Scholars and Thinkers on the Importance of the Colloquial and Descriptive Method in the Teaching of Languages"
+type: Colloquium
+author: Blackie
+collection: Greek and English Dialogues
+topic:
+- Education
+- Conversation
+difficulty: Medium
+sequence: '000b'
+character_count: 0
+permalink: /blackie/opinions/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/blackie/" class="navbar-item btn">Blackie</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Opinions.01" lang="la">
+      “<i>In omnibus fere minus valent præcepta quam experimenta.</i><br>“<i>Omnem sermonem auribus primum accepimus.</i><br>“<i>Excitat qui dicit spiritu ipso, nec imagine et ambitu rerum sed rebus incendit. Vivunt enim omnia et moventur, excipimusque nova illa et nascentia cum favore et solicitudine.</i><br>“<i>Scribendo dicimus diligentius, dicendo scribimus facilius.</i>”—Quinctilian.
+    </div>
+
+    <div class="line-container" id="Opinions.02" lang="la">
+      “<i>Ad linguæ cognitionem plurimum habebit momenti, si inter bene loquaces educetur puer. Fabulas et apologos hoc discet libentius, ac meminerit melius, si horum argumenta scite depicta pueri oculis subjiciantur, et quicquid oratione narratur, in tabulâ demonstretur. Idem æque valebit ad ediscenda arborum, herbarum, et animantium nomina, præsertim eorum quæ non ita passim obvia sunt, veluti rhinoceros, tragelaphus, onocrotalus, asinus Indicus, elephantus.</i><br>“<i>Scis bonam eruditionis partem esse scire rerum vocabula. Hic supra modum peccatur a grammaticis vulgaribus, quorum vitio fit ut adolescentes post multos annos in grammaticâ contritos vix norint ullius arboris, piscis, volucris, quadrupedis, aut leguminis verum nomen.</i>”—Erasmus.
+    </div>
+
+    <div class="line-container" id="Opinions.03" lang="la">
+      “<i>Omnis lingua usu potius discitur quam præceptis; id est audiendo, legendo, relegendo, imitationem manu et linguâ tentando quam creberrime.</i><br>“<i>Instituendi erunt varii de rebus discursus, quos formâ dialogisticâ concipi quatuor hæc suadent; primum, nihil est homini naturalius colloquio, quo sensim sine sensu perduci potest quocunque; secundo, colloquia excitant animum, foventque attentionem, idque ob quæstionum et responsionum varietatem, earumque varias occasiones et formas, intermixtis subinde quæ oblectant; tertio, serviunt dialogi cum rerum impressioni firmiori, tum repetitioni (etiam inter discipulos ipsos privatim) faciliori; denique, quia potior vitæ nostræ pars colloquio constat, eleganter compendioseque ad eam manu ducitur juventus, si res non solum intelligere sed et de illis expedite disserere consuescat.</i>”—John Amos Comenius.
+    </div>
+
+    <div class="line-container" id="Opinions.04" lang="la">
+      “<i>Sane pueriles animi mire capiuntur narratiunculis et picturis. Figuræ singulæ monstrentur, explicentur: quarum occasione sylvam vocum Latinarum addiscere licebit.</i>”—Gerard John Vossius.
+    </div>
+
+    <div class="line-container" id="Opinions.05" lang="en">
+      “<i>For their studies, first, they should begin with the chief and necessary rules of some good grammar, and,</i> WHILE THIS IS DOING, <i>their speech is to be fashioned to a distinct and clear pronunciation, as near as may be to the Italian, especially in the vowels. For we Englishmen, being far Northerly, do not open our mouths in the cold air wide enough to grace a Southern tongue, but are observed by all other nations to speak exceeding close and inward, so that to smatter Latin with an English mouth is as ill as learning law French.</i>”—John Milton.
+    </div>
+
+    <div class="line-container" id="Opinions.06" lang="en">
+      “<i>If you will consider it, Latin is no more unknown to a child when he comes into the world than English, and yet he learns English without master, rule, or grammar; and so might he Latin too, as Tully did, if he had somebody always to talk to him in this language.</i>”—John Locke.
+    </div>
+
+    <div class="line-container" id="Opinions.07" lang="en">
+      “<i>Why should the old practice of conversing in Latin and Greek be altogether discarded?</i>”—Professor Jowett.
+    </div>
+
+    <div class="note">
+      Source: John Stuart Blackie, <i>Greek and English Dialogues for Use in Schools and Colleges</i>, 2nd ed. (London and New York: Macmillan, 1875), pp. xxv–xxvi.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

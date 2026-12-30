@@ -1,0 +1,93 @@
+---
+title: Blackie
+type: Author
+permalink: /blackie/
+---
+
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>{{ page.title }}</title>
+    <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+    <link rel="stylesheet" href="/style-list.css" />
+    <link rel="stylesheet" href="/style-common.css" />
+    
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script src="/scripts/headroom.min.js"></script>
+    <script src="/scripts/common.js"></script>
+  </head>
+
+  <body>
+    <div class="navbar headroom">
+      <div class="navbar-inner">
+        <a href="/" class="navbar-item btn">
+          <b>Colloquia Latina</b>
+        </a>
+        <span class="navbar-dynamic">
+          <i>{{ page.title }}</i>
+        </div>
+      </div>
+    </div>
+    <div style="height: 3em"></div>
+
+    <div class="main-content">
+      <a href="/all-authors-list/"><<< Auctores</a>
+
+      <h1>{{ page.title }}</h1>
+      <h2>Index Colloquiorum:</h2>
+
+      <ul>
+        {% assign files_list = site.html_pages | where_exp: "page", "page.path
+        contains 'files/'" %} {% assign author_pages = files_list | where_exp:
+        "page", "page.author == 'Blackie'" | where_exp: "page", "page.type ==
+        'Colloquium'" | sort: "sequence" %} {% for page in author_pages %}
+        <li>
+          <a href="{{ page.url }}">{{ page.title }}</a>
+          <div class="subtitle">{{page.subtitle}}</div>
+        </li>
+        {% endfor %}
+      </ul>
+
+      <div class="note">
+        John Stuart Blackie (1809–1895) was a Scottish classical scholar, poet and lecturer, and one of the best-known
+        Scotsmen of his day. Born in Glasgow on 28 July 1809 and brought up in Aberdeen, he studied there and at Edinburgh,
+        first with the Church in view. In 1829 he went to Göttingen and Berlin, and then to Rome. He turned to the law and was
+        called to the Scottish bar in 1834, the year his translation of Goethe’s <i>Faust</i> came out.
+        <br><br>
+        In 1839 he was named to the new chair of Humanity (Latin) at Marischal College, Aberdeen, but he would not sign the
+        Confession of Faith without reserve, and the dispute kept him from his classes until November 1841. He married Eliza
+        Wyld in 1842. His translation of Aeschylus (1850) led to the chair of Greek at Edinburgh, which he held from 1852 to
+        1882. He went to Greece in 1853, came to hold that Greek should be learned as a living language, and later endowed a
+        scholarship to send students to Athens. He also raised most of the money for the chair of Celtic at Edinburgh. He died
+        in Edinburgh on 2 March 1895 and is buried in the Dean Cemetery.
+        <br><br>
+        In the preface to these dialogues he tells how he came to write them. As a young professor at Aberdeen he found
+        that his students, well drilled in rules, could not follow a simple request in Latin, and he began to teach by
+        speaking, first Latin and then Greek. The book first came out in 1871. Its twenty-five dialogues, in Greek and
+        English, run from the weather and the house to grammar, chemistry, law, music and a dinner party, and each has a list
+        of further words. Twenty years later he published a <i>Greek Primer, Colloquial and Constructive</i> (1891).
+        <br><br>
+        The text follows the second edition (1875). Both prefaces, the opinions of scholars, the preliminary remarks, the
+        notes and the word lists are included. The long marks are Blackie’s own: he marks a long vowel only where the accent
+        and spelling do not already show it.
+        <br><br>
+        Sources: the book itself, for its preface;
+        <a href="https://en.wikipedia.org/wiki/John_Stuart_Blackie">Wikipedia</a>;
+        <a href="https://archiveshub.ac.uk/search/archives/b099ded9-f640-39ee-94e5-2e294441048d">Papers of Professor John
+        Stuart Blackie</a>, Edinburgh University Library (Archives Hub);
+        <a href="https://ourhistory.is.ed.ac.uk/index.php/John_Stuart_Blackie_(1809-1895)">Our History</a>, University of
+        Edinburgh; <a href="https://www.gutenberg.org/ebooks/69656.html.images"><i>Greek Primer</i></a> (Project Gutenberg).
+      </div>
+      <div class="note">
+        <img src="/images/blackie.png" alt="Title page of Blackie’s Greek and English Dialogues, second edition, 1875" width="271">
+        <br>
+        The title page of the second edition, 1875.
+      </div>
+    </div>
+
+   <div class="footer">
+     <p>ColloquiaLatina.org - Copyright © 2025 Jacob Terneus</p>
+   </div>
+</body>
+</html>
