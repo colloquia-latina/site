@@ -1,0 +1,88 @@
+---
+title: Latinum Ydeoma - Conclusion
+subtitle: "The author’s last words to his pupils"
+type: Colloquium
+author: Hündern
+collection: Latinum Ydeoma
+topic:
+- Education
+difficulty: Hard
+sequence: '021'
+character_count: 0
+permalink: /huendern/conclusio/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/huendern/" class="navbar-item btn">Hündern</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Huendern.01">
+      <i>Sequitur conclūsiō in libellum.</i>
+    </div>
+
+    <div class="line-container" id="Huendern.02">
+      Haec habuī, scholārēs meī, quae mihi digna vīsa sunt ut [ex] hīs, quae collocūtiōnēs incidunt vestrās, in Latīnum trādūcerentur sermōnem. Nam etsī multō plūra sunt, dē quibus vōbīs conversātiō saepius accidit, illa tamen nēquāquam trādūcenda exīstimāvī, proptereā quod nōn sōlum Latīnum abhorreant sermōnem, vērum etiam vernāculā linguā, quam nostrī māternam dīcunt, prōferantur ineptissimē, et ita quidem, ut praeter verba omnīnō barbara [nūllam] contineant sententiam. Nunc autem sī hīs, quae modo propter vōs trāducta sunt, ita ūsī fueritis, ut multīs iam labōribus ostendimus, docuimus et dēmōnstrāvimus, nōn dubitō quīn ūtilitātem haud mediocrem ex hāc nostrā īnstitūtiōne capiētis.
+    </div>
+
+    <div class="line-container" id="Huendern.03">
+      Quāpropter, cum aliud nihil restat nisi ut assiduā exercitātiōne ea, quae vōbīs ad imitandum prōposita sunt, cōnfirmētis, moneō atque hortor: in hāc rē vōbīs ipsī deesse nōlīte, sed omnī custōdiā, cūrā et labōre honestārum artium disciplīnās ita prōsequiminī, ut nōn omne tempus flōridae istīus aetātis vōs in hīs puerīlibus rudīmentīs cōnsūmere oporteat, vērum hīs, quantum sufficit, imbūtī semper ad maiōra magisque ēgregia [nītāminī]. Quod sī, ut spērō, omnī dīligentiā fēceritis, nihil omittam hōrum, quae vōbīs condūcere arbitrābor ad optimārum artium nōn sōlum fundāmenta, sed etiam penetrālia prō virīlī meā [aperienda].
+    </div>
+
+    <div class="line-container" id="Huendern.04">
+      Impressum Wratislāviae. In plateā seu ponte Fabrōrum per Conrādum Baumgarthen.
+    </div>
+
+    <div class="note">
+      The last line is the printer’s.<br>
+      A word in square brackets corrects a misprint in the book or supplies a missing word. Medieval spellings have been put into the usual form.
+      <br>
+      Source: Andreas Hündern, <i>Latinum ydeoma</i> (Wrocław: Conrad Baumgarten, about 1503).
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
