@@ -1,0 +1,121 @@
+---
+title: Charōn 4 - Mercurius et Pyrichalcus
+subtitle: "Mercury has the souls of the wicked branded"
+type: Colloquium
+author: Pontano
+collection: Charon
+topic:
+- Philosophy
+- Virtues
+difficulty: Challenging
+sequence: '004'
+character_count: 0
+permalink: /pontano/charon-4/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/pontano/" class="navbar-item btn">Pontano</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Mercurius, Pyrichalcus
+    </div>
+
+    <div class="line-container" id="Mercurius.01">
+      <div class="line-character">Mercurius</div>
+      Sēcēde Istinc tū cum vēnālī hāc plēbēculā. Pyrichalce inūre hōs notā illā iūdaicā.
+    </div>
+
+    <div class="line-container" id="Pyrichalcus.02">
+      <div class="line-character">Pyrichalcus</div>
+      Genus agnōscō, artem scīre cupiō.
+    </div>
+
+    <div class="line-container" id="Mercurius.03">
+      <div class="line-character">Mercurius</div>
+      Foenerātōrēs hī omnēs. At vōs sinistram in rīpam concēdite. Sequiminī hunc. Laenōnēs properāte, nōstī quī sint, et notīs quibus inūrendī.
+    </div>
+
+    <div class="line-container" id="Pyrichalcus.04">
+      <div class="line-character">Pyrichalcus</div>
+      Artem nōvī, sed ut videō, gēns nōn ūna est. Flandrius hic est, germānus ille, manus ista partim illyrica est, partim ītalica. Huī quantus Hispānōrum numerus, quantus Graecōrum, et profectō ē cuivīsque nātiōnis populīs plūrimōs cum hīc laenōnēs videam, rārissimās necesse est in terīs pudīcās invenīrī mulierēs. Heus ministrī candentem illam lāminam dēproperātē.
+    </div>
+
+    <div class="line-container" id="Mercurius.05">
+      <div class="line-character">Mercurius</div>
+      Et hōs statim ustilātō. Pȳrātae sunt Sardī, Siculī, celtibērī.
+    </div>
+
+    <div class="line-container" id="Pyrichalcus.06">
+      <div class="line-character">Pyrichalcus</div>
+      Vidēlicet hīs omnibus ūrendae frontēs, nārēsque mutilandae?
+    </div>
+
+    <div class="line-container" id="Mercurius.07">
+      <div class="line-character">Mercurius</div>
+      Ferrum expedī. Dextrōrsum hūc vos. Hī Gallī sunt, fartōrēs, caupōnēs, cocī, tibīcinēs, āleōnēs, ēbriōsī omnēs, ac stolidī.
+    </div>
+
+    <div class="line-container" id="Pyrichalcus.08">
+      <div class="line-character">Pyrichalcus</div>
+      Sī rēctē meminī guttur hīs compungendum. Clāvus cerebrō fīgendus est.
+    </div>
+
+    <div class="line-container" id="Mercurius.09">
+      <div class="line-character">Mercurius</div>
+      Atquī nūllum est Gallīs cerebrum, quōcircā ventrēs potius fīgitō. Caeteram illam multitūdinem ē cuiusque modī hominum genere sēcernī Iubētō Faber, dum ego īnsigniōris notae quōsdam tantō in populō sēligō. Ecquis hic est audāciā tam perditā? Vultum agnōscō. Et quidem scelerātissimus hic fuit Petrus Bisuldūnius celtibēr. At duo illī post hunc, quī latitant vēlātī pūniceō galēriculō, et hī perditissimī fuēre sacerdōtum omnium. Alter Ludovīcus Aquilēiēnsīs Patriarcha, Samorēnsis Cardinālis alter. Pyrichalce, aereum hīs galērum capitī imprimitō, Idque in prīmīs vidētō ut sit candēns. Bisuldūniō illī auriculās dētondētō. Haec agitō. Charōn enim ut videō, hīc mē in portū manet manibusque et capite iam prīdem innuit. Accēdam ad eum ut cūr accersar ex eō cognitum habeam.
+    </div>
+
+    <div class="note">
+      Square brackets mark a letter or word corrected or supplied.<br />
+      Source: Giovanni Pontano, <i>Charon</i>, in the volume of his prose works printed by Aldus’s heirs (Venice, April 1519), fol. 52v–53r.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>

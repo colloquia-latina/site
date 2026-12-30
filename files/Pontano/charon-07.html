@@ -1,0 +1,96 @@
+---
+title: Charōn 7 - Mīnōs et Aeacus exspectantēs
+subtitle: "Waiting under the cypress"
+type: Colloquium
+author: Pontano
+collection: Charon
+topic:
+- Nature
+- Conversation
+difficulty: Challenging
+sequence: '007'
+character_count: 0
+permalink: /pontano/charon-7/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/pontano/" class="navbar-item btn">Pontano</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="characters">
+      Persōnae<br />
+      Mīnōs, Aeacus
+    </div>
+
+    <div class="line-container" id="Minos.01">
+      <div class="line-character">Mīnōs</div>
+      Quam iūvit utrunque nostrum facilis ista deambulātiō? et sessiō haec quam posteā suāvis fuit, procul ā iūdiciīs, procul ā forēnsī solicitūdine? ut diēs hic (quī Crētēnsium, ac meus maximē mōs fuit) albō sit lapillō numerandus, et tamen cessātiō ipsa nec dēses fuit, nec languida.
+    </div>
+
+    <div class="line-container" id="Aeacus.02">
+      <div class="line-character">Aeacus</div>
+      In prīmīs mē silentium beāvit, et concentus ille avium tam dīversārum, quī caeterīs ab rēbus omnibus sīc āvertit animum, ut nūlla interim dē rē aliā aut solicitī fuerimus, aut locūtī. Quid umbrae amoenitās? quid arbusculārum tam ōrdināta dispositiō? rīvulīque interlābentēs tam laetō, tam flōridō, ac frondentī margine? Accessit Mercuriī adventus quī omnem expectātiōnis nostrae solicitūdinem lēvāvit, ac nāvigātiō tam secunda, et nī mē fallunt aurēs, utriusque pedum Charontis, atque Mercuriī strepitum subaudīre inter virgulta vīsus sum. Et per Plūtōnem eccōs. Humilior eōs excēpit Iūniper. Iam appārent.
+    </div>
+
+    <div class="line-container" id="Minos.03">
+      <div class="line-character">Mīnōs</div>
+      Ut libenter eōs videō, ut Mercuriī adventum gaudeō, atque adeō nihil nostrae huic voluptātī dēfuisse vidētur, quīn omnī ē parte numerōs implēverit suōs. Sed quid quod Mercurius solitō incedit lentior.
+    </div>
+
+    <div class="line-container" id="Aeacus.04">
+      <div class="line-character">Aeacus</div>
+      Nē vereāre exspectandī Charontis it tardior grātiā, Is enim tardiusculus est, quandō quī exercentur in nāvī brachiīs quam pedibus magis valent.
+    </div>
+
+    <div class="note">
+      Square brackets mark a letter or word corrected or supplied.<br />
+      Source: Giovanni Pontano, <i>Charon</i>, in the volume of his prose works printed by Aldus’s heirs (Venice, April 1519), fol. 55v–56r.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
