@@ -1,0 +1,161 @@
+---
+title: Progymnasmata Latinitatis, Volumen Secundum - Hymnus
+subtitle: "In Mariam Virginem"
+type: Colloquium
+author: Pontanus
+collection: Progymnasmata Latinitatis Volumen Secundum
+topic:
+- Religion
+- Piety
+difficulty: Advanced
+sequence: '200a'
+character_count: 0
+permalink: /pontanus/progymnasmata-liber-secundus-hymnus/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/pontanus/" class="navbar-item btn">Pontanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Pontanus.01">
+      
+      <div class="line-poetry">
+        Magnae decus puerperae<br />
+        Gentēs per orbem pangite:<br />
+        Deī parentem virginem<br />
+        Tellūs et astra praedicent.
+      </div>
+    </div>
+
+    <div class="line-container" id="Pontanus.02">
+      
+      <div class="line-poetry">
+        Caelestis haec est plantula,<br />
+        Sabaea vincēns germina.<br />
+        Haec est pudōris līlium,<br />
+        Māter salūtis omnium.
+      </div>
+    </div>
+
+    <div class="line-container" id="Pontanus.03">
+      
+      <div class="line-poetry">
+        Quam lūna fulgit pulchrius,<br />
+        Stellīs micat fōrmōsius.<br />
+        Cēdit suīs cui plūrimum<br />
+        Phoebēa lampas ignibus.
+      </div>
+    </div>
+
+    <div class="line-container" id="Pontanus.04">
+      
+      <div class="line-poetry">
+        Quī fēcit ūnus omnia,<br />
+        Terrās, fretumque et sīdera,<br />
+        Quem nōn capit quidquid capit,<br />
+        Uterō puellae captus est.
+      </div>
+    </div>
+
+    <div class="line-container" id="Pontanus.05">
+      
+      <div class="line-poetry">
+        Ō ter beāta, ō mīlliēs,<br />
+        Ō nūminī grātissima,<br />
+        Quae lingua tē mortālium,<br />
+        Quantum merēris, efferat?
+      </div>
+    </div>
+
+    <div class="line-container" id="Pontanus.06">
+      
+      <div class="line-poetry">
+        Īdem tibi spōnsus, Deus:<br />
+        Īdem parēns, et fīlius.<br />
+        Fovētur amplexū tuō,<br />
+        Quī cūncta rērum amplectitur.
+      </div>
+    </div>
+
+    <div class="line-container" id="Pontanus.07">
+      
+      <div class="line-poetry">
+        Vetus quod Ēva perdidit<br />
+        Tū repperistī gaudium.<br />
+        Aurēs benignās supplicī<br />
+        Tū fīda semper commodās.
+      </div>
+    </div>
+
+    <div class="line-container" id="Pontanus.08">
+      
+      <div class="line-poetry">
+        Dissolve nostra vincula,<br />
+        Hostēs et arma dissipā:<br />
+        Aeternitātis praemia<br />
+        Piīs rogā clientibus.
+      </div>
+    </div>
+
+    <div class="line-container" id="Pontanus.09">
+      
+      <div class="line-poetry">
+        Per tē bonus nōs audiat<br />
+        Mundī suprēmus arbiter,<br />
+        Nostrīs super cervīcibus<br />
+        Nē stringat ēnsem fervidus.
+      </div>
+    </div>
+
+    <div class="note">
+      The hymn stands at the end of the book, after the last dialogue.<br />
+      Source: Jacobus Pontanus, <i>Progymnasmatum Latinitatis, sive dialogorum volumen secundum, cum annotationibus. De morum perfectione</i> (first printed at Ingolstadt, 1589), in the printing of 1619, pp. 563–564.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
