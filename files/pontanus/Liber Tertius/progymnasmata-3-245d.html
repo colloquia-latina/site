@@ -1,0 +1,77 @@
+---
+title: Progymnasmata Latinitatis, Volumen Tertium - Pars Posterior - Approbātiō
+subtitle: "Peter Stevart of Liège approves the second part"
+type: Colloquium
+author: Pontanus
+collection: Progymnasmata Latinitatis Volumen Tertium
+topic:
+- Education
+difficulty: Advanced
+sequence: '245d'
+character_count: 0
+permalink: /pontanus/progymnasmata-liber-tertius-pars-posterior-approbatio/
+---
+
+<!doctype html>
+
+<head>
+  <title>{{page.title}}</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico" />
+  <link rel="stylesheet" href="/style-common.css" />
+  <link rel="stylesheet" href="/style-reading.css" />
+  <script src="/scripts/headroom.min.js"></script>
+  <script src="/scripts/common.js"></script>
+</head>
+
+<body>
+  <div class="navbar headroom">
+    <div class="navbar-inner">
+      <a href="/" class="navbar-item btn"><b>Colloquia Latina</b></a>
+      <a href="{{ site.baseurl }}/pontanus/" class="navbar-item btn">Pontanus</a>
+      <span class="navbar-dynamic">{{page.title}}</span>
+    </div>
+  </div>
+  <div style="height: 3em"></div>
+
+  <div class="main-content">
+    <h1>{{page.title}}</h1>
+    <h3>{{page.subtitle}}</h3>
+
+    <div class="line-container" id="Pontanus.01">
+      Quia Dialogōrum latīnitātis volūminis tertiī R. P. Iacōbī Pontānī pars posterior priōrī, sī latīnī sermōnis ēlegantiam et doctrīnae gravitātem ērudiendae iuventūtī catholicae cumprīmīs ūtilem et necessāriam spectēs, respondet: ideō longē dignissimam esse iūdicāvī, quae in lūcem ēdita, longē lātēque pūblicētur.
+    </div>
+
+    <div class="line-container" id="Pontanus.02">
+      PETRUS STEVARTIUS Leodius Theol. Ingolstadiī Professor et Acad. hōc tempore Rēctor.
+    </div>
+
+    <div class="note">
+      Source: Jacobus Pontanus, <i>Progymnasmatum Latinitatis, sive dialogorum volumen tertium, cum annotationibus. De variis rerum generibus. Pars posterior</i>, Ingolstadt, 1594, preliminary leaves.
+    </div>
+
+    {% assign files = site.html_pages | where_exp: "p", "p.path contains 'files/'" %}
+    {% assign neighbors = files | where: "type", "Colloquium" | where: "author", page.author | where: "collection", page.collection | sort: "sequence" %}
+    {% assign prev_page = nil %}
+    {% assign next_page = nil %}
+    {% assign found_current = false %}
+    {% for p in neighbors %}
+      {% if found_current and next_page == nil %}{% assign next_page = p %}{% endif %}
+      {% if p.url == page.url %}{% assign found_current = true %}{% endif %}
+      {% if found_current == false %}{% assign prev_page = p %}{% endif %}
+    {% endfor %}
+
+    <div class="nav-buttons">
+      {% if prev_page %}
+      <a href="{{ prev_page.url }}" class="nav-button nav-back">⟵ Previous</a>
+      {% endif %}
+      {% if next_page %}
+      <a href="{{ next_page.url }}" class="nav-button nav-next">Next ⟶</a>
+      {% endif %}
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>ColloquiaLatina.org - Copyright &copy; 2025 Jacob Terneus</p>
+  </div>
+</body>
