@@ -30,6 +30,28 @@ permalink: /all-difficulties-list/
       <h1>Colloquia difficultate ordinata</h1>
 
       <div class="accordion-item">
+        <input type="checkbox" id="accordion-beginner" class="accordion-toggle" />
+        <label class="accordion-header" for="accordion-beginner"> Facillima </label>
+
+        <div class="accordion-content">
+          <div class="container">
+            {% assign files = site.html_pages | where_exp: "page", "page.path
+            contains 'files/'" %} {% assign colloquia_pages = files | where:
+            "type", "Colloquium" | where: "difficulty", "Beginner" | sort: "title" |
+            sort: "sequence" | sort: "author" %}
+            <ul>
+              {% for page in colloquia_pages %}
+              <li>
+                <a href="{{ page.url }}">{{ page.author }}: {{ page.title }}</a>
+                <div class="subtitle">{{ page.subtitle }}</div>
+              </li>
+              {% endfor %}
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
         <input type="checkbox" id="accordion-easy" class="accordion-toggle" />
         <label class="accordion-header" for="accordion-easy"> Faciliora </label>
 
@@ -92,6 +114,28 @@ permalink: /all-difficulties-list/
             sort: "sequence" | sort: "author" %} {% for page in colloquia_pages
             %}
             <ul>
+              <li>
+                <a href="{{ page.url }}">{{ page.author }}: {{ page.title }}</a>
+                <div class="subtitle">{{ page.subtitle }}</div>
+              </li>
+              {% endfor %}
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <input type="checkbox" id="accordion-challenging" class="accordion-toggle" />
+        <label class="accordion-header" for="accordion-challenging"> Difficillima </label>
+
+        <div class="accordion-content">
+          <div class="container">
+            {% assign files = site.html_pages | where_exp: "page", "page.path
+            contains 'files/'" %} {% assign colloquia_pages = files | where:
+            "type", "Colloquium" | where: "difficulty", "Challenging" | sort: "title" |
+            sort: "sequence" | sort: "author" %}
+            <ul>
+              {% for page in colloquia_pages %}
               <li>
                 <a href="{{ page.url }}">{{ page.author }}: {{ page.title }}</a>
                 <div class="subtitle">{{ page.subtitle }}</div>
